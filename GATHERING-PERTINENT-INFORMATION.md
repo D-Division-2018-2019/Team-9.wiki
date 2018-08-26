@@ -7,12 +7,9 @@ It's night-time and you're on your desk, burning the midnight oil to finish off 
 Psst. What if you were told that it is now possible for you to have more than two hands? What if you were told that there exists 'something' that could grab stuff for you and hand it over to you while you carry on with your work?
 Behold the Pick-and-Place Robotic Arm!
 
-## APPARATUS NEEDED
-
-|''''''''''''''''''''|'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''|
-
-
-
+## *APPARATUS NEEDED
+______________________________________________________________________________________________________________________
+|_________________________________|___________________________________________________________________________________|                                                                                                                    
 
 
 
