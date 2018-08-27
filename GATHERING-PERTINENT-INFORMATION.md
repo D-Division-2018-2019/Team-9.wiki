@@ -1,18 +1,24 @@
-### # Gathering Pertinent Information
+# Gathering Pertinent Information
 
-## * INTRODUCTION
+##  INTRODUCTION
 Now a day’s robots are very useful in various industrial and domestic operations using different mechanisms such as hydraulic, kinematic chain etc. I have made a functional robot that can be used in pick and place operation such as loading and unloading machines, placing components on circuit boards, moving parts off conveyor belts etc. using stud mechanism which is very simple, cheap and easy to manufacture. Use of this mechanism can replace other costly and complex mechanisms.
 
+##  What are the existing solutions to the problem? 
 It's night-time and you're on your desk, burning the midnight oil to finish off with your project which is due the next day. There are tons of things left to do and it seems to be taking forever to finish! Only if you had more than two hands!
 Psst. What if you were told that it is now possible for you to have more than two hands? What if you were told that there exists 'something' that could grab stuff for you and hand it over to you while you carry on with your work?
 Behold the Pick-and-Place Robotic Arm!
 
-## *APPARATUS NEEDED
+## Have you gone through any DIY projects?
+Yes we have gone through DIY projects by instructables.com, forum.arduino.cc 
 
-1.evive
+## What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects). 
 
-2.Robotic arm kit
-Sub parts:
+## APPARATUS NEEDED
+Sl.no|Components of parts used|Mechanism/working principle used|Links|
+-----|-----------------------|--------------------------------|-----|
+1.|Evive|Programming by arudino|  http://thestempedia.com/projects|
+2.|Robotic arm kit|Induction maotor| http://thestempedia.com/projects|
+3.|Sub parts:|---|---|---|
  * 2 Metal Servo and accessories
 *  2 Micro Servo and accessories 
 *  1 Acrylic Part: Top Inner Bearing Disc
@@ -37,9 +43,61 @@ Sub parts:
 *  10 M4 bolts of 16 mm
 *  2 M2 Nuts
 *  5 M3 Nuts
-*  6 M4 Nuts                                                                                                     
+*  6 M4 Nuts 
 
-## * CONSTRUCTION
+## What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation
+
+## Images
+![https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
+(https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
+
+
+![https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg](https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg)
+(https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
+
+
+![https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg](https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg)
+(https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg)
+
+
+
+![https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg](https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg)
+(https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg)
+
+
+These will be the direct solutions for the need statement which will give us the clear idea about the image.
+
+
+## Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 2 such observations, for each observation give a brief description with images. 
+
+![https://www.bing.com/images/search?view=detailV2&ccid=%2fX3epNGy&id=2B29A27B010919764004F2649D57CF3B709B911A&thid=OIP.OtXMQUfhZy_UHjMm2tG7MAHaHa&mediaurl=http%3a%2f%2fupload.wikimedia.org%2fwikipedia%2fcommons%2f8%2f8a%2fAutomation_of_foundry_with_robot.jpg&exph=400&expw=400&q=pick+and+place+robot+by+automation&simid=608034481061564187&selectedIndex=0&qft=+filterui%3alicense-L2_L3_L4_L5_L6_L7](https://www.bing.com/images/search?view=detailV2&ccid=%2fX3epNGy&id=2B29A27B010919764004F2649D57CF3B709B911A&thid=OIP.OtXMQUfhZy_UHjMm2tG7MAHaHa&mediaurl=http%3a%2f%2fupload.wikimedia.org%2fwikipedia%2fcommons%2f8%2f8a%2fAutomation_of_foundry_with_robot.jpg&exph=400&expw=400&q=pick+and+place+robot+by+automation&simid=608034481061564187&selectedIndex=0&qft=+filterui%3alicense-L2_L3_L4_L5_L6_L7)
+
+It can be used in drilling.
+
+![https://www.bing.com/images/search?view=detailV2&ccid=VhSnqkJL&id=A3C27872F2EA2F55A014E3B4D45EEB092B5FE97C&thid=OIP.x8h9inNwNamF86G7VruTSAHaFj&mediaurl=http%3a%2f%2fi.stack.imgur.com%2fRqzaB.jpg&exph=480&expw=640&q=pick+and+place+robot+by+automation&simid=608026105849381290&selectedIndex=1&qft=+filterui%3alicense-L2_L3_L4_L5_L6_L7](https://www.bing.com/images/search?view=detailV2&ccid=VhSnqkJL&id=A3C27872F2EA2F55A014E3B4D45EEB092B5FE97C&thid=OIP.x8h9inNwNamF86G7VruTSAHaFj&mediaurl=http%3a%2f%2fi.stack.imgur.com%2fRqzaB.jpg&exph=480&expw=640&q=pick+and+place+robot+by+automation&simid=608026105849381290&selectedIndex=1&qft=+filterui%3alicense-L2_L3_L4_L5_L6_L7)
+
+It can be used in industry.
+
+ ## Calculate cost estimation for the existing solution.
+
+It may cost around 10000 rupees. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                    
+
+## CONSTRUCTION
 ### Step 1: Assembling the Base of Robotic Arm
 
 1. Place 30 mm stand-offs on the base. Fasten using M3 bolts of 8mm length. 
@@ -172,21 +230,14 @@ Connect four motors according to the following:
 6. This program also shows the variable voltage on the screen. 
 Caution: The robotic arm should operate at 6V using a 2A power supply.
 
-## Images
-![https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
-
-![https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg](https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg)
-
-![https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg](https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg)
-
-
-![https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg](https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg)
-
-
 ## REFERENCES
 
 
 https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/
+
+For colour sensing in pick and place robot refer the site below
+
+https://ams.com/color-sensors-proximity-detection
 
 
 
