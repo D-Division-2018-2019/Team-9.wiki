@@ -8,27 +8,36 @@ Psst. What if you were told that it is now possible for you to have more than tw
 Behold the Pick-and-Place Robotic Arm!
 
 ## *APPARATUS NEEDED
-______________________________________________________________________________________________________________________
-|_________________________________|___________________________________________________________________________________|                                                                                                                    
 
+1.evive
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+2.Robotic arm kit
+Sub parts:
+ * 2 Metal Servo and accessories
+*  2 Micro Servo and accessories 
+*  1 Acrylic Part: Top Inner Bearing Disc
+*  1 Acrylic Part: Outer Bearing Disc 
+*  1 Acrylic Part: Bottom Inner Bearing Disc
+*  2 Acrylic Part: Middle Inner Bearing Disc
+*  3 Acrylic Part: Middle Outer Bearing Disc
+*  1 Acrylic Part: Racquet Shaped Link -1 
+*  1 Acrylic Part: Racquet Shaped Link -2
+*  1 Acrylic Part: Support Link
+*  1 Acrylic Part: Servo Holder 
+*  1 Acrylic Part: Gripper Plate
+*  1 Acrylic Part: Gripper Part1
+*  1 Acrylic Part: Gripper Part2
+*  1 Acrylic Part: Gripper Part 
+*  1 Acrylic Part: Gripper Claw 1
+*  1 Acrylic Part: Gripper Claw 2
+*  2 Acrylic Part: Gripper Link
+*  1 Bearing, 3 M2 bolts of 12 mm
+*  35 M3 bolts of 8 mm
+*  8 M3 bolts of 20 mm
+*  10 M4 bolts of 16 mm
+*  2 M2 Nuts
+*  5 M3 Nuts
+*  6 M4 Nuts                                                                                                     
 
 ## * CONSTRUCTION
 ### Step 1: Assembling the Base of Robotic Arm
@@ -162,3 +171,36 @@ Step 14: Controlling the Robotic Arm Using Evive Potentiometers and Slide Switch
 5. Gripper Servo is controlled using slide switch 2
 6. This program also shows the variable voltage on the screen. 
 Caution: The robotic arm should operate at 6V using a 2A power supply.
+
+## Images
+![https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
+
+![https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg](https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg)
+
+![https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg](https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg)
+
+
+![https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg](https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg)
+
+
+## REFERENCES
+
+
+https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
