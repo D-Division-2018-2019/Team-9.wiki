@@ -1,4 +1,4 @@
-# Gathering Pertinent Information
+### # Gathering Pertinent Information
 
 ## * INTRODUCTION
 Now a day’s robots are very useful in various industrial and domestic operations using different mechanisms such as hydraulic, kinematic chain etc. I have made a functional robot that can be used in pick and place operation such as loading and unloading machines, placing components on circuit boards, moving parts off conveyor belts etc. using stud mechanism which is very simple, cheap and easy to manufacture. Use of this mechanism can replace other costly and complex mechanisms.
@@ -114,7 +114,7 @@ Place the assembly of the Link on the base as shown & fasten using M3 bolts of 8
 5. Slide the micro servo into the servo holder as shown and then fix it in place using M2 bolts of 12mm length.
 
 
-Step 9: Assembling the Gripper
+###Step 9: Assembling the Gripper
 
 1. Insert another micro servo into the slot on the gripper plate as shown, then affix it there using M2 bolts of 8mm length and M2 nuts. 
 2. Fasten 15mm standoffs to the plate using M3 bolts of 8mm length. 
@@ -127,7 +127,7 @@ Step 9: Assembling the Gripper
 
 
 
-Step 10: Attaching the Gripper Claw
+###Step 10: Attaching the Gripper Claw
 
 1. Bring together gripper claw 1, gripper link and a one-sided micro servo horn in the configuration shown.
 2.  First, fasten gripper link to the one-sided micro servo horn using the self-threading M2 bolt from micro servo accessories. Keep in mind, protruded end of servo horn should be facing the servo. 
@@ -162,7 +162,7 @@ Connect four motors according to the following:
 3. Gripper Servo – Digital Pin 10; 
 4. Link 2 Servo – Digital Pin 9.
 
-Step 14: Controlling the Robotic Arm Using Evive Potentiometers and Slide Switches 
+###Step 14: Controlling the Robotic Arm Using Evive Potentiometers and Slide Switches 
 
 1. In this program we are controlling the robotic arm using potentiomters and slide switch.
 2. Base Servo is controlled using potentiometer 1 
