@@ -6,7 +6,7 @@ Now a day’s robots are very useful in various industrial and domestic operatio
 ##  What are the existing solutions to the problem? 
 It's night-time and you're on your desk, burning the midnight oil to finish off with your project which is due the next day. There are tons of things left to do and it seems to be taking forever to finish! Only if you had more than two hands!
 Psst. What if you were told that it is now possible for you to have more than two hands? What if you were told that there exists 'something' that could grab stuff for you and hand it over to you while you carry on with your work?
-Behold the Pick-and-Place Robotic Arm!
+Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are BLUETOOTH CONTROLLED PICK & PLACE ROBOTPick and Place Robotic Arm Implementation Using Arduino,Design and Implementation of Pick and Place Robotic Arm,Pick and place robot with stud mechanism,Design and Implementation of Pick and Place Robotic ArWireless Control of Pick and Place Robotic Arm Using an Android Application. 
 
 ## Have you gone through any DIY projects?
 Yes we have gone through DIY projects by instructables.com, forum.arduino.cc 
