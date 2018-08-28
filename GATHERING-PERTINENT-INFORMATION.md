@@ -192,7 +192,7 @@ The information regarding this is given in the link https://en.wikipedia.org/wik
  |2|Robotic base| Rs.500/-| Rs 790/-|
  |3|Colour sensors| Rs.400/-|Rs.600/-|
 
-## Refernces: 
+## References: 
 
  [1] Guangming Song. [2011] “Automatic Docking System for Recharging Home Surveillance Robots” IEEE Transactions on Consumer Electronics, Vol. 57, No. 2.
 
