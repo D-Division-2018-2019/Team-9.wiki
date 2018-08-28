@@ -6,7 +6,7 @@ Now a day’s robots are very useful in various industrial and domestic operatio
 ## Existing solutions to the problem: 
 It's night-time and you're on your desk, burning the midnight oil to finish off with your project which is due the next day. There are tons of things left to do and it seems to be taking forever to finish! Only if you had more than two hands!
 Psst. What if you were told that it is now possible for you to have more than two hands? What if you were told that there exists 'something' that could grab stuff for you and hand it over to you while you carry on with your work?
-Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are BLUETOOTH CONTROLLED PICK & PLACE ROBOT Pick and Place Robotic Arm Implementation Using Arduino,Design and Implementation of Pick and Place Robotic Arm,Pick and place robot with stud mechanism,Design and Implementation of Pick and Place Robotic ArWireless Control of Pick and Place Robotic Arm Using an Android Application. The automatically sensed pick and place robot with colour sensors are RGB LED are the best pick and place robot in the existing world.
+Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are BLUETOOTH CONTROLLED PICK & PLACE ROBOT[1], Pick and Place Robotic Arm Implementation Using Arduino[2], Design and Implementation of Pick and Place Robotic Arm[3], Pick and place robot with stud mechanism[4], Design and Implementation of Pick and Place Robotic ArWireless Control of Pick and Place Robotic Arm Using an Android Application[5]. The automatically sensed pick and place robot with colour sensors are RGB LED are the best pick and place robot in the existing world.
 
 ## DIY Projects
 Yes we have gone through DIY projects by instructables.com, forum.arduino.cc 
@@ -99,15 +99,10 @@ These will be the direct solutions for the need statement which will give us the
 
 
 
-## Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 2 such observations, for each observation give a brief description with images. 
 
-![https://www.bing.com/images/search?view=detailV2&ccid=%2fX3epNGy&id=2B29A27B010919764004F2649D57CF3B709B911A&thid=OIP.OtXMQUfhZy_UHjMm2tG7MAHaHa&mediaurl=http%3a%2f%2fupload.wikimedia.org%2fwikipedia%2fcommons%2f8%2f8a%2fAutomation_of_foundry_with_robot.jpg&exph=400&expw=400&q=pick+and+place+robot+by+automation&simid=608034481061564187&selectedIndex=0&qft=+filterui%3alicense-L2_L3_L4_L5_L6_L7](https://www.bing.com/images/search?view=detailV2&ccid=%2fX3epNGy&id=2B29A27B010919764004F2649D57CF3B709B911A&thid=OIP.OtXMQUfhZy_UHjMm2tG7MAHaHa&mediaurl=http%3a%2f%2fupload.wikimedia.org%2fwikipedia%2fcommons%2f8%2f8a%2fAutomation_of_foundry_with_robot.jpg&exph=400&expw=400&q=pick+and+place+robot+by+automation&simid=608034481061564187&selectedIndex=0&qft=+filterui%3alicense-L2_L3_L4_L5_L6_L7)
 
-It can be used in drilling.
 
-![https://www.bing.com/images/search?view=detailV2&ccid=VhSnqkJL&id=A3C27872F2EA2F55A014E3B4D45EEB092B5FE97C&thid=OIP.x8h9inNwNamF86G7VruTSAHaFj&mediaurl=http%3a%2f%2fi.stack.imgur.com%2fRqzaB.jpg&exph=480&expw=640&q=pick+and+place+robot+by+automation&simid=608026105849381290&selectedIndex=1&qft=+filterui%3alicense-L2_L3_L4_L5_L6_L7](https://www.bing.com/images/search?view=detailV2&ccid=VhSnqkJL&id=A3C27872F2EA2F55A014E3B4D45EEB092B5FE97C&thid=OIP.x8h9inNwNamF86G7VruTSAHaFj&mediaurl=http%3a%2f%2fi.stack.imgur.com%2fRqzaB.jpg&exph=480&expw=640&q=pick+and+place+robot+by+automation&simid=608026105849381290&selectedIndex=1&qft=+filterui%3alicense-L2_L3_L4_L5_L6_L7)
 
-It can be used in industry.
 
  ## Calculate cost estimation for the existing solution.
 
