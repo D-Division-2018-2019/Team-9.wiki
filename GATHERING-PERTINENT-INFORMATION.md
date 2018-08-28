@@ -4,19 +4,18 @@
 Now a day’s robots are very useful in various industrial and domestic operations using different mechanisms such as hydraulic, kinematic chain etc. I have made a functional robot that can be used in pick and place operation such as loading and unloading machines, placing components on circuit boards, moving parts off conveyor belts etc. using stud mechanism which is very simple, cheap and easy to manufacture. Use of this mechanism can replace other costly and complex mechanisms.
 
 ## Existing solutions to the problem: 
-It's night-time and you're on your desk, burning the midnight oil to finish off with your project which is due the next day. There are tons of things left to do and it seems to be taking forever to finish! Only if you had more than two hands!
-Psst. What if you were told that it is now possible for you to have more than two hands? What if you were told that there exists 'something' that could grab stuff for you and hand it over to you while you carry on with your work?
-Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are BLUETOOTH CONTROLLED PICK & PLACE ROBOT[1], Pick and Place Robotic Arm Implementation Using Arduino[2], Design and Implementation of Pick and Place Robotic Arm[3], Pick and place robot with stud mechanism[4], Design and Implementation of Pick and Place Robotic ArWireless Control of Pick and Place Robotic Arm Using an Android Application[5]. The automatically sensed pick and place robot with colour sensors are RGB LED are the best pick and place robot in the existing world.
+It's night-time and you're on your desk, burning the midnight oil to finish off with your project which is due the next day. There are tons of things left to do and it seems to be taking forever to finish! Only if you had more than two more hands! . What if you were told that it is now possible for you to have more than two hands? What if you were told that there exists 'something' that could grab stuff for you and hand it over to you while you carry on with your work?
+Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are BLUETOOTH CONTROLLED PICK & PLACE ROBOT, Pick and Place Robotic Arm Implementation Using Arduino, Design and Implementation of Pick and Place Robotic Arm, Pick and place robot with stud mechanism, Design and Implementation of Pick and Place Robotic Wireless Control of Pick and Place Robotic Arm Using an Android Application[1-34]. The automatically sensed pick and place robot with colour sensors are RGB LED are the best pick and place robot in the existing world.
 
 ## DIY Projects
 Yes we have gone through DIY projects by instructables.com, forum.arduino.cc 
 
-## COMPONENTS OF PARTS USED 
+## Information collected by various sources 
 
 
 Sl.no|Components of parts used|Mechanism/working principle used|Links|
 -----|-----------------------|--------------------------------|-----|
-(1)|Evive|Programming by arudino|  http://thestempedia.com/projects|
+(1)|Evive|Programming by arduino|  http://thestempedia.com/projects|
 (2)|Robotic arm kit|Induction motor| http://thestempedia.com/projects|
 (3)|Sub parts:|
   |a.|2 Metal Servo and accessories|
@@ -44,9 +43,10 @@ Sl.no|Components of parts used|Mechanism/working principle used|Links|
   |w.|2 M2 Nuts
   |x.|5 M3 Nuts
   |y.|6 M4 Nuts 
-(4)|Pick and place robot basement||https://en.wikipedia.org/wiki/Robot|
+(4)|Pick and place robot basement| Using nut and bolt mechanism |https://en.wikipedia.org/wiki/Robot|
+(5)|Colour sensors| Sparkfun and Adafruit|https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/|
 
-## Direct solutions are available for the need statements with brief description
+## Material description with images and their mechanism 
 
 ### Robotic arm kit:
 
@@ -82,9 +82,9 @@ Step 15: Controlling the Robotic Arm Using Evive Potentiometers and Slide Switch
 
 
 
+Images
 
 
-## Images
 1)![https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
 
 2)![https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg](https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg)
@@ -94,142 +94,131 @@ Step 15: Controlling the Robotic Arm Using Evive Potentiometers and Slide Switch
 
 4)![https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg](https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg)
 
+The pick and place robot functions finally after manufacturing and running on arudino
+Figure 1,2,3,4 are the pick and place robotic arm designs[35]
 
-These will be the direct solutions for the need statement which will give us the clear idea about the image.
+### Colour sensors:
 
-
- ## Calculate cost estimation for the existing solution.
-
-It may cost around 4000 rupees. 
-                                                                                                   
-## CONSTRUCTION
-### 
-1. Place 30 mm stand-offs on the base. Fasten using M3 bolts of 8mm length. 
-2. Take the bottom outer bearing disc and slide it over standoffs. 
-3. Mount bottom inner bearing disc on stand-offs. 
-4. Align the disc such that smaller holes are in line with the stand-offs. 
-5. Put the bearing on top of bottom inner bearing disc. Observe how disc supports the bearing from beneath. 
-6. Next, place the two middle inner bearing discs. These will perfectly fit inside the bearing.
-
-Note1: Do understand that it was necessary to slide down the bottom outer bearing disc earlier. You won’t be able to do it now due to diameter differences.
-
-Note2: Observe how the bearing has been clamped between the top and bottom inner bearing discs.
-
-
-### 
-1. Mount servo horn on top inner bearing disc using self-threading M2 (“M2” represents a diameter of 2mm) screws of 8mm length. 
-2. These screws can be found in servo accessories.
-3. Be careful about holes you are mounting the horn on (use holes closer to disk centre). 
-4. Seat the “servo horn & top inner bearing disc” assembly on top of bearing as shown. 
-5. Make sure all smaller holes in these discs are aligned since we will fasten them all together using 20mm M3 bolts.
-
-Note1: Do understand that it was necessary to slide down the bottom outer bearing disc earlier. You won’t be able to do it now due to diameter differences.
-
-Note2: Observe how the bearing has been clamped between the top and bottom inner bearing discs.
-
-### 
-
-1. Place the middle outer bearing discs first and then top outer bearing disc as shown.
-2. The middle discs will have a larger inner diameter compared to the top and bottom ones.
-3. The inner diameters of the middle discs will be equal to the bearing’s outermost diameter. 
-4. Slide up the bottom outer bearing disc, align the holes in the discs and stack them. 
-5. Thus, sandwiching the bearing as the top and bottom bearing discs have a smaller inner diameter compared to the bearing’s outermost diameter. 
-6. Place 20 mm stand-offs on the top and fasten the M3 bolts of 20mm length from the bottom. Your base is completed now.
-
-### 
-1. Place servo motor into the slot available on racquet-shaped link 1.
-2. Be careful about the positioning and the orientation of the servo. 
-3. Fasten the servo to the link using M4 bolts of 16mm length and nuts. 
-4. The head of the servo pointing upwards.
-5. Don’t let this confuse you; the head actually goes into the slot in the horn. 
-6. Attach M3 bolts of 8mm length and 20mm standoffs to the link.
-
-### 
-1. This is the orientation in which we will place the completed link upon our base.
-2. Note the free holes through which we will drive the screws to fix it to the base.
-
-### 
-1.Place the assembly of the Link on the base as shown & fasten using M3 bolts of 8mm length.
-2.Keep in mind that you’ve set servo at 90 degrees before assembling (connect the servo to evive, go to control > servo and set servo at 90 degrees). 
-3.Observe how the head of the servo goes into the servo horn.
-4.We have to ensure proper locking between the servo head and servo horn. To do this, drive a bolt into the centre of the horn (find this in servo accessories) through the bottom of the base (through the large hole) and fasten it.
-5.It is important to ensure that your servo motor does not move vertically and exhibits only rotary motion while in operation.
-
-### Place the assembly of the Link on the base as shown & fasten using M3 bolts of 8mm length.
-1.Keep in mind that you’ve set servo at 90 degrees before assembling (connect the servo to evive, go to control > servo and set servo at 90 degrees). 
-2.Observe how the head of the servo goes into the servo horn. We have to ensure proper locking between the servo head and servo horn.
-3.To do this, drive a bolt into the centre of the horn (find this in servo accessories) through the bottom of the base (through the large hole) and fasten it.
-4.It is important to ensure that your servo motor does not move vertically and exhibits only rotary motion while in operation.
-
-### 
-1. Take the supporting link and attach a servo horn to it as shown. 
-2. Fasten the horn with M2 bolts of 8mm length. 
-3. Fit the servo holder into the rectangular slots provided on the supporting link. 
-4. Insert M3 nuts into the slots provided in the servo holder and fasten with M3 bolts of 8mm length. 
-5. Slide the micro servo into the servo holder as shown and then fix it in place using M2 bolts of 12mm length.
-
-
-### 
-
-1. Insert another micro servo into the slot on the gripper plate as shown, then affix it there using M2 bolts of 8mm length and M2 nuts. 
-2. Fasten 15mm standoffs to the plate using M3 bolts of 8mm length. 
-3. Insert gripper part 1 into the thin slot provided on the gripper plate. 
-4. Note that this part is not symmetric and the small square slots are nearer to one end than to the other. 
-5. Slide gripper part 2 (with a thin slit) onto the protrusion on gripper part 1. 
-6. Notice that gripper part 2 has holes 3mm in diameter so that threaded part of standoffs may pass through it. Fasten these parts using M3 nuts. 
-7. Insert gripper part 3 into the rectangular holes of gripper part 1 as shown and place M3 nuts and fasten using M3 bolts of 12mm length. 
-8. Now attach a micro servo horn on gripper part 3 with its holes aligned with the holes on gripper part 3 and fasten with self-threading M2 bolts of 8mm length (from micro servo accessories).
+For more information about sensors refer the link https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/
 
 
 
-### 
-1. Bring together gripper claw 1, gripper link and a one-sided micro servo horn in the configuration shown.
-2.  First, fasten gripper link to the one-sided micro servo horn using the self-threading M2 bolt from micro servo accessories. Keep in mind, protruded end of servo horn should be facing the servo. 
-3. Next, insert the M3 bolt of 12mm length to gripper claw 1. Hold the “gripper link and servo horn” assembly intact. 
-4. Then insert gripper link 1 onto this bolt and fasten an M3 lock nut on the same.
-5.  Ensure that the links are movable about the bolt but they shouldn’t be too loose. 
-6. Now lock the one-sided micro servo horn and the free servo head using the self-threading bolt from micro servo accessories. Ensure the micro servo is at 90 degrees before assembling. 
-7. Now, note that there is a free hole on the gripper plate and that gripper claw 1 is in front of the other hole. Intuitively, place gripper claw 2 on the other hole. Now, M4 bolts of 16mm length in both these holes and fasten using M4 lock nuts.
-8.  Keep in mind that claws aren’t too loose but are free to rotate about these bolts.
-9. Rejoice! For the most sophisticated part is complete!
-
-### 
-1. The micro servo horn on the assembly is still free.
-2.  We left a micro servo head free too in step 9, where we started making the gripper. Use bolts from micro servo accessories to lock both of these together (ensure micro servo is at 90 degrees before fixing), hence fixing the gripper to the supporting link through the micro servo. 
-3. Now, attach 20mm standoffs to supporting link and fasten M3 bolts of 8mm length, subsequently bring link 2, align it with the standoffs and fasten M3 bolts of 8mm length.
-4. Now, we have assembled the second link with the gripper.
-5.  All that remains now is to attach this with the first link.
-
-### 1. Now, set the servo angle to 180 degrees.
-2.  There is another horn at the bottom of the supporting link which has to be connected to a servo head.
-3.  Also, recall that there is a free servo head in the first link. Simply lock the two with a bolt from servo accessories and the robot will be complete.
-4. The assembly is complete now!
-
-### Connect four motors according to the following:
-1. Base Servo – Channel 1; 
-2. Link 1 Servo – Channel 2; 
-3. Gripper Servo – Digital Pin 10; 
-4. Link 2 Servo – Digital Pin 9.
-
-###  
-
-1. In this program we are controlling the robotic arm using potentiomters and slide switch.
-2. Base Servo is controlled using potentiometer 1 
-3. Link 1 Servo is controlled using potentiometer 2 
-4. Link 2 Servo is controlled using slide switch 1 
-5. Gripper Servo is controlled using slide switch 2
-6. This program also shows the variable voltage on the screen. 
-Caution: The robotic arm should operate at 6V using a 2A power supply.
-
-## REFERENCES
 
 
-1.https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/
+### Robotic base:
 
-For colour sensing in pick and place robot refer the site below
+The information regarding this is given in the link https://en.wikipedia.org/wiki/Robot
 
-2.https://ams.com/color-sensors-proximity-detection
 
+
+
+
+
+ ##  Cost estimation 
+ |Sl.no| Parts| Online price| Retail price|
+ |-----|------|-------------|-------------|
+ |1|Robotic arm kit with sub components| Rs.7698/-|Rs.8000/-|
+ |2|Robotic base| Rs.500/-| Rs 790/-|
+ |3|Colour sensors| Rs.400/-|Rs.600/-|
+
+## Refernces: 
+
+ [1] Guangming Song. [2011] “Automatic Docking System for Recharging Home Surveillance Robots” IEEE Transactions on Consumer Electronics, Vol. 57, No. 2.
+
+ [2] JingFuJin and Shang Li Yuen. [2013] “A Practical Robotic Grasper With Robust Performance for pick and place tasks” IEEE transactions on industrial electronics, vol. 60, no. 9
+
+ [3] KangGeon Kim,Ji-Yong Lee and Bum-Jae You. [2011] “Providing Services Using Network-Based Humanoids in a Home Environment” IEEE Transactions on Consumer Electronics, Vol. 57, No. 4.
+
+ [4] Leon Bodenhagen and Andreas R.Fugl. [2014] “An Adaptable Robot Vision System Performing Manipulation Actions With Flexible Objects” IEEE transactions on              
+
+ [5] Jacquier E, Polson NG, Rossi PE (1993) Priors and models for multivariate stochastic volatility. Unpublished manuscript, Graduate School of Business, University of Chicago. 
+ 
+ [6] L. Righetti, A. Ijspeert, Design methodologies for central pattern generators: an application to crawling humanoids, in: G.S. Sukhatme, S. Schaal, W. Burgard, D. Fox (Eds.), Proceedings of Robotics: Science and Systems, MIT Press, 2006. 
+ 
+[7] Stuart Russell and Peter Norvig. Artificial Intelligence: A Modern             Approach (Second Edition). Prentice Hall, 2003. 
+ 
+[8]  Lu SQ, Ito T, Voges K (2008) An analysis of long memory in the SSE’s      component index. 9th International Business Information Management      Association Conference. Information Management in Modern Organizations: Trends and Challenges. Morocco, pp 910–960. 
+ 
+[9]  R.M. Haralick, L.G. Shapiro, Computer and Robot Vision, vol. I, Addison        Wesley,1992. 
+ 
+[10]  V.N. Vapnik, Statistical Learning Theory, Wiley-Interscience, 1998. 
+ 
+[11] R.R. Murphy, An Introduction to AI Robotics, The MIT Press, 2000, USA. 
+ 
+[12]  Y. Nagai, K. Rohlfing, Can motionese tell infants and robots what to  imitate, in: Proceedings of the 4th International Symposium on Imitation  in Animals and Artifacts, AISB, 2007, pp. 274–302. 
+ 
+[13] G. Pezzulo, G. Baldassarre, M. Butz, C. Castelfranchi, J. Hoffmann, From actions to goals and vice-versa: theoretical analysis and models of the ideomotor principle and tote, in: Anticipatory Behavior in Adaptive Learning Systems,Springer Verlag, 2007. 
+ 
+[14] F. Wörgötter, A. Agostini, N. Krüger, N. Shylo, B. Porr, Cognitive agents a procedural perspective relying on the predictability of object- actioncomplexes,OACs, Robotics and Autonomous Systems 57 (2009) 410– 419. 
+ 
+[15] L. Montesano, M. Lopes, A. Bernardino, J. Santos-Victor, Learning object affordances: from sensory-motor maps to imitation, IEEE Transactions on Robotics , 2008). 
+ 
+[16] John Iovine.,“Robots,Androids, andAnimations 12 Incredible Projects You Can Build”, Second Edition,McGraw-Hill.2002
+
+[17] Mohamed Naufal bin Omar,“Pick and place robotic arm controlled by Computer”, UniversititeknikalMalaysia, Melaka April 2007.
+ 
+[18] Yanjianghuang, ryosukechiba, tamioarai, tsuyoshiueyama and junota. ,“Integrateddesign of multi-robot system for pick-and-place tasks”, Proceeding of theIEEE International conference on robotics and biomimetic (ROBIO) Shenzhen, china, December 2013.
+
+[19] Sungwookmoon ,youngjinkim, ho junmyeong , changsookim, namjucha,and dong hwankim . ,“Implementation of smart phone environment remote controland monitoring System for android operating system-based robot platform” ,The 8thinternational conference on ubiquitous robots and ambient intelligence (URAI 2011) Tc1-1 Nov. 23-26, 2011 in songdoconventia, incheon, korea 978-1-4577-0723-0 / 11 /$26.00 2011 IEEE 
+
+[20] ATMEL ATmega48A/PA/88A/PA/168A/PA/328/P [DATASHEET] 2 Atmel-8271I-AVR- ATmega-Datasheet10/2014.
+
+[21] SGS Thomson Microelectronics L293D - L293DD [DATASHEET] PUSH-PULLFOUR CHANNEL DRIVER WITH DIODE .June 1996. 
+
+[22] Fairchild semiconductor KA78XX/KA78XXA 3-Terminal 1A Positive Voltage Regulator Data sheet.2001 Fairchild Semiconductor Corporation. 
+
+[23] http://en.wikipedia.org/wiki/Android_(operating_system). April 2015. 
+
+[24] https://play.google.com/store/apps/details?id=com.gundel.bluecontrol&hl=en  .April 2015. [10] http://en.wikipedia.org/wiki/Arduino Programmer. April 2015
+
+
+[25] Vishnu R.kale, V.A. kulkarani, (2013) “Object Sorting System Using Robotic Arm” International Journal of Advanced Research in Electrical, Electronics and Instrumentation Engineering, Vol. 2, Issue 7.
+
+[26] Shyam.R.Nair, (2012) “Design of an Optically Controlled Robotic Arm for Picking and Placing an Object”, International Journal for Scientific and Research Publications, Vol 2, Issue 4.  
+
+[27] Bikarna pokharel, (2013) “Machine Vision and Object Sorting” Automotive Engineering. 
+
+[28] Mohd Ashiq Kamaril Yusoff, Reza Ezuan Samin, Babul Salam Kader Ibrahim, (2012) “Wireless Mobile Robotic Arm”,       
+
+
+[29]International Symposium on Robotics and Intelligent Sensors. 
+  
+ 
+[30] National Instruments, “IMAQ Vision for LabVIEW user manual” 
+
+[31] Waquar Mazhar (2013), “Haptics Based Gesture Controlled Robot” International Journal of Engineering and Technology, Vol(6) 
+
+[32] Vivek Bhojak, Girish Kumar Solanki, Sonu Daultani June(2015), “Gesture Controlled Mobile Robotic Arm Using Accelerometer”, International Journal of Innovative Research in Science Engineering and Technology, Vol(4), Issue 6. 
+
+[33] Ruben Posada-Gomez, Oscar Osvaldo Sandoval-Gonzalez, Albino Martinez Sibaja, Otneil and Giner, “ Digital Image Processing Using LabView”, www.intechopen.com. 
+
+[34] Shahed Shojaeipour, Sallehuddin Mohamed Haris, Elham Gholami and Ali Shojaeipour, “Webcam- based Mobile Robot Path Planning using Voronoi Diagrams and Image Processing”, International Conference on Applications of Electrical Engineering. [10 ]NXP B. V. (founded by Philips) (2008). “UM10114 LPC21xx and LPC22xx User Manual”, Rev. 03- 2 April 2008.
+
+[35](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
+    (https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg)
+    (https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg)
+    (https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                    
 
 
 
