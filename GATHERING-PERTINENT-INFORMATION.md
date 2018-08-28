@@ -9,7 +9,7 @@ Psst. What if you were told that it is now possible for you to have more than tw
 Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are BLUETOOTH CONTROLLED PICK & PLACE ROBOTPick and Place Robotic Arm Implementation Using Arduino,Design and Implementation of Pick and Place Robotic Arm,Pick and place robot with stud mechanism,Design and Implementation of Pick and Place Robotic ArWireless Control of Pick and Place Robotic Arm Using an Android Application. 
 
 ## Have you gone through any DIY projects?
-Yes we have gone through DIY projects by instructables.com, forum.arduino.cc 
+Yes we have gone through DIY projects by instructables.com,mechatronics.com,engineersgarage.com
 
 ## What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects). 
 
