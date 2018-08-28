@@ -44,7 +44,7 @@ It can be concluded that, for this case study, tighter performance requirements 
 
 (PDF) Mechatronic design concept and its application to pick-and-place robotic systems.
  Available from: https://www.researchgate.net/publication/257810833_Mechatronic_design_concept_and_its_application_to_pick-and-place_robotic_systems [accessed Aug 28 2018].
-##Conventionally, wireless controlled robots uses circuits, which have a drawback of limited working range, limited frequency range and limited control. 
+## Conventionally, wireless controlled robots uses circuits, which have a drawback of limited working range, limited frequency range and limited control. 
 Use of mobile phones for robotic control can overcome these limitations. It provides the advantages of robust control,
  working range as large as the coverage area of the service provider, no interference with other controllers and up to twelve controls.
 
