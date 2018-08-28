@@ -93,36 +93,15 @@ Step 15: Controlling the Robotic Arm Using Evive Potentiometers and Slide Switch
 
 
 4)![https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg](https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg)
-5)![https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fwww.foodengineeringmag.com%2Fext%2Fresources%2FIssues%2F2015%2FJanuary-2015%2FRise-of-Automation%2Ffex0115rob3_slide.jpg&imgrefurl=https%3A%2F%2Fwww.foodengineeringmag.com%2Farticles%2F93290-the-rise-of-robotic-automation&docid=1Bz3dCVA4xXkPM&tbnid=0BSUGY4ttcx-7M%3A&vet=10ahUKEwjSr_fS94_dAhWKLo8KHfeoBekQMwhaKBQwFA..i&w=615&h=350&bih=759&biw=1536&q=image%20processing%20based%20pick%20and%20place%20robot&ved=0ahUKEwjSr_fS94_dAhWKLo8KHfeoBekQMwhaKBQwFA&iact=mrc&uact=8
+5)
+![](https://goo.gl/images/YS2jCF)
 These will be the direct solutions for the need statement which will give us the clear idea about the image.
-
-
-
-
-
-
-
 
 
  ## Calculate cost estimation for the existing solution.
 
 It may cost around 4000 rupees. 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-                                                                                                    
-
+                                                                                                   
 ## CONSTRUCTION
 ### 
 1. Place 30 mm stand-offs on the base. Fasten using M3 bolts of 8mm length. 
