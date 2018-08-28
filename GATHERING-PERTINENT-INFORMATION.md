@@ -250,7 +250,7 @@ The information regarding this is given in the link https://en.wikipedia.org/wik
 [https://www.youtube.com/watch?v=lu735ECpGXc](https://www.youtube.com/watch?v=lu735ECpGXc)
 
 
- [37][automated pick and place](https://www.youtube.com/watch?v=ykByBydPCe4)
+ [37][Automated pick and place](https://www.youtube.com/watch?v=ykByBydPCe4)
 
 
 
