@@ -66,7 +66,7 @@ _Based on the information gathered through interaction with client,initial surve
 
 ## Identify constraints
  
-1.Cost of pick and place robot should not exceed Rs 40000/-.
+1.Cost of pick and place robot should not exceed Rs 4000/-.
 
 2.It should have wheels for easy transportation.
 
