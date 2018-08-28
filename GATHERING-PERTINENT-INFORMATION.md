@@ -8,7 +8,52 @@ It's night-time and you're on your desk, burning the midnight oil to finish off 
 Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are BLUETOOTH CONTROLLED PICK & PLACE ROBOT, Pick and Place Robotic Arm Implementation Using Arduino, Design and Implementation of Pick and Place Robotic Arm, Pick and place robot with stud mechanism, Design and Implementation of Pick and Place Robotic Wireless Control of Pick and Place Robotic Arm Using an Android Application[1-34]. The automatically sensed pick and place robot with colour sensors are RGB LED are the best pick and place robot in the existing world.
 
 ## DIY Projects
-Yes we have gone through DIY projects by instructables.com, forum.arduino.cc 
+Yes we have gone through DIY projects by instructables.com, forum.arduino.cc
+## Pick N Place robot is a basic level robot for beginners and leaders to learn all about the laws & concepts of Physics, Electronics & Mechanics hence it helps one to inherit this knowledge as one is implementing it. It helps you to get a feel of what robotics is all about.
+
+Features:
+
+Arduino programming
+Bluetooth Application based Android smartphone control
+Wheel with track belt drive
+Pick and place operation by gripper
+Easy circuit implementation
+
+
+Robotic arm kit(which includes 4 geared motors, 4 wheels with track belts and arm gripper)
+Arduino Uno R3 board (or any other arduino board)
+HC05 or HC06 Bluetooth module
+2 X L293D motor driver IC
+12V Battery
+and
+
+Android Smartphone or Tablet
+Android App and Arduino code (download it from Github
+
+
+
+
+About Robot body: The Robotic arm kit is made of two section. The bottom driving unit takes the robot to left, right, forward and backward motion. The top gripper unit is to pick and place any object. The driving unit has two motors and also the gripper unit has two motors. The Robot is strong enough to handle a task like bomb diffusing, transporting, rescue operation etc.
+
+How It Works: The robot is connected to the smartphone via bluetooth and takes command from that. Each time when we touch the button on the screen of the phone, robot activates in action.
+
+The arduino board receives the command from the bluetooth module and provides the digital signal to the motor driver IC L293D. Motor driver IC takes signal from the arduino pins and drive the motors by using 12V battery power. Two motors are for grippers and the other two motors are for tracking wheel drivers.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
 
 ## Information collected by various sources 
 
