@@ -3,7 +3,7 @@
 ## 👍 INTRODUCTION 
 Now a day’s robots are very useful in various industrial and domestic operations using different mechanisms such as hydraulic, kinematic chain etc. I have made a functional robot that can be used in pick and place operation such as loading and unloading machines, placing components on circuit boards, moving parts off conveyor belts etc. using stud mechanism which is very simple, cheap and easy to manufacture. Use of this mechanism can replace other costly and complex mechanisms.
 
-## Existing solutions to the problem: 
+## 👍 Existing solutions to the problem: 
 It's night-time and you're on your desk, burning the midnight oil to finish off with your project which is due the next day. There are tons of things left to do and it seems to be taking forever to finish! Only if you had more than two more hands! . What if you were told that it is now possible for you to have more than two hands? What if you were told that there exists 'something' that could grab stuff for you and hand it over to you while you carry on with your work?
 Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are BLUETOOTH CONTROLLED PICK & PLACE ROBOT, Pick and Place Robotic Arm Implementation Using Arduino, Design and Implementation of Pick and Place Robotic Arm, Pick and place robot with stud mechanism, Design and Implementation of Pick and Place Robotic Wireless Control of Pick and Place Robotic Arm Using an Android Application[1-34]. The automatically sensed pick and place robot with colour sensors are RGB LED are the best pick and place robot in the existing world.
 
