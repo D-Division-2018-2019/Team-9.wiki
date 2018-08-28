@@ -38,6 +38,29 @@ About Robot body: The Robotic arm kit is made of two section. The bottom driving
 How It Works: The robot is connected to the smartphone via bluetooth and takes command from that. Each time when we touch the button on the screen of the phone, robot activates in action.
 
 The arduino board receives the command from the bluetooth module and provides the digital signal to the motor driver IC L293D. Motor driver IC takes signal from the arduino pins and drive the motors by using 12V battery power. Two motors are for grippers and the other two motors are for tracking wheel drivers.
+## Mechatronic design can be defined as the integrated design of mechanical systems and their embedded control system. Two main challenges in designing mechatronic systems are treated in this manuscript: challenges in modeling mechatronic systems and challenges in optimizing mechatronic systems. Modeling methodologies, model-reduction strategies, control system evaluation have been discussed in order to overcome some of the challenges regarding modeling issues. Regarding the optimization issues, two methodologies have been proposed: the nested and the direct strategies. In this manuscript, the design of a mixed kinematic pick-and-place robot demonstrates the main challenges regarding mechatronic design. It can be concluded that, for this case study, tighter performance requirements and robustness have been achieved using more advanced control strategies, such as the ones derived using model-based control design. These control strategies can only be considered when using the nested design strategy. In both strategies, design tradeoffs can be evaluated qualitatively and quantitatively aiding the designer during mechatronic design of robotic systems. 
+
+(PDF) Mechatronic design concept and its application to pick-and-place robotic systems. Available from: https://www.researchgate.net/publication/257810833_Mechatronic_design_concept_and_its_application_to_pick-and-place_robotic_systems [accessed Aug 28 2018].
+
+
+
+
+
+This is the most advance version of “Pick and Place Robot” perhaps and most popular and widely used in recent industries. A person from a remote place can comfortably control the motion of robotic arm without any wire connection.
+
+Again there are two systems one at the transmitter side in which a software program written in VC++ generates control signals. These signals are encoded and transmitted by RF transmitter chip. At another end RF receiver chip will demodulate these signals and decoder will decode it. Finally 89C51 will take desired controlling action on robotic arm.   
+
+This one is similar kind of project as pick n place robot but there are two major changes
+
+1)     The mechanical structure is wirelessly controlled from a remote computer
+
+2)     The mechanical structure a robotic arm is actually working instrument in industries not just simple project
+
+Here a man from a remote place of around 50-100 mts range sitting on his chair with his computer can easily control the mechanism by the keyboard or mouse. An ASK transmitter attached with computer transmits the controlling codes. These codes are received by ASK receiver, decoded and given to 89C51 which then controls the motion of robotic arm. So as per user command through computer the motion of robotic arm is controlled from a remote place without any wire connection.
+
+Exclusive Digi-key Tools
+Embedded computers Hardware Integrated Circuits Connectors Transducers Circuit Protection
+
 
 
 
