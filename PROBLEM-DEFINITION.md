@@ -33,7 +33,7 @@
 
 |Observation and from Lit.survey|Requirements|
 |-------------------------------|------------|
-|1)|what kind of sensor should be used |colour indentification sensor|
+|1)|what kind of sensor should be used |colour indentification sensor
 |2)||
 |3)||
 |4)||
