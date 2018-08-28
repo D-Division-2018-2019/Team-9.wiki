@@ -94,7 +94,7 @@ Step 15: Controlling the Robotic Arm Using Evive Potentiometers and Slide Switch
 
 4)![https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg](https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg)
 
-5)![](https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fcdn.instructables.com%2FFCQ%2FCT48%2FJ2832M65%2FFCQCT48J2832M65.LARGE.jpg&imgrefurl=https%3A%2F%2Fwww.instructables.com%2Fid%2FCARDBOARD-Robotic-Hydraulic-Arm%2F&docid=whtHs3C2YJeUiM&tbnid=aYv0vv7JYwgB9M%3A&vet=10ahUKEwjpgZ_Q-o_dAhVEs48KHdNADWkQMwhoKCIwIg..i&w=821&h=559&bih=759&biw=1536&q=instructables%20pick%20and%20place&ved=0ahUKEwjpgZ_Q-o_dAhVEs48KHdNADWkQMwhoKCIwIg&iact=mrc&uact=8)
+
 These will be the direct solutions for the need statement which will give us the clear idea about the image.
 
 
