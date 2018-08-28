@@ -33,9 +33,9 @@
 
 |Observation and from Lit.survey|Requirements|
 |-------------------------------|------------|
-|1)what kind of sensor should be used |colour indentification sensor|
-|2)||
-|3)||
+|1) kind of sensor should be used |colour indentification sensor|
+|2)Material used to through the object|circular arm|
+|3)Material used for Robo to go near an  pickuping object |wheels|
 |4)||
 
 ## 1.1 Identify client's objectives
@@ -70,6 +70,7 @@ _Based on the information gathered through interaction with client,initial surve
 1.Cost of pick and place robot should not exceed Rs 4000/-.
 
 2.It should have wheels for easy transportation.
+
 
 **Revised problem definition(1.2): "Design a pick and place robot which is safe, stable and affordable and of low cost and should be easily transported".**
 
