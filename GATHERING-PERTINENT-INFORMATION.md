@@ -80,7 +80,7 @@ It can be used in industry.
 
  ## Calculate cost estimation for the existing solution.
 
-It may cost around 10000 rupees. 
+It may cost around 4000 rupees. 
 
 
 
