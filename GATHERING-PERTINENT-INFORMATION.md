@@ -169,10 +169,10 @@ The pick and place robot functions finally after manufacturing and running on ar
 Figure 1,2,3,4 are the pick and place robotic arm designs[35]
 
 ### Colour sensors:
-1.https://www.vexrobotics.com/228-3012.html
+
 For more information about sensors refer the link https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/
-
-
+     And
+https://www.vexrobotics.com/228-3012.html
 
 
 
