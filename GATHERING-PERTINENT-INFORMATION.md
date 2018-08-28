@@ -174,7 +174,7 @@ For more information about sensors refer the link https://www.instructables.com/
      And
 https://www.vexrobotics.com/228-3012.html
 
-
+1.https://www.robotmesh.com/vexiq/sensors/vexiq-color-sensor
 
 ### Robotic base:
 
