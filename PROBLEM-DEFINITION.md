@@ -33,20 +33,20 @@
 
 |Observation and from Lit.survey|Requirements|
 |-------------------------------|------------|
-|1)What should be the dimensions of boxes should lifted of?|It should be 12,6,6[l,b,h]
-|2)At what height should the boxes lift by an robotic arm?|It should be less than 2.5 feet from the ground|
-|3)How many colours should pick and place robotic arm differentiate?|It should differentiate 3 colours such as Blue,Green and red|
-|4)|The distance should be less than 10 meters|
+|1)||
+|2)||
+|3)||
+|4)||
 
-## Identify client's objectives
+## 1.1 Identify client's objectives
 
-1)Safety (Use of silicon coated fire extinguisher to avoid explosion due to heating).
+1)Safety 
 
-2)Stable (It can be stable by using high quality materials).
+2)Stable
 
-3)Affordable (It must be of low cost and maintanance).
+3)Affordable 
 
-4)speed (using potentiometer speed can be controlled).
+4)speed 
 
 ## Priortize the identified design objectives
 
@@ -54,7 +54,7 @@ Priority among various objectives through called Pair-wise-Comparison Chart(PCC)
 
 |Goals|Safety|Stable|Affordable|speed|Score|
 |-----|------|------|----------|-----|-----|
-|Safety|***|1|1|1|2|
+|Safety|***|1|1|1|3|
 |Stable|1|***|0|1|2|
 |Affordable|0|0|***|1|1|
 |speed|1|1|1|***|3|
