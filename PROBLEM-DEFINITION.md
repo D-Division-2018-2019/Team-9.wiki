@@ -38,7 +38,7 @@
 |1) kind of sensor should be used |colour indentification sensor|
 |2)Material used to through the object|circular arm|
 |3)Material used for Robo to go near an  pickuping object |wheels|
-|4)||
+|4)control of robo|progamming|
 
 ## 1.1 Identify client's objectives
 
