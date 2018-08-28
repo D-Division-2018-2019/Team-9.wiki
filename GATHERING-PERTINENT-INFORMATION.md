@@ -11,7 +11,26 @@ Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are
 ## Have you gone through any DIY projects?
 Yes we have gone through DIY projects by instructables.com,mechatronics.com,engineersgarage.com
 
-## What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects). 
+## For the first time user, you have to install the android app on your smartphone or tablet. Now turn on the Robot by connecting the battery
+ and then turn on the bluetooth of your phone and search for the available devices and pair it. 
+Finally open the application and connect it with the Robot. Hence the Robot is ready to receive your command.
+
+
+Arduino UNO & Genuino UNO	
+Arduino UNO & Genuino UNO
+×	1	
+hc-05
+×	1	
+Jumper wires (generic)	
+Jumper wires (generic)
+×	1	
+Breadboard (generic)	
+Breadboard (generic)
+×	1	
+9v battery
+×	1	
+DC motor (generic)
+×	4	 
 
 ## APPARATUS NEEDED
 Sl.no|Components of parts used|Mechanism/working principle used|Links|
