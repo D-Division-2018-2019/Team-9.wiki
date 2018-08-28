@@ -164,7 +164,7 @@ Images
 
 
 4)![https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg](https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg)
-5)![](https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fksr-ugc.imgix.net%2Fassets%2F015%2F696%2F879%2Fb9078680270bc3d2c611506d4d034745_original.JPG%3Fw%3D1552%26h%3D873%26fit%3Dfill%26bg%3D000000%26v%3D1488373085%26auto%3Dformat%26q%3D92%26s%3Dcc9e76f83cd3490cc1325ae98b9e4864&imgrefurl=http%3A%2F%2Fwww.thepinsta.com%2Fhome-robot-arm_zgaq6*ix*tiYg9mGkOAUWz7aNN69UKIdZkhyPVBijBk%2F&docid=SHhzXMmaX-OsXM&tbnid=5z6pqa0lbsiMeM%3A&vet=10ahUKEwiby6W9lZDdAhUKQ48KHWcRAysQMwglKAAwAA..i&w=1552&h=873&itg=1&bih=759&biw=1536&q=robot%20arm%206%20axis&ved=0ahUKEwiby6W9lZDdAhUKQ48KHWcRAysQMwglKAAwAA&iact=mrc&uact=8)
+
 The pick and place robot functions finally after manufacturing and running on arudino
 Figure 1,2,3,4 are the pick and place robotic arm designs[35]
 
