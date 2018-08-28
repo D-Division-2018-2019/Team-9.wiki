@@ -94,7 +94,6 @@ Step 15: Controlling the Robotic Arm Using Evive Potentiometers and Slide Switch
 
 4)![https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg](https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg)
 
-5)![](https://goo.gl/images/YS2jCF)
 These will be the direct solutions for the need statement which will give us the clear idea about the image.
 
 
