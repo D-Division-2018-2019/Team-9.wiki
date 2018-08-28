@@ -46,21 +46,23 @@
 
 3)Affordable (It must be of low cost and maintanance).
 
+4)speed (using potentiometer speed can be controlled).
+
 ## Priortize the identified design objectives
 
 Priority among various objectives through called Pair-wise-Comparison Chart(PCC)
 
-|Goals|Safety|Stable|Affordable|Score|
-|-----|------|------|----------|-----|
-|Safety|0|1|1|2|
-|Stable|1|0|0|1|
-|Affordable|0|0|0|0|
-
+|Goals|Safety|Stable|Affordable|speed|Score|
+|-----|------|------|----------|-----|-----|
+|Safety|0|1|1|1|2|
+|Stable|1|0|0|1|2|
+|Affordable|0|0|0|1|1|
+|speed|1|1|1|0|3|
  Goals can be ranked in order of decreasing value of importance and hence it is safety, stable, affordable.
 
 _Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem statement formulated as follows_
 
-**"Design a pick and place robot which is safe, stable and affordable".**
+**"Design a pick and place robot which is safe, stable, affordable and speed".**
 
 ## Identify constraints
  
@@ -81,7 +83,7 @@ _Based on the information gathered through interaction with client,initial surve
 4.The robot should be fully automated.
 
 
-**Revised problem definition(1.3):"Design a attractive pick and place robot which is safe, stable and affordable and of low cost and should be easily transported.Further it should differentiate three colours and should lift the boxes and should work with both with both external battery and electricity and the robot should be fully automated".**
+**Revised problem definition(1.3):"Design a speed pick and place robot which is safe, stable and affordable and of low cost and should be easily transported.Further it should differentiate three colours and should lift the boxes and should work with both with both external battery and electricity and the robot should be fully automated".**
 
  
 
