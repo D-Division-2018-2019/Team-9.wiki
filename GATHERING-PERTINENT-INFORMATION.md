@@ -11,8 +11,8 @@ Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are
 ## Have you gone through any DIY projects?
 Yes we have gone through DIY projects by instructables.com,mechatronics.com,engineersgarage.com
 
-## For the first time user, you have to install the android app on your smartphone or tablet. Now turn on the Robot by connecting the battery
- and then turn on the bluetooth of your phone and search for the available devices and pair it. 
+## For the first time user, you have to install the android app on your smartphone or tablet. Now turn on the Robot by connecting the battery,
+  then turn on the bluetooth of your phone and search for the available devices and pair it. 
 Finally open the application and connect it with the Robot. Hence the Robot is ready to receive your command.
 
 
@@ -31,6 +31,19 @@ Breadboard (generic)
 ×	1	
 DC motor (generic)
 ×	4	 
+## Mechatronic design can be defined as the integrated design of mechanical systems and their embedded control system.
+
+ Two main challenges in designing mechatronic systems are treated in this manuscript: challenges in modeling mechatronic systems and challenges in optimizing mechatronic systems.
+ Modeling methodologies, model-reduction strategies, control system evaluation have been discussed in order to overcome some of the challenges regarding modeling issues.
+ Regarding the optimization issues, two methodologies have been proposed: the nested and the direct strategies.
+ In this manuscript, the design of a mixed kinematic pick-and-place robot demonstrates the main challenges regarding mechatronic design. 
+It can be concluded that, for this case study, tighter performance requirements and robustness have been achieved using more advanced control strategies,
+ such as the ones derived using model-based control design. These control strategies can only be considered when using the nested design strategy.
+ In both strategies, design tradeoffs can be evaluated qualitatively and quantitatively aiding the designer during mechatronic design of robotic systems.
+ 
+
+(PDF) Mechatronic design concept and its application to pick-and-place robotic systems.
+ Available from: https://www.researchgate.net/publication/257810833_Mechatronic_design_concept_and_its_application_to_pick-and-place_robotic_systems [accessed Aug 28 2018].
 
 ## APPARATUS NEEDED
 Sl.no|Components of parts used|Mechanism/working principle used|Links|
