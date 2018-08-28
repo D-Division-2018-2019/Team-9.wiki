@@ -30,7 +30,8 @@ Breadboard (generic)
 9v battery
 ×	1	
 DC motor (generic)
-×	4	 
+×	4
+https://youtu.be/ZZheS9Cbj4I	 
 ## Mechatronic design can be defined as the integrated design of mechanical systems and their embedded control system.
 
  Two main challenges in designing mechatronic systems are treated in this manuscript: challenges in modeling mechatronic systems and challenges in optimizing mechatronic systems.
@@ -44,6 +45,8 @@ It can be concluded that, for this case study, tighter performance requirements 
 
 (PDF) Mechatronic design concept and its application to pick-and-place robotic systems.
  Available from: https://www.researchgate.net/publication/257810833_Mechatronic_design_concept_and_its_application_to_pick-and-place_robotic_systems [accessed Aug 28 2018].
+
+https://youtu.be/B0oQB6HWP18
 ## Conventionally, wireless controlled robots uses circuits, which have a drawback of limited working range, limited frequency range and limited control. 
 Use of mobile phones for robotic control can overcome these limitations. It provides the advantages of robust control,
  working range as large as the coverage area of the service provider, no interference with other controllers and up to twelve controls.
@@ -57,6 +60,7 @@ In the project the pick and place robot is controlled by a mobile phone that mak
 
 Exclusive Digi-key Tools
 Embedded computers Hardware Integrated Circuits Connectors Transducers Circuit Protection
+https://youtu.be/8Fh4z7WfzBw
 ## APPARATUS NEEDED
 Sl.no|Components of parts used|Mechanism/working principle used|Links|
 -----|-----------------------|--------------------------------|-----|
