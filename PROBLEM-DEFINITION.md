@@ -63,7 +63,7 @@ Priority among various objectives through called Pair-wise-Comparison Chart(PCC)
 
 _Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem statement formulated as follows_
 
-**"Design a pick and place robot which is safe, stable, affordable and speed".**
+**"Design a pick and place robot which is safe and speed".**
 
 ## Identify constraints
  
