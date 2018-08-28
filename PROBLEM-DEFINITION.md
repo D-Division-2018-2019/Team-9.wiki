@@ -58,6 +58,7 @@ Priority among various objectives through called Pair-wise-Comparison Chart(PCC)
 |Stable|1|***|0|1|2|
 |Affordable|0|0|***|1|1|
 |speed|1|1|1|***|3|
+
  Goals can be ranked in order of decreasing value of importance and hence it is safety, stable, affordable.
 
 _Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem statement formulated as follows_
