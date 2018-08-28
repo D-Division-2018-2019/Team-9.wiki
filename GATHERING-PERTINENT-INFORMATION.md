@@ -29,6 +29,7 @@ and
 
 Android Smartphone or Tablet
 Android App and Arduino code (download it from Github
+https://youtu.be/ZZheS9Cbj4I
 
 
 
