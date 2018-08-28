@@ -60,6 +60,7 @@ Here a man from a remote place of around 50-100 mts range sitting on his chair w
 
 Exclusive Digi-key Tools
 Embedded computers Hardware Integrated Circuits Connectors Transducers Circuit Protection
+https://youtu.be/B0oQB6HWP18
 
 
 
