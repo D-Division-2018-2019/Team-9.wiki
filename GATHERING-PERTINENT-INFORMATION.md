@@ -28,8 +28,8 @@ HC05 or HC06 Bluetooth module
 and
 
 Android Smartphone or Tablet
-Android App and Arduino code (download it from Github
-https://youtu.be/ZZheS9Cbj4I
+Android App and Arduino code (download it from Github)
+
 
 
 
@@ -40,6 +40,7 @@ How It Works: The robot is connected to the smartphone via bluetooth and takes c
 
 The arduino board receives the command from the bluetooth module and provides the digital signal to the motor driver IC L293D. Motor driver IC takes signal from the arduino pins and drive the motors by using 12V battery power. Two motors are for grippers and the other two motors are for tracking wheel drivers.
 ## Mechatronic design can be defined as the integrated design of mechanical systems and their embedded control system. Two main challenges in designing mechatronic systems are treated in this manuscript: challenges in modeling mechatronic systems and challenges in optimizing mechatronic systems. Modeling methodologies, model-reduction strategies, control system evaluation have been discussed in order to overcome some of the challenges regarding modeling issues. Regarding the optimization issues, two methodologies have been proposed: the nested and the direct strategies. In this manuscript, the design of a mixed kinematic pick-and-place robot demonstrates the main challenges regarding mechatronic design. It can be concluded that, for this case study, tighter performance requirements and robustness have been achieved using more advanced control strategies, such as the ones derived using model-based control design. These control strategies can only be considered when using the nested design strategy. In both strategies, design tradeoffs can be evaluated qualitatively and quantitatively aiding the designer during mechatronic design of robotic systems. 
+https://youtu.be/ZZheS9Cbj4I
 
 (PDF) Mechatronic design concept and its application to pick-and-place robotic systems. Available from: https://www.researchgate.net/publication/257810833_Mechatronic_design_concept_and_its_application_to_pick-and-place_robotic_systems [accessed Aug 28 2018].
 
