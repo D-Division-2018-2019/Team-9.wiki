@@ -44,7 +44,19 @@ It can be concluded that, for this case study, tighter performance requirements 
 
 (PDF) Mechatronic design concept and its application to pick-and-place robotic systems.
  Available from: https://www.researchgate.net/publication/257810833_Mechatronic_design_concept_and_its_application_to_pick-and-place_robotic_systems [accessed Aug 28 2018].
+##Conventionally, wireless controlled robots uses circuits, which have a drawback of limited working range, limited frequency range and limited control. 
+Use of mobile phones for robotic control can overcome these limitations. It provides the advantages of robust control,
+ working range as large as the coverage area of the service provider, no interference with other controllers and up to twelve controls.
 
+ Although, the appearance and capabilities of robot vary vastly, all robots share the feature of a mechanical,
+ movables structure under some form of control. The control of robot involves three distant phases: perception, processing, action.
+ Generally, the preceptors are sensors mounted on the robot, processing is done by the on board microcontroller and the task is performed using motors or with some other actuators.
+
+
+In the project the pick and place robot is controlled by a mobile phone that makes a call to the mobile phone attached to the robot. In the course of a call, if any button is pressed a tone corresponding to the button pressed is heard at the other end called ‘Dual Tone Multiple frequency’ (DTMF) tone. The robot receives these tones with help of phone stacked in the robot. The received tone is processed by the microcontroller with the help of DTMF decoder IC MT8870. These IC sends a signals to the motor driver IC l293d which drives the motor in directions forward,  reverse, left, right, pick, release, up, down, rotate left, rotate right.
+
+Exclusive Digi-key Tools
+Embedded computers Hardware Integrated Circuits Connectors Transducers Circuit Protection
 ## APPARATUS NEEDED
 Sl.no|Components of parts used|Mechanism/working principle used|Links|
 -----|-----------------------|--------------------------------|-----|
