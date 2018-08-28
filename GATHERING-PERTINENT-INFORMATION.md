@@ -233,11 +233,11 @@ Caution: The robotic arm should operate at 6V using a 2A power supply.
 ## REFERENCES
 
 
-https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/
+1.https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/
 
 For colour sensing in pick and place robot refer the site below
 
-https://ams.com/color-sensors-proximity-detection
+2.https://ams.com/color-sensors-proximity-detection
 
 
 
