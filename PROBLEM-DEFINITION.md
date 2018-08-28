@@ -50,7 +50,7 @@
 
 4)speed 
 
-## Priortize the identified design objectives
+## 1.2Priortize the identified design objectives
 
 Priority among various objectives through called Pair-wise-Comparison Chart(PCC)
 
@@ -67,7 +67,7 @@ _Based on the information gathered through interaction with client,initial surve
 
 **"Design a pick and place robot which is safe and speed".**
 
-## Identify constraints
+## 1.3Identify constraints
  
 1.Cost of pick and place robot should not exceed Rs 4000/-.
 
