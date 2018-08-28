@@ -1,9 +1,9 @@
 # PROBLEM DEFINITION
 
-1)Designers: 1)Vinay Madgaonkar
-             2)Siddhant Shetty
-             3)Siddhiprasad Nagaralmath
-             4)Vikas L Tirakannanavar
+1)Designers: 1)Vinay Madgaonkar (438)
+             2)Siddhant Shetty (416)
+             3)Siddhiprasad Nagaralmath (418)
+             4)Vikas L Tirakannanavar (436)
 
 2)Client: Sanjeev Kavale.
 
@@ -36,7 +36,7 @@
 |1)What should be the dimensions of boxes should lifted of?|It should be 12,6,6[l,b,h]
 |2)At what height should the boxes lift by an robotic arm?|It should be less than 2.5 feet from the ground|
 |3)How many colours should pick and place robotic arm differentiate?|It should differentiate 3 colours such as Blue,Green and red|
-|4)What should be the distance between source and conveyer?|The distance should be less than 10 meters|
+|4)|The distance should be less than 10 meters|
 
 ## Identify client's objectives
 
@@ -54,10 +54,10 @@ Priority among various objectives through called Pair-wise-Comparison Chart(PCC)
 
 |Goals|Safety|Stable|Affordable|speed|Score|
 |-----|------|------|----------|-----|-----|
-|Safety|0|1|1|1|2|
-|Stable|1|0|0|1|2|
-|Affordable|0|0|0|1|1|
-|speed|1|1|1|0|3|
+|Safety|***|1|1|1|2|
+|Stable|1|***|0|1|2|
+|Affordable|0|0|***|1|1|
+|speed|1|1|1|***|3|
  Goals can be ranked in order of decreasing value of importance and hence it is safety, stable, affordable.
 
 _Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem statement formulated as follows_
