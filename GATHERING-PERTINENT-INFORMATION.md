@@ -217,7 +217,7 @@ This is the robot which is used for medicine industry which functions all in one
 This is the robot which can lift the misciles and shoot itself.
 
 5.Delta robot:
-This robot has combination of high performance robots of servo motors with the kinematics. It has vision of what to pick.The best robot of modern times.  
+This robot has combination of high performance robots of servo motors with the kinematics. It has vision of what to pick.The best robot of modern times.  [[8]](http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389)
   
 
 
@@ -302,9 +302,9 @@ This robot has combination of high performance robots of servo motors with the k
       (https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg)
       (https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg)
 
-[7]https://www.elprocus.com/pick-n-place-robot/
+[7]
 
-
+[8]http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389
 
 
 
