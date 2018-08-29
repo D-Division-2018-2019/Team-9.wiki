@@ -174,6 +174,18 @@ For more information about sensors refer the link https://www.instructables.com/
      And
 https://www.vexrobotics.com/228-3012.html
 
+Images
+
+1.
+![https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg](https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
+
+2.
+![https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg](https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg)
+
+3.
+![https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg](https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg)
+
+These are the colour sensors we are going to use in Robotic arm.Refer link [38]
 
 ### Robotic base:
 
@@ -276,6 +288,11 @@ The information regarding this is given in the link https://en.wikipedia.org/wik
 
 
  [37][Automated pick and place](https://www.youtube.com/watch?v=ykByBydPCe4)
+
+[38]  (https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
+      (https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg)
+      (https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg)
+
 
 
 
