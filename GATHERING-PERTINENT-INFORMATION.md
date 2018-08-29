@@ -256,7 +256,7 @@ This robot has combination of high performance robots of servo motors with the k
  
 6. L. Righetti, A. Ijspeert, Design methodologies for central pattern generators: an application to crawling humanoids, in: G.S. Sukhatme, S. Schaal, W. Burgard, D. Fox (Eds.), Proceedings of Robotics: Science and Systems, MIT Press, 2006. 
  
-7.Stuart Russell and Peter Norvig. Artificial Intelligence: A Modern             Approach (Second Edition). Prentice Hall, 2003. 
+ 7.Stuart Russell and Peter Norvig. Artificial Intelligence: A Modern Approach (Second Edition). Prentice Hall, 2003. 
  
 8.  Lu SQ, Ito T, Voges K (2008) An analysis of long memory in the SSE’s      component index. 9th International Business Information Management      Association Conference. Information Management in Modern Organizations: Trends and Challenges. Morocco, pp 910–960. 
  
