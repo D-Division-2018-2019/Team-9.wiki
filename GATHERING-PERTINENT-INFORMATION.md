@@ -5,7 +5,7 @@ Now a day’s robots are very useful in various industrial and domestic operatio
 
 ## 👍 Existing solutions to the problem: 
 It's night-time and you're on your desk, burning the midnight oil to finish off with your project which is due the next day. There are tons of things left to do and it seems to be taking forever to finish! Only if you had more than two more hands! . What if you were told that it is now possible for you to have more than two hands? What if you were told that there exists 'something' that could grab stuff for you and hand it over to you while you carry on with your work?
-Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are BLUETOOTH CONTROLLED PICK & PLACE ROBOT, Pick and Place Robotic Arm Implementation Using Arduino, Design and Implementation of Pick and Place Robotic Arm, Pick and place robot with stud mechanism, Design and Implementation of Pick and Place Robotic Wireless Control of Pick and Place Robotic Arm Using an Android Application. The automatically sensed pick and place robot with colour sensors are RGB LED are the best pick and place robot in the existing world.
+Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are BLUETOOTH CONTROLLED PICK & PLACE ROBOT, Pick and Place Robotic Arm Implementation Using Arduino, Design and Implementation of Pick and Place Robotic Arm, Pick and place robot with stud mechanism, Design and Implementation of Pick and Place Robotic Wireless Control of Pick and Place Robotic Arm Using an Android Application. The automatically sensed pick and place robot with colour sensors are RGB LED are the best pick and place robot in the existing world.[[1]](http://en.wikipedia.org/wiki/Android_(operating_system) )[[2]](https://play.google.com/store/apps/details?id=com.gundel.bluecontrol&hl=en)
 
 ## 👁 DIY Projects
 Yes we have gone through DIY projects by instructables.com, forum.arduino.cc
@@ -44,10 +44,6 @@ https://youtu.be/ZZheS9Cbj4I
 
 (PDF) Mechatronic design concept and its application to pick-and-place robotic systems. Available from: https://www.researchgate.net/publication/257810833_Mechatronic_design_concept_and_its_application_to_pick-and-place_robotic_systems [accessed Aug 28 2018].
 
-
-
-
-
 This is the most advance version of “Pick and Place Robot” perhaps and most popular and widely used in recent industries. A person from a remote place can comfortably control the motion of robotic arm without any wire connection.
 
 Again there are two systems one at the transmitter side in which a software program written in VC++ generates control signals. These signals are encoded and transmitted by RF transmitter chip. At another end RF receiver chip will demodulate these signals and decoder will decode it. Finally 89C51 will take desired controlling action on robotic arm.   
@@ -60,9 +56,19 @@ This one is similar kind of project as pick n place robot but there are two majo
 
 Here a man from a remote place of around 50-100 mts range sitting on his chair with his computer can easily control the mechanism by the keyboard or mouse. An ASK transmitter attached with computer transmits the controlling codes. These codes are received by ASK receiver, decoded and given to 89C51 which then controls the motion of robotic arm. So as per user command through computer the motion of robotic arm is controlled from a remote place without any wire connection.
 
-Exclusive Digi-key Tools
+### YouTube videos:
+1.https://www.youtube.com/watch?v=lu735ECpGXc](https://www.youtube.com/watch?v=lu735ECpGXc.
+
+
+2.[Automated pick and place](https://www.youtube.com/watch?v=ykByBydPCe4)
+
+
+
+3.Exclusive Digi-key Tools
 Embedded computers Hardware Integrated Circuits Connectors Transducers Circuit Protection
 https://youtu.be/B0oQB6HWP18
+
+
 
 
 
@@ -89,31 +95,31 @@ Sl.no|Components of parts used|Mechanism/working principle used|Links|
 (1)|Evive|Programming by arduino|  http://thestempedia.com/projects|
 (2)|Robotic arm kit|Induction motor| http://thestempedia.com/projects|
 (3)|Sub parts:|
-  |a.|2 Metal Servo and accessories|
-  |b.|2 Micro Servo and accessories| 
-  |c.|1 Acrylic Part: Top Inner Bearing Disc|
-  |d.|1 Acrylic Part: Outer Bearing Disc| 
-  |e.|1 Acrylic Part: Bottom Inner Bearing Disc|
-  |f.|2 Acrylic Part: Middle Inner Bearing Disc|
-  |g.|3 Acrylic Part: Middle Outer Bearing Disc|
-  |h.|1 Acrylic Part: Racquet Shaped Link -1 
-  |i.|1 Acrylic Part: Racquet Shaped Link -2
-  |j.|1 Acrylic Part: Support Link
-  |K.|1 Acrylic Part: Servo Holder 
-  |l.|1 Acrylic Part: Gripper Plate
-  |m.|1 Acrylic Part: Gripper Part1
-  |n.|1 Acrylic Part: Gripper Part2
-  |o.|1 Acrylic Part: Gripper Part 
-  |p.|1 Acrylic Part: Gripper Claw 1
-  |q.|1 Acrylic Part: Gripper Claw 2
-  |r.|2 Acrylic Part: Gripper Link
-  |s.|1 Bearing, 3 M2 bolts of 12 mm
-  |t.|35 M3 bolts of 8 mm
-  |u.|8 M3 bolts of 20 mm
-  |v.|10 M4 bolts of 16 mm
-  |w.|2 M2 Nuts
-  |x.|5 M3 Nuts
-  |y.|6 M4 Nuts 
+  |a.|2 Metal Servo and accessories|-|-|
+  |b.|2 Micro Servo and accessories|-|-|
+  |c.|1 Acrylic Part: Top Inner Bearing Disc|-|-|
+  |d.|1 Acrylic Part: Outer Bearing Disc|-|-|
+  |e.|1 Acrylic Part: Bottom Inner Bearing Disc|-|-|
+  |f.|2 Acrylic Part: Middle Inner Bearing Disc|-|-|
+  |g.|3 Acrylic Part: Middle Outer Bearing Disc|-|-|
+  |h.|1 Acrylic Part: Racquet Shaped Link -1|-|-| 
+  |i.|1 Acrylic Part: Racquet Shaped Link -2|-|-|
+  |j.|1 Acrylic Part: Support Link|-|-|
+  |K.|1 Acrylic Part: Servo Holder |-|-|
+  |l.|1 Acrylic Part: Gripper Plate|-|-|
+  |m.|1 Acrylic Part: Gripper Part1|-|-|
+  |n.|1 Acrylic Part: Gripper Part2|-|-|
+  |o.|1 Acrylic Part: Gripper Part |-|-|
+  |p.|1 Acrylic Part: Gripper Claw 1|-|-|
+  |q.|1 Acrylic Part: Gripper Claw 2|-|-|
+  |r.|2 Acrylic Part: Gripper Link|-|-|
+  |s.|1 Bearing, 3 M2 bolts of 12 mm|-|-|
+  |t.|35 M3 bolts of 8 mm|-|-|
+  |u.|8 M3 bolts of 20 mm|-|-|
+  |v.|10 M4 bolts of 16 mm|-|-|
+  |w.|2 M2 Nuts|-|-|
+  |x.|5 M3 Nuts|-|-|
+  |y.|6 M4 Nuts|-|-|
 (4)|Pick and place robot basement| Using nut and bolt mechanism |https://en.wikipedia.org/wiki/Robot|
 (5)|Colour sensors| Sparkfun and Adafruit|https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/|
 
@@ -166,7 +172,7 @@ Images
 4)![https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg](https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg)
 
 The pick and place robot functions finally after manufacturing and running on arudino
-Figure 1,2,3,4 are the pick and place robotic arm designs in the link [5]
+Figure 1,2,3,4 are the pick and place robotic arm designs in the link [[3]](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
 ### Colour sensors:
 
 For more information about sensors refer the link https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/
@@ -184,18 +190,20 @@ Images
 3.
 ![https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg](https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg)
 
-These are the colour sensors we are going to use in Robotic arm.Refer link [6] 
+These are the colour sensors we are going to use in Robotic arm. Refer link [[4]](https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
 ### Robotic base:
 
 The information regarding this is given in the link https://en.wikipedia.org/wiki/Robot
 
 ## Applications of pick and place robot
 
-1.Defense Applications: It can be used for surveillance and also to pick up harmful objects like bombs and diffuse them safely.[7]
+1.Defense Applications: It can be used for surveillance and also to pick up harmful objects like bombs and diffuse them safely.
 
-2.Industrial Applications: These robots are used in manufacturing, to pick up the required parts and place it in correct position to complete the machinery fixture. It can be also used to place objects on the conveyer belt as well as pick up defective products from the conveyer belt.[7]
+2.Industrial Applications: These robots are used in manufacturing, to pick up the required parts and place it in correct position to complete the machinery fixture. It can be also used to place objects on the conveyer belt as well as pick up defective products from the conveyer belt.
 
-3.Medical Applications: These robots can be used in various surgical operations like in joint replacement operations, orthopedic and internal surgery operations. It performs the operations with more precision and accuracy.[7]
+3.Medical Applications: These robots can be used in various surgical operations like in joint replacement operations, orthopedic and internal surgery operations. It performs the operations with more precision and accuracy. 
+
+1,2,3 are the application are of the link [[5]](https://www.elprocus.com/pick-n-place-robot/) 
 
 For more applications of pick and place robot refer the link  https://www.dbhrobot.com/Industrial-robot/?ads=m1&gclid=EAIaIQobChMI-N77htyR3QIVBhOPCh3a7AEmEAAYASAAEgJoU_D_BwE
 
@@ -203,21 +211,24 @@ For more applications of pick and place robot refer the link  https://www.dbhrob
 
 1.Industrial robot:
 
- This is the robot which can replace pick and place robot because in this there are many functions embedded in one such as  manufacturing ,packaging, and finishing of all the products.[7]
+This is the robot which can replace pick and place robot because in this there are many functions embedded in one such as  manufacturing ,packaging, and finishing of all the products.[[7]](http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html)
 
 2.Axis handling robot:
- This is known as accuracy robot whis is known for stiffness. This machine is well known for cutting and payloading.[[11]](http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html)
+ 
+This is known as accuracy robot which is known for stiffness. This machine is well known for cutting and payloading.[[8]](http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html)
+
 
 3.Pharmatectual robot:
-This is the robot which is used for medicine industry which functions all in one. [[10]](http://www.pharmtech.com/using-robotics-pharmaceutical-manufacturing)
 
+This is the robot which is used for medicine industry which functions all in one.[[9]](http://www.pharmtech.com/using-robotics-pharmaceutical-manufacturing) 
 
 4.Defence robot:
-This is the robot which can lift the misciles and shoot itself.[[9]](https://www.robotshop.com/en/defense-security-surveillance.html)
+
+This is the robot which can lift the missiles and shoot itself.[[10]](https://www.robotshop.com/en/defense-security-surveillance.html)
 
 5.Delta robot:
-This robot has combination of high performance robots of servo motors with the kinematics. It has vision of what to pick.The best robot of modern times.  [[8]](http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389)
-  
+
+This robot has combination of high performance robots of servo motors with the kinematics. It has vision of what to pick.The best robot of modern times.[[11]](http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389)    
 
 
 
@@ -279,37 +290,50 @@ This robot has combination of high performance robots of servo motors with the k
 
 ### LINKS
 
-[1] http://en.wikipedia.org/wiki/Android_(operating_system). April 2015. 
+[1]http://en.wikipedia.org/wiki/Android_(operating_system. April 2015. 
 
-[2] https://play.google.com/store/apps/details?id=com.gundel.bluecontrol&hl=en  .April 2015. [10] http://en.wikipedia.org/wiki/Arduino Programmer. April 2015
+[2]https://play.google.com/store/apps/details?id=com.gundel.bluecontrol&hl=en .April 2015. 
 
-
-[3][https://www.youtube.com/watch?v=lu735ECpGXc](https://www.youtube.com/watch?v=lu735ECpGXc)
-
-
- [4][Automated pick and place](https://www.youtube.com/watch?v=ykByBydPCe4)
-
-[5](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
+[3](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
    (https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg)
    (https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg)
     (https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg
  
-
-
-
-[6]  (https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
+[4]  (https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
       (https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg)
       (https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg)
 
-[7]https://www.dbhrobot.com/Industrial-robot/?ads=m1&gclid=EAIaIQobChMI-N77htyR3QIVBhOPCh3a7AEmEAAYASAAEgJoU_D_BwE
+[5]https://www.elprocus.com/pick-n-place-robot/
 
-[8]http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389
+[6]https://www.dbhrobot.com/Industrial-robot/?ads=m1&gclid=EAIaIQobChMI-N77htyR3QIVBhOPCh3a7AEmEAAYASAAEgJoU_D_BwE
 
-[9]https://www.robotshop.com/en/defense-security-surveillance.html
+[7]http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html
 
-[10]http://www.pharmtech.com/using-robotics-pharmaceutical-manufacturing
+[8]http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html
 
-[11]http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html
+
+[9]http://www.pharmtech.com/using-robotics-pharmaceutical-manufacturing
+
+[10]https://www.robotshop.com/en/defense-security-surveillance.html
+
+[11]http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                    
 
 
 
