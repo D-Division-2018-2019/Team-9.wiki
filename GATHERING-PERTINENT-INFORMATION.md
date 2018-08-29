@@ -166,8 +166,7 @@ Images
 4)![https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg](https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg)
 
 The pick and place robot functions finally after manufacturing and running on arudino
-Figure 1,2,3,4 are the pick and place robotic arm designs[5]
-
+Figure 1,2,3,4 are the pick and place robotic arm designs in the link [5]
 ### Colour sensors:
 
 For more information about sensors refer the link https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/
@@ -185,8 +184,7 @@ Images
 3.
 ![https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg](https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg)
 
-These are the colour sensors we are going to use in Robotic arm.Refer link [6]
-
+These are the colour sensors we are going to use in Robotic arm.Refer link [6] 
 ### Robotic base:
 
 The information regarding this is given in the link https://en.wikipedia.org/wiki/Robot
@@ -205,16 +203,17 @@ For more applications of pick and place robot refer the link  https://www.dbhrob
 
 1.Industrial robot:
 
- This is the robot which can replace pick and place robot because in this there are many functions embedded in one such as  manufacturing ,packaging, and finishing of all the products.
+ This is the robot which can replace pick and place robot because in this there are many functions embedded in one such as  manufacturing ,packaging, and finishing of all the products.[7]
 
 2.Axis handling robot:
- This is known as accuracy robot whis is known for stiffness. This machine is well known for cutting and payloading.
+ This is known as accuracy robot whis is known for stiffness. This machine is well known for cutting and payloading.[[11]](http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html)
 
 3.Pharmatectual robot:
-This is the robot which is used for medicine industry which functions all in one.
+This is the robot which is used for medicine industry which functions all in one. [[10]](http://www.pharmtech.com/using-robotics-pharmaceutical-manufacturing)
+
 
 4.Defence robot:
-This is the robot which can lift the misciles and shoot itself.
+This is the robot which can lift the misciles and shoot itself.[[9]](https://www.robotshop.com/en/defense-security-surveillance.html)
 
 5.Delta robot:
 This robot has combination of high performance robots of servo motors with the kinematics. It has vision of what to pick.The best robot of modern times.  [[8]](http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389)
@@ -228,8 +227,8 @@ This robot has combination of high performance robots of servo motors with the k
  |1|Robotic arm kit with sub components| Rs.3698/-|Rs.4000/-|
  |2|Robotic base| Rs.500/-| Rs 790/-|
  |3|Colour sensors| Rs.400/-|Rs.600/-|
- |4|Programming by arduino|Rs.500/-|RS.400/-|
- ||Total price|RS.5098/-|Rs.5430/-| 
+ |4|Programming by arduino|Rs.500/-|Rs.400/-|
+ ||Total price|Rs.5098/-|Rs.5430/-| 
 ## References: 
 
 ### AUTHORS AND THEIR JOURNALS:
@@ -302,9 +301,16 @@ This robot has combination of high performance robots of servo motors with the k
       (https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg)
       (https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg)
 
-[7]
+[7]https://www.dbhrobot.com/Industrial-robot/?ads=m1&gclid=EAIaIQobChMI-N77htyR3QIVBhOPCh3a7AEmEAAYASAAEgJoU_D_BwE
 
 [8]http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389
+
+[9]https://www.robotshop.com/en/defense-security-surveillance.html
+
+[10]http://www.pharmtech.com/using-robotics-pharmaceutical-manufacturing
+
+[11]http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html
+
 
 
 
