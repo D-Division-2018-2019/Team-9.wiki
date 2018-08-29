@@ -5,7 +5,7 @@ Now a day’s robots are very useful in various industrial and domestic operatio
 
 ## 👍 Existing solutions to the problem: 
 It's night-time and you're on your desk, burning the midnight oil to finish off with your project which is due the next day. There are tons of things left to do and it seems to be taking forever to finish! Only if you had more than two more hands! . What if you were told that it is now possible for you to have more than two hands? What if you were told that there exists 'something' that could grab stuff for you and hand it over to you while you carry on with your work?
-Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are BLUETOOTH CONTROLLED PICK & PLACE ROBOT, Pick and Place Robotic Arm Implementation Using Arduino, Design and Implementation of Pick and Place Robotic Arm, Pick and place robot with stud mechanism, Design and Implementation of Pick and Place Robotic Wireless Control of Pick and Place Robotic Arm Using an Android Application[1-34]. The automatically sensed pick and place robot with colour sensors are RGB LED are the best pick and place robot in the existing world.
+Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are BLUETOOTH CONTROLLED PICK & PLACE ROBOT, Pick and Place Robotic Arm Implementation Using Arduino, Design and Implementation of Pick and Place Robotic Arm, Pick and place robot with stud mechanism, Design and Implementation of Pick and Place Robotic Wireless Control of Pick and Place Robotic Arm Using an Android Application. The automatically sensed pick and place robot with colour sensors are RGB LED are the best pick and place robot in the existing world.
 
 ## 👁 DIY Projects
 Yes we have gone through DIY projects by instructables.com, forum.arduino.cc
@@ -166,7 +166,7 @@ Images
 4)![https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg](https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg)
 
 The pick and place robot functions finally after manufacturing and running on arudino
-Figure 1,2,3,4 are the pick and place robotic arm designs[35]
+Figure 1,2,3,4 are the pick and place robotic arm designs[5]
 
 ### Colour sensors:
 
@@ -185,14 +185,40 @@ Images
 3.
 ![https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg](https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg)
 
-These are the colour sensors we are going to use in Robotic arm.Refer link [38]
+These are the colour sensors we are going to use in Robotic arm.Refer link [6]
 
 ### Robotic base:
 
 The information regarding this is given in the link https://en.wikipedia.org/wiki/Robot
 
+## Applications of pick and place robot
 
+1.Defense Applications: It can be used for surveillance and also to pick up harmful objects like bombs and diffuse them safely.[7]
 
+2.Industrial Applications: These robots are used in manufacturing, to pick up the required parts and place it in correct position to complete the machinery fixture. It can be also used to place objects on the conveyer belt as well as pick up defective products from the conveyer belt.[7]
+
+3.Medical Applications: These robots can be used in various surgical operations like in joint replacement operations, orthopedic and internal surgery operations. It performs the operations with more precision and accuracy.[7]
+
+For more applications of pick and place robot refer the link  https://www.dbhrobot.com/Industrial-robot/?ads=m1&gclid=EAIaIQobChMI-N77htyR3QIVBhOPCh3a7AEmEAAYASAAEgJoU_D_BwE
+
+## Direct solutions
+
+1.Industrial robot:
+
+ This is the robot which can replace pick and place robot because in this there are many functions embedded in one such as  manufacturing ,packaging, and finishing of all the products.
+
+2.Axis handling robot:
+ This is known as accuracy robot whis is known for stiffness. This machine is well known for cutting and payloading.
+
+3.Pharmatectual robot:
+This is the robot which is used for medicine industry which functions all in one.
+
+4.Defence robot:
+This is the robot which can lift the misciles and shoot itself.
+
+5.Delta robot:
+This robot has combination of high performance robots of servo motors with the kinematics. It has vision of what to pick.The best robot of modern times.  
+  
 
 
 
@@ -206,93 +232,77 @@ The information regarding this is given in the link https://en.wikipedia.org/wik
  ||Total price|RS.5098/-|Rs.5430/-| 
 ## References: 
 
- [1] Guangming Song. [2011] “Automatic Docking System for Recharging Home Surveillance Robots” IEEE Transactions on Consumer Electronics, Vol. 57, No. 2.
+### AUTHORS AND THEIR JOURNALS:
 
- [2] JingFuJin and Shang Li Yuen. [2013] “A Practical Robotic Grasper With Robust Performance for pick and place tasks” IEEE transactions on industrial electronics, vol. 60, no. 9
+1. Guangming Song. [2011] “Automatic Docking System for Recharging Home Surveillance Robots” IEEE Transactions on Consumer Electronics, Vol. 57, No. 2.
 
- [3] KangGeon Kim,Ji-Yong Lee and Bum-Jae You. [2011] “Providing Services Using Network-Based Humanoids in a Home Environment” IEEE Transactions on Consumer Electronics, Vol. 57, No. 4.
+ 2. JingFuJin and Shang Li Yuen. [2013] “A Practical Robotic Grasper With Robust Performance for pick and place tasks” IEEE transactions on industrial electronics, vol. 60, no. 9
 
- [4] Leon Bodenhagen and Andreas R.Fugl. [2014] “An Adaptable Robot Vision System Performing Manipulation Actions With Flexible Objects” IEEE transactions on              
+3. KangGeon Kim,Ji-Yong Lee and Bum-Jae You. [2011] “Providing Services Using Network-Based Humanoids in a Home Environment” IEEE Transactions on Consumer Electronics, Vol. 57, No. 4.
 
- [5] Jacquier E, Polson NG, Rossi PE (1993) Priors and models for multivariate stochastic volatility. Unpublished manuscript, Graduate School of Business, University of Chicago. 
+4. Leon Bodenhagen and Andreas R.Fugl. [2014] “An Adaptable Robot Vision System Performing Manipulation Actions With Flexible Objects” IEEE transactions on              
+
+ 5. Jacquier E, Polson NG, Rossi PE (1993) Priors and models for multivariate stochastic volatility. Unpublished manuscript, Graduate School of Business, University of Chicago. 
  
- [6] L. Righetti, A. Ijspeert, Design methodologies for central pattern generators: an application to crawling humanoids, in: G.S. Sukhatme, S. Schaal, W. Burgard, D. Fox (Eds.), Proceedings of Robotics: Science and Systems, MIT Press, 2006. 
+ 6. L. Righetti, A. Ijspeert, Design methodologies for central pattern generators: an application to crawling humanoids, in: G.S. Sukhatme, S. Schaal, W. Burgard, D. Fox (Eds.), Proceedings of Robotics: Science and Systems, MIT Press, 2006. 
  
-[7] Stuart Russell and Peter Norvig. Artificial Intelligence: A Modern             Approach (Second Edition). Prentice Hall, 2003. 
+7.Stuart Russell and Peter Norvig. Artificial Intelligence: A Modern             Approach (Second Edition). Prentice Hall, 2003. 
  
-[8]  Lu SQ, Ito T, Voges K (2008) An analysis of long memory in the SSE’s      component index. 9th International Business Information Management      Association Conference. Information Management in Modern Organizations: Trends and Challenges. Morocco, pp 910–960. 
+8.  Lu SQ, Ito T, Voges K (2008) An analysis of long memory in the SSE’s      component index. 9th International Business Information Management      Association Conference. Information Management in Modern Organizations: Trends and Challenges. Morocco, pp 910–960. 
  
-[9]  R.M. Haralick, L.G. Shapiro, Computer and Robot Vision, vol. I, Addison        Wesley,1992. 
+9.  R.M. Haralick, L.G. Shapiro, Computer and Robot Vision, vol. I, Addison        Wesley,1992. 
  
-[10]  V.N. Vapnik, Statistical Learning Theory, Wiley-Interscience, 1998. 
+10.  V.N. Vapnik, Statistical Learning Theory, Wiley-Interscience, 1998. 
  
-[11] R.R. Murphy, An Introduction to AI Robotics, The MIT Press, 2000, USA. 
+11. R.R. Murphy, An Introduction to AI Robotics, The MIT Press, 2000, USA. 
  
-[12]  Y. Nagai, K. Rohlfing, Can motionese tell infants and robots what to  imitate, in: Proceedings of the 4th International Symposium on Imitation  in Animals and Artifacts, AISB, 2007, pp. 274–302. 
+12.  Y. Nagai, K. Rohlfing, Can motionese tell infants and robots what to  imitate, in: Proceedings of the 4th International Symposium on Imitation  in Animals and Artifacts, AISB, 2007, pp. 274–302. 
  
-[13] G. Pezzulo, G. Baldassarre, M. Butz, C. Castelfranchi, J. Hoffmann, From actions to goals and vice-versa: theoretical analysis and models of the ideomotor principle and tote, in: Anticipatory Behavior in Adaptive Learning Systems,Springer Verlag, 2007. 
+13. G. Pezzulo, G. Baldassarre, M. Butz, C. Castelfranchi, J. Hoffmann, From actions to goals and vice-versa: theoretical analysis and models of the ideomotor principle and tote, in: Anticipatory Behavior in Adaptive Learning Systems,Springer Verlag, 2007. 
  
-[14] F. Wörgötter, A. Agostini, N. Krüger, N. Shylo, B. Porr, Cognitive agents a procedural perspective relying on the predictability of object- actioncomplexes,OACs, Robotics and Autonomous Systems 57 (2009) 410– 419. 
+14. F. Wörgötter, A. Agostini, N. Krüger, N. Shylo, B. Porr, Cognitive agents a procedural perspective relying on the predictability of object- actioncomplexes,OACs, Robotics and Autonomous Systems 57 (2009) 410– 419. 
  
-[15] L. Montesano, M. Lopes, A. Bernardino, J. Santos-Victor, Learning object affordances: from sensory-motor maps to imitation, IEEE Transactions on Robotics , 2008). 
+15. L. Montesano, M. Lopes, A. Bernardino, J. Santos-Victor, Learning object affordances: from sensory-motor maps to imitation, IEEE Transactions on Robotics , 2008). 
  
-[16] John Iovine.,“Robots,Androids, andAnimations 12 Incredible Projects You Can Build”, Second Edition,McGraw-Hill.2002
+16. John Iovine.,“Robots,Androids, andAnimations 12 Incredible Projects You Can Build”, Second Edition,McGraw-Hill.2002
 
-[17] Mohamed Naufal bin Omar,“Pick and place robotic arm controlled by Computer”, UniversititeknikalMalaysia, Melaka April 2007.
+17. Mohamed Naufal bin Omar,“Pick and place robotic arm controlled by Computer”, UniversititeknikalMalaysia, Melaka April 2007.
  
-[18] Yanjianghuang, ryosukechiba, tamioarai, tsuyoshiueyama and junota. ,“Integrateddesign of multi-robot system for pick-and-place tasks”, Proceeding of theIEEE International conference on robotics and biomimetic (ROBIO) Shenzhen, china, December 2013.
+18. Yanjianghuang, ryosukechiba, tamioarai, tsuyoshiueyama and junota. ,“Integrateddesign of multi-robot system for pick-and-place tasks”, Proceeding of theIEEE International conference on robotics and biomimetic (ROBIO) Shenzhen, china, December 2013.
 
-[19] Sungwookmoon ,youngjinkim, ho junmyeong , changsookim, namjucha,and dong hwankim . ,“Implementation of smart phone environment remote controland monitoring System for android operating system-based robot platform” ,The 8thinternational conference on ubiquitous robots and ambient intelligence (URAI 2011) Tc1-1 Nov. 23-26, 2011 in songdoconventia, incheon, korea 978-1-4577-0723-0 / 11 /$26.00 2011 IEEE 
+19. Sungwookmoon ,youngjinkim, ho junmyeong , changsookim, namjucha,and dong hwankim . ,“Implementation of smart phone environment remote controland monitoring System for android operating system-based robot platform” ,The 8thinternational conference on ubiquitous robots and ambient intelligence (URAI 2011) Tc1-1 Nov. 23-26, 2011 in songdoconventia, incheon, korea 978-1-4577-0723-0 / 11 /$26.00 2011 IEEE 
 
-[20] ATMEL ATmega48A/PA/88A/PA/168A/PA/328/P [DATASHEET] 2 Atmel-8271I-AVR- ATmega-Datasheet10/2014.
+20. ATMEL ATmega48A/PA/88A/PA/168A/PA/328/P [DATASHEET] 2 Atmel-8271I-AVR- ATmega-Datasheet10/2014.
 
-[21] SGS Thomson Microelectronics L293D - L293DD [DATASHEET] PUSH-PULLFOUR CHANNEL DRIVER WITH DIODE .June 1996. 
+21 SGS Thomson Microelectronics L293D - L293DD [DATASHEET] PUSH-PULLFOUR CHANNEL DRIVER WITH DIODE .June 1996. 
 
-[22] Fairchild semiconductor KA78XX/KA78XXA 3-Terminal 1A Positive Voltage Regulator Data sheet.2001 Fairchild Semiconductor Corporation. 
+22. Fairchild semiconductor KA78XX/KA78XXA 3-Terminal 1A Positive Voltage Regulator Data sheet.2001 Fairchild Semiconductor Corporation. 
 
-[23] http://en.wikipedia.org/wiki/Android_(operating_system). April 2015. 
+### LINKS
 
-[24] https://play.google.com/store/apps/details?id=com.gundel.bluecontrol&hl=en  .April 2015. [10] http://en.wikipedia.org/wiki/Arduino Programmer. April 2015
+[1] http://en.wikipedia.org/wiki/Android_(operating_system). April 2015. 
 
-
-[25] Vishnu R.kale, V.A. kulkarani, (2013) “Object Sorting System Using Robotic Arm” International Journal of Advanced Research in Electrical, Electronics and Instrumentation Engineering, Vol. 2, Issue 7.
-
-[26] Shyam.R.Nair, (2012) “Design of an Optically Controlled Robotic Arm for Picking and Placing an Object”, International Journal for Scientific and Research Publications, Vol 2, Issue 4.  
-
-[27] Bikarna pokharel, (2013) “Machine Vision and Object Sorting” Automotive Engineering. 
-
-[28] Mohd Ashiq Kamaril Yusoff, Reza Ezuan Samin, Babul Salam Kader Ibrahim, (2012) “Wireless Mobile Robotic Arm”,       
+[2] https://play.google.com/store/apps/details?id=com.gundel.bluecontrol&hl=en  .April 2015. [10] http://en.wikipedia.org/wiki/Arduino Programmer. April 2015
 
 
-[29]International Symposium on Robotics and Intelligent Sensors. 
-  
+[3][https://www.youtube.com/watch?v=lu735ECpGXc](https://www.youtube.com/watch?v=lu735ECpGXc)
+
+
+ [4][Automated pick and place](https://www.youtube.com/watch?v=ykByBydPCe4)
+
+[5](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
+   (https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg)
+   (https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg)
+    (https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg
  
-[30] National Instruments, “IMAQ Vision for LabVIEW user manual” 
-
-[31] Waquar Mazhar (2013), “Haptics Based Gesture Controlled Robot” International Journal of Engineering and Technology, Vol(6) 
-
-[32] Vivek Bhojak, Girish Kumar Solanki, Sonu Daultani June(2015), “Gesture Controlled Mobile Robotic Arm Using Accelerometer”, International Journal of Innovative Research in Science Engineering and Technology, Vol(4), Issue 6. 
-
-[33] Ruben Posada-Gomez, Oscar Osvaldo Sandoval-Gonzalez, Albino Martinez Sibaja, Otneil and Giner, “ Digital Image Processing Using LabView”, www.intechopen.com. 
-
-[34] Shahed Shojaeipour, Sallehuddin Mohamed Haris, Elham Gholami and Ali Shojaeipour, “Webcam- based Mobile Robot Path Planning using Voronoi Diagrams and Image Processing”, International Conference on Applications of Electrical Engineering. [10 ]NXP B. V. (founded by Philips) (2008). “UM10114 LPC21xx and LPC22xx User Manual”, Rev. 03- 2 April 2008.
-
-[35](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
-    (https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg)
-    (https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg)
-    (https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
-
-[36]
 
 
-[https://www.youtube.com/watch?v=lu735ECpGXc](https://www.youtube.com/watch?v=lu735ECpGXc)
 
-
- [37][Automated pick and place](https://www.youtube.com/watch?v=ykByBydPCe4)
-
-[38]  (https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
+[6]  (https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
       (https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg)
       (https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg)
+
+[7]https://www.elprocus.com/pick-n-place-robot/
 
 
 
