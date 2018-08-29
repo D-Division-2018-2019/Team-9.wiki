@@ -246,15 +246,15 @@ This robot has combination of high performance robots of servo motors with the k
 
 1. Guangming Song. [2011] “Automatic Docking System for Recharging Home Surveillance Robots” IEEE Transactions on Consumer Electronics, Vol. 57, No. 2.
 
- 2. JingFuJin and Shang Li Yuen. [2013] “A Practical Robotic Grasper With Robust Performance for pick and place tasks” IEEE transactions on industrial electronics, vol. 60, no. 9
+2. JingFuJin and Shang Li Yuen. [2013] “A Practical Robotic Grasper With Robust Performance for pick and place tasks” IEEE transactions on industrial electronics, vol. 60, no. 9
 
 3. KangGeon Kim,Ji-Yong Lee and Bum-Jae You. [2011] “Providing Services Using Network-Based Humanoids in a Home Environment” IEEE Transactions on Consumer Electronics, Vol. 57, No. 4.
 
 4. Leon Bodenhagen and Andreas R.Fugl. [2014] “An Adaptable Robot Vision System Performing Manipulation Actions With Flexible Objects” IEEE transactions on              
 
- 5. Jacquier E, Polson NG, Rossi PE (1993) Priors and models for multivariate stochastic volatility. Unpublished manuscript, Graduate School of Business, University of Chicago. 
+5. Jacquier E, Polson NG, Rossi PE (1993) Priors and models for multivariate stochastic volatility. Unpublished manuscript, Graduate School of Business, University of Chicago. 
  
- 6. L. Righetti, A. Ijspeert, Design methodologies for central pattern generators: an application to crawling humanoids, in: G.S. Sukhatme, S. Schaal, W. Burgard, D. Fox (Eds.), Proceedings of Robotics: Science and Systems, MIT Press, 2006. 
+6. L. Righetti, A. Ijspeert, Design methodologies for central pattern generators: an application to crawling humanoids, in: G.S. Sukhatme, S. Schaal, W. Burgard, D. Fox (Eds.), Proceedings of Robotics: Science and Systems, MIT Press, 2006. 
  
 7.Stuart Russell and Peter Norvig. Artificial Intelligence: A Modern             Approach (Second Edition). Prentice Hall, 2003. 
  
