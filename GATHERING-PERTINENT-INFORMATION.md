@@ -294,7 +294,7 @@ This robot has combination of high performance robots of servo motors with the k
 
 22. Fairchild semiconductor KA78XX/KA78XXA 3-Terminal 1A Positive Voltage Regulator Data sheet.2001 Fairchild Semiconductor Corporation. 
 
-### LINKS
+### WEB PAGES
 
 [1]http://en.wikipedia.org/wiki/Android_(operating_system. April 2015. 
 
