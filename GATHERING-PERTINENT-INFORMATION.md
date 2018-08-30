@@ -69,6 +69,12 @@ Embedded computers Hardware Integrated Circuits Connectors Transducers Circuit P
 https://youtu.be/B0oQB6HWP18
 
 
+4.https://youtu.be/1C_9PN-yDVg
+
+
+
+
+
 
 
 
@@ -92,8 +98,8 @@ https://youtu.be/B0oQB6HWP18
 
 Sl.no|Components of parts used|Mechanism/working principle used|Links|
 -----|-----------------------|--------------------------------|-----|
-(1)|Evive|Programming by arduino|  http://thestempedia.com/projects|
-(2)|Robotic arm kit|Induction motor| http://thestempedia.com/projects|
+(1)|Evive|Programming by arduino|https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/|
+(2)|Robotic arm kit|Induction motor|https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/ |
 (3)|Sub parts:|
   |a.|2 Metal Servo and accessories|-|-|
   |b.|2 Micro Servo and accessories|-|-|
@@ -238,7 +244,7 @@ This robot has combination of high performance robots of servo motors with the k
  |1|Robotic arm kit with sub components| Rs.3698/-|Rs.4000/-|
  |2|Robotic base| Rs.500/-| Rs 790/-|
  |3|Colour sensors| Rs.400/-|Rs.600/-|
- |4|Programming by arduino|Rs.500/-|Rs.400/-|
+ |4|Evive|Rs.500/-|Rs.400/-|
  ||Total price|Rs.5098/-|Rs.5430/-| 
 ## References: 
 
@@ -317,6 +323,8 @@ This robot has combination of high performance robots of servo motors with the k
 [10]https://www.robotshop.com/en/defense-security-surveillance.html
 
 [11]http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389
+
+[12] http://thestempedia.com/projects.
 
 
 
