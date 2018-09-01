@@ -37,23 +37,22 @@ _So we are going to be designed the best pick and place robot with colour sensor
 ### 2. Pick and by place robot by Arduino:
    This is the best pick and place robot using Bluetooth software control by using manually by labour. So this is not one of the most used  pick and place robot because modern days, everything happens by automation.    
 
+### 3.Youtube videos:
+    These are the youtube videos regarding the automatic robotic arm.
+
+a.https://www.youtube.com/watch?v=lu735ECpGXc](https://www.youtube.com/watch?v=lu735ECpGXc.
+
+
+b.[Automated pick and place](https://www.youtube.com/watch?v=ykByBydPCe4)
 
 
 
-### YouTube videos:
-1.https://www.youtube.com/watch?v=lu735ECpGXc](https://www.youtube.com/watch?v=lu735ECpGXc.
-
-
-2.[Automated pick and place](https://www.youtube.com/watch?v=ykByBydPCe4)
-
-
-
-3.Exclusive Digi-key Tools
+c.Exclusive Digi-key Tools
 Embedded computers Hardware Integrated Circuits Connectors Transducers Circuit Protection
 https://youtu.be/B0oQB6HWP18
 
 
-4.https://youtu.be/1C_9PN-yDVg
+d.https://youtu.be/1C_9PN-yDVg
 
 
 
@@ -83,133 +82,15 @@ https://youtu.be/B0oQB6HWP18
 Sl.no|Components of parts used|Mechanism/working principle used|Links|
 -----|-----------------------|--------------------------------|-----|
 (1)|Evive|Programming by arduino|https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/|
-(2)|Robotic arm kit with sub components|Induction motor|https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/ |
+(2)|Robotic arm kit with sub components| Servo motor|https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/ |
 |(3)|Pick and place robot basement| Using nut and bolt mechanism |https://en.wikipedia.org/wiki/Robot|
 (4)|Colour sensors| Sparkfun and Adafruit|https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/|
 
 ## Material description with images and their mechanism 
 
 ### Robotic arm kit:
-
-### Robotic Arms With 2 DOF
-A robotic arm with two degrees of freedom allows simple tasks like grasping objects or sorting and move objects. Used by beginners or hobbyists in different projects, these simple kits can become a good start to begin building skills in electronics and programming.
-More or less programmable, the kits could be used for simple tasks like grasp small objects and lift, or even more, a robotic platform like Mr. Tidy with two degrees of freedom of the arm is able to sort and move objects.
-Stacker Robot Kit
-
-1. ### Stacker Robot Kit
-The Stacker kit is a simple robotic arm with two degrees of freedom attached to a wheeled platform. The structure of the arm allowed two more additional degrees of freedom by integrating a differential drive for the rolling base.
-This robot kit was designed for educational and hobby purposes. So the package includes electronics and remote control. The wheels are driven by two rotation servos, while one servo is used to lift the arm and another servo for open and close the gripper.
-Features:
-1.Dimensions:24,7-cm H x 19,6-cm W x 26-cm D;
-
-2.Customizable framework;
-
-3.Large electronics compartment;
-
-4.Omni-directional movement;
-
-5.Stainless steel castor;
-
-6.3-inch drive wheels;
-
-7.Gripper spread: 10,7-centimeters;
-
-2. ### Khepera III
-
-This small robotic arm kit is engineered with two degrees of freedom and a wide range of applications. It could be used for a maximum payload of 50 grams while the entire weight of the kit is around 500 grams. Attached to a mobile robot platform, the arm can grasp and transport small objects.
-
-Even is not included in the Khepera III package, the gripper can be interfaced using the KoreBot II embedded PC extension. The robot kit can be programmed a list of API’s and is good to know that is compatible with VREP simulation environment.
-Features:
-1.2 degrees of freedom;
-
-2.Can lift a maximum weight of 50 grams;
-
-3.Has a total weight of 0.5 kilograms;
-
-4.Compatible with VREP simulation environment;
-
-5.Robotic Arms with 4 DOF
-
-5.With four degrees of freedom, these robotic arms are part of the kits designed to lift up or down objects, rotate and place the object in different areas.
-
-6.In the following, I explore several robotic arm kits with four degrees of freedom special designed for educational or hobbyist robotic projects.
-
-3. ### MeArm DIY Robot Arm Kit
-
-
-
-MeArm is a robotic arm developed for Arduino users. The Arduino board is not included and the kit comes disassembled. The OS Motion Control software allows users to record and run arm movements, just like an industrial robot.
-
-4. ### Dobot Magician Standard Version
-
-Dobot Magician is a programmable robotic arm that supports programming languages like C ++, C #, Python and Java. The arm has four degrees of freedom and can communicate via WiFi, Bluetooth, or USB. The chassis is made of an aluminum alloy and the robot can lift up to 500 grams.
-The kit comes with a vacuum pump and a gripper writing and drawing kit.
-Features:
-1.13 extension ports
-
-2.Weight: 4Kg
-
-3.Controller: Dobot Integrated Controller
-
-4.Power: 12V / 7A DC
-
-For more information reg
-
-
-5. ### AL5D
-
-AL5D is the most advanced robotic arm from a series of many more robotic arms from Lynxmotion. With four degrees of freedom, the Lynxmotion kit is based on Hitec servos while the arm is designed to reach high distances for its size with a horizontal length of 25 centimeters and a maximum payload of 370 grams. The values are available for AL5D, which is the most advanced robotic arm from its series.
-
-The AL5D has four degrees of freedom, which could be increased with another one degree of freedom by adding a rotating wrist joint. Built from aluminum, the arm has a high resistance to a significant load applied to its size.
-Based on ATMEGA168-20PU microcontroller capable of controlling at the same time up to 32 servo motors, the robotic arm could be enhanced with many more controls based on Lynx software and RS232 interface.
-Another software called RIOS is used to write programming code and to upload the program into the microcontroller.
-Features:
-1.ATMEGA168-20PU microcontroller;
-
-2.Payload of 370 grams;
-
-3.Horizontal reached distance of 25 centimeters;
-
-4.Arm construction is based on aluminium;
-
-5.RIOS software is used to write and upload scripts into microcontrollers;
-Mini Robot Arm
-
-
-6. ### Mini Robot Arm
-
-Designed and built by Arexx, the Mini robotic arm kit is perfect for hobbyists who tries to enter into the world of mechanics, electronics, and programming.
-
-The kit is based on ATMEGA64 microcontroller and support C programming lines written in Open Source Tools. Using USB interface, the C program can be uploaded in the microcontroller with the Uploader software.
-With a flexible structure, the Mini Robot Arm could be enhanced with sensors for environmental reactions.
-Features:
-1.ATMEGA64 microcontroller;
-
-2.I/O inputs and outputs;
-
-3.I2C bus;
-
-4.4 mini-servos;
-
-5.2 maxi-servos;
-
-6.Metal chassis and plastic based arm;
-
-7.rm length 260 mm;
-
-8.Height 320 mm;
-
-9.Base diameter 150 mm;
-
-10.power supply 6 to 12V;
-
-12.USB interface;
-
-
-This is the information taken from the link [[14]](https://www.intorobotics.com/robotic-arm-kits-for-your-next-project/) 
-
-
-
+    Robotic arm kit is the heart of pick and place robot because it is used to pick boxes according to colour and it can be used automatically to be used by servo motor mechanism. 
+   
 
 Images
 
@@ -226,6 +107,8 @@ Images
 The pick and place robot functions finally after manufacturing and running on arudino
 Figure 1,2,3,4 are the pick and place robotic arm designs in the link [[3]](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
 ### Colour sensors:
+
+    We are using colour sensors according to Arduino. The RBG colour sensor used accordingly to differentiate three  colours i.e. Red, Blue, Greeen. 
 
 For more information about sensors refer the link https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/
      And
@@ -246,8 +129,9 @@ Images
 
 
 These are the colour sensors we are going to use in Robotic arm. Refer link [[4]](https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
-### Robotic base:
 
+### Robotic base:
+The robotic base used for support to lift the robotic arm.
 The information regarding this is given in the link https://en.wikipedia.org/wiki/Robot
 
 4.
@@ -261,7 +145,9 @@ This image is taken from link
 
 1.Defense Applications: It can be used for surveillance and also to pick up harmful objects like bombs and diffuse them safely.
 
+
 2.Industrial Applications: These robots are used in manufacturing, to pick up the required parts and place it in correct position to complete the machinery fixture. It can be also used to place objects on the conveyer belt as well as pick up defective products from the conveyer belt.
+
 
 3.Medical Applications: These robots can be used in various surgical operations like in joint replacement operations, orthopedic and internal surgery operations. It performs the operations with more precision and accuracy. 
 
@@ -274,6 +160,8 @@ For more applications of pick and place robot refer the link  https://www.dbhrob
 1.Industrial robot:
 
 This is the robot which can replace pick and place robot because in this there are many functions embedded in one such as  manufacturing ,packaging, and finishing of all the products.[[7]](http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html)
+
+Image
 
 2.Axis handling robot:
  
@@ -303,52 +191,6 @@ This robot has combination of high performance robots of servo motors with the k
  |4|Evive|Rs.500/-|Rs.400/-|
  ||Total price|Rs.5098/-|Rs.5430/-| 
 ## References: 
-
-### AUTHORS AND THEIR JOURNALS:
-
-1. Guangming Song. [2011] “Automatic Docking System for Recharging Home Surveillance Robots” IEEE Transactions on Consumer Electronics, Vol. 57, No. 2.
-
-2. JingFuJin and Shang Li Yuen. [2013] “A Practical Robotic Grasper With Robust Performance for pick and place tasks” IEEE transactions on industrial electronics, vol. 60, no. 9
-
-3. KangGeon Kim,Ji-Yong Lee and Bum-Jae You. [2011] “Providing Services Using Network-Based Humanoids in a Home Environment” IEEE Transactions on Consumer Electronics, Vol. 57, No. 4.
-
-4. Leon Bodenhagen and Andreas R.Fugl. [2014] “An Adaptable Robot Vision System Performing Manipulation Actions With Flexible Objects” IEEE transactions on              
-
-5. Jacquier E, Polson NG, Rossi PE (1993) Priors and models for multivariate stochastic volatility. Unpublished manuscript, Graduate School of Business, University of Chicago. 
- 
-6. L. Righetti, A. Ijspeert, Design methodologies for central pattern generators: an application to crawling humanoids, in: G.S. Sukhatme, S. Schaal, W. Burgard, D. Fox (Eds.), Proceedings of Robotics: Science and Systems, MIT Press, 2006. 
- 
- 7.Stuart Russell and Peter Norvig. Artificial Intelligence: A Modern Approach (Second Edition). Prentice Hall, 2003. 
- 
-8.  Lu SQ, Ito T, Voges K (2008) An analysis of long memory in the SSE’s      component index. 9th International Business Information Management      Association Conference. Information Management in Modern Organizations: Trends and Challenges. Morocco, pp 910–960. 
- 
-9.  R.M. Haralick, L.G. Shapiro, Computer and Robot Vision, vol. I, Addison        Wesley,1992. 
- 
-10.  V.N. Vapnik, Statistical Learning Theory, Wiley-Interscience, 1998. 
- 
-11. R.R. Murphy, An Introduction to AI Robotics, The MIT Press, 2000, USA. 
- 
-12.  Y. Nagai, K. Rohlfing, Can motionese tell infants and robots what to  imitate, in: Proceedings of the 4th International Symposium on Imitation  in Animals and Artifacts, AISB, 2007, pp. 274–302. 
- 
-13. G. Pezzulo, G. Baldassarre, M. Butz, C. Castelfranchi, J. Hoffmann, From actions to goals and vice-versa: theoretical analysis and models of the ideomotor principle and tote, in: Anticipatory Behavior in Adaptive Learning Systems,Springer Verlag, 2007. 
- 
-14. F. Wörgötter, A. Agostini, N. Krüger, N. Shylo, B. Porr, Cognitive agents a procedural perspective relying on the predictability of object- actioncomplexes,OACs, Robotics and Autonomous Systems 57 (2009) 410– 419. 
- 
-15. L. Montesano, M. Lopes, A. Bernardino, J. Santos-Victor, Learning object affordances: from sensory-motor maps to imitation, IEEE Transactions on Robotics , 2008). 
- 
-16. John Iovine.,“Robots,Androids, andAnimations 12 Incredible Projects You Can Build”, Second Edition,McGraw-Hill.2002
-
-17. Mohamed Naufal bin Omar,“Pick and place robotic arm controlled by Computer”, UniversititeknikalMalaysia, Melaka April 2007.
- 
-18. Yanjianghuang, ryosukechiba, tamioarai, tsuyoshiueyama and junota. ,“Integrateddesign of multi-robot system for pick-and-place tasks”, Proceeding of theIEEE International conference on robotics and biomimetic (ROBIO) Shenzhen, china, December 2013.
-
-19. Sungwookmoon ,youngjinkim, ho junmyeong , changsookim, namjucha,and dong hwankim . ,“Implementation of smart phone environment remote controland monitoring System for android operating system-based robot platform” ,The 8thinternational conference on ubiquitous robots and ambient intelligence (URAI 2011) Tc1-1 Nov. 23-26, 2011 in songdoconventia, incheon, korea 978-1-4577-0723-0 / 11 /$26.00 2011 IEEE 
-
-20. ATMEL ATmega48A/PA/88A/PA/168A/PA/328/P [DATASHEET] 2 Atmel-8271I-AVR- ATmega-Datasheet10/2014.
-
-21. SGS Thomson Microelectronics L293D - L293DD [DATASHEET] PUSH-PULLFOUR CHANNEL DRIVER WITH DIODE .June 1996. 
-
-22. Fairchild semiconductor KA78XX/KA78XXA 3-Terminal 1A Positive Voltage Regulator Data sheet.2001 Fairchild Semiconductor Corporation. 
 
 ### WEB PAGES
 
