@@ -1,60 +1,36 @@
 # Gathering Pertinent Information
 
 ## 👍 INTRODUCTION 
-Now a day’s robots are very useful in various industrial and domestic operations using different mechanisms such as hydraulic, kinematic chain etc. I have made a functional robot that can be used in pick and place operation such as loading and unloading machines, placing components on circuit boards, moving parts off conveyor belts etc. using stud mechanism which is very simple, cheap and easy to manufacture. Use of this mechanism can replace other costly and complex mechanisms.
+Now a day’s robots are very useful in various industrial and domestic operations using different mechanisms such as hydraulic, kinematic chain etc. I have made a functional robot that can be used in pick and place operation such as loading and unloading machines, placing components on circuit boards, moving parts off conveyor belts etc. using stud mechanism which is very simple, cheap and easy to manufacture. Use of this mechanism can replace other costly and complex mechanisms. But the necessity is using pick and place robot with colour sensors and working automatically are the best pick and place robot are the best in this modern times.
 
 ## 👍 Existing solutions to the problem: 
 It's night-time and you're on your desk, burning the midnight oil to finish off with your project which is due the next day. There are tons of things left to do and it seems to be taking forever to finish! Only if you had more than two more hands! . What if you were told that it is now possible for you to have more than two hands? What if you were told that there exists 'something' that could grab stuff for you and hand it over to you while you carry on with your work?
-Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are BLUETOOTH CONTROLLED PICK & PLACE ROBOT, Pick and Place Robotic Arm Implementation Using Arduino, Design and Implementation of Pick and Place Robotic Arm, Pick and place robot with stud mechanism, Design and Implementation of Pick and Place Robotic Wireless Control of Pick and Place Robotic Arm Using an Android Application. The automatically sensed pick and place robot with colour sensors are RGB LED are the best pick and place robot in the existing world.[[1]](http://en.wikipedia.org/wiki/Android_(operating_system) )[[2]](https://play.google.com/store/apps/details?id=com.gundel.bluecontrol&hl=en)
+Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are Bluetooth pick and place robot, Pick and Place Robotic Arm Implementation Using Arduino, Design and Implementation of Pick and Place Robotic Arm, Pick and place robot with stud mechanism, Design and Implementation of Pick and Place Robotic, Wireless Control of Pick and Place Robotic Arm Using an Android Application. The automatically sensed pick and place robot with colour sensors are RGB LED are the best pick and place robot in the existing world.
+
+### 1.Bluetooth pick and place robot:
+ The Bluetooth pick and place robot is not one of the best pick and place robot. The software Bluetooth can be used to control robotic arm. 
+
+### 2. Pick and Place Robotic Arm Implementation Using Arduino:
+  This is the autonomous robotic arm using the problem arudino. But the colour sensors are not to there used to distinguish colours.
+
+### 3.Pick and place robot using stud mechanism:
+  The stud mechanism is using DC motor autonoumsly. But the efficiency is not more. 
+
+### 4.Design and Implementation of Pick and Place Robotic Arm:
+   This is the implementation and design of robotic arm using design and screws and pulleys.
+
+### 5.Wireless control of pick and place robot using Android application:
+  This is not one of the best pick and place robot because it needs one manual labour to control pick and place robotic arm.
+
+_So we are going to be designed the best pick and place robot with colour sensor and working automatically with high efficiency._  
+
+
 
 ## 👁 DIY Projects
-Yes we have gone through DIY projects by instructables.com, forum.arduino.cc
- Pick N Place robot is a basic level robot for beginners and leaders to learn all about the laws & concepts of Physics, Electronics & Mechanics hence it helps one to inherit this knowledge as one is implementing it. It helps you to get a feel of what robotics is all about.
-
-Features:
-
-Arduino programming
-Bluetooth Application based Android smartphone control
-Wheel with track belt drive
-Pick and place operation by gripper
-Easy circuit implementation
+   The best DIY projects are by instructables.com, forum.arduino.cc
+  Pick N Place robot is a basic level robot for beginners and leaders to learn all about the laws & concepts of Physics, Electronics & Mechanics hence it helps one to inherit this knowledge as one is implementing it. It helps you to get a feel of what robotics is all about.
 
 
-Robotic arm kit(which includes 4 geared motors, 4 wheels with track belts and arm gripper)
-Arduino Uno R3 board (or any other arduino board)
-HC05 or HC06 Bluetooth module
-2 X L293D motor driver IC
-12V Battery
-and
-
-Android Smartphone or Tablet
-Android App and Arduino code (download it from Github)
-
-
-
-
-
-About Robot body: The Robotic arm kit is made of two section. The bottom driving unit takes the robot to left, right, forward and backward motion. The top gripper unit is to pick and place any object. The driving unit has two motors and also the gripper unit has two motors. The Robot is strong enough to handle a task like bomb diffusing, transporting, rescue operation etc.
-
-How It Works: The robot is connected to the smartphone via bluetooth and takes command from that. Each time when we touch the button on the screen of the phone, robot activates in action.
-
-The arduino board receives the command from the bluetooth module and provides the digital signal to the motor driver IC L293D. Motor driver IC takes signal from the arduino pins and drive the motors by using 12V battery power. Two motors are for grippers and the other two motors are for tracking wheel drivers.
- Mechatronic design can be defined as the integrated design of mechanical systems and their embedded control system. Two main challenges in designing mechatronic systems are treated in this manuscript: challenges in modeling mechatronic systems and challenges in optimizing mechatronic systems. Modeling methodologies, model-reduction strategies, control system evaluation have been discussed in order to overcome some of the challenges regarding modeling issues. Regarding the optimization issues, two methodologies have been proposed: the nested and the direct strategies. In this manuscript, the design of a mixed kinematic pick-and-place robot demonstrates the main challenges regarding mechatronic design. It can be concluded that, for this case study, tighter performance requirements and robustness have been achieved using more advanced control strategies, such as the ones derived using model-based control design. These control strategies can only be considered when using the nested design strategy. In both strategies, design tradeoffs can be evaluated qualitatively and quantitatively aiding the designer during mechatronic design of robotic systems. 
-https://youtu.be/ZZheS9Cbj4I
-
-(PDF) Mechatronic design concept and its application to pick-and-place robotic systems. Available from: https://www.researchgate.net/publication/257810833_Mechatronic_design_concept_and_its_application_to_pick-and-place_robotic_systems [accessed Aug 28 2018].
-
-This is the most advance version of “Pick and Place Robot” perhaps and most popular and widely used in recent industries. A person from a remote place can comfortably control the motion of robotic arm without any wire connection.
-
-Again there are two systems one at the transmitter side in which a software program written in VC++ generates control signals. These signals are encoded and transmitted by RF transmitter chip. At another end RF receiver chip will demodulate these signals and decoder will decode it. Finally 89C51 will take desired controlling action on robotic arm.   
-
-This one is similar kind of project as pick n place robot but there are two major changes
-
-1)     The mechanical structure is wirelessly controlled from a remote computer
-
-2)     The mechanical structure a robotic arm is actually working instrument in industries not just simple project
-
-Here a man from a remote place of around 50-100 mts range sitting on his chair with his computer can easily control the mechanism by the keyboard or mouse. An ASK transmitter attached with computer transmits the controlling codes. These codes are received by ASK receiver, decoded and given to 89C51 which then controls the motion of robotic arm. So as per user command through computer the motion of robotic arm is controlled from a remote place without any wire connection.
 
 ### YouTube videos:
 1.https://www.youtube.com/watch?v=lu735ECpGXc](https://www.youtube.com/watch?v=lu735ECpGXc.
@@ -99,35 +75,9 @@ https://youtu.be/B0oQB6HWP18
 Sl.no|Components of parts used|Mechanism/working principle used|Links|
 -----|-----------------------|--------------------------------|-----|
 (1)|Evive|Programming by arduino|https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/|
-(2)|Robotic arm kit|Induction motor|https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/ |
-(3)|Sub parts:|
-  |a.|2 Metal Servo and accessories|-|-|
-  |b.|2 Micro Servo and accessories|-|-|
-  |c.|1 Acrylic Part: Top Inner Bearing Disc|-|-|
-  |d.|1 Acrylic Part: Outer Bearing Disc|-|-|
-  |e.|1 Acrylic Part: Bottom Inner Bearing Disc|-|-|
-  |f.|2 Acrylic Part: Middle Inner Bearing Disc|-|-|
-  |g.|3 Acrylic Part: Middle Outer Bearing Disc|-|-|
-  |h.|1 Acrylic Part: Racquet Shaped Link -1|-|-| 
-  |i.|1 Acrylic Part: Racquet Shaped Link -2|-|-|
-  |j.|1 Acrylic Part: Support Link|-|-|
-  |K.|1 Acrylic Part: Servo Holder |-|-|
-  |l.|1 Acrylic Part: Gripper Plate|-|-|
-  |m.|1 Acrylic Part: Gripper Part1|-|-|
-  |n.|1 Acrylic Part: Gripper Part2|-|-|
-  |o.|1 Acrylic Part: Gripper Part |-|-|
-  |p.|1 Acrylic Part: Gripper Claw 1|-|-|
-  |q.|1 Acrylic Part: Gripper Claw 2|-|-|
-  |r.|2 Acrylic Part: Gripper Link|-|-|
-  |s.|1 Bearing, 3 M2 bolts of 12 mm|-|-|
-  |t.|35 M3 bolts of 8 mm|-|-|
-  |u.|8 M3 bolts of 20 mm|-|-|
-  |v.|10 M4 bolts of 16 mm|-|-|
-  |w.|2 M2 Nuts|-|-|
-  |x.|5 M3 Nuts|-|-|
-  |y.|6 M4 Nuts|-|-|
-(4)|Pick and place robot basement| Using nut and bolt mechanism |https://en.wikipedia.org/wiki/Robot|
-(5)|Colour sensors| Sparkfun and Adafruit|https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/|
+(2)|Robotic arm kit with sub components|Induction motor|https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/ |
+|(3)|Pick and place robot basement| Using nut and bolt mechanism |https://en.wikipedia.org/wiki/Robot|
+(4)|Colour sensors| Sparkfun and Adafruit|https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/|
 
 ## Material description with images and their mechanism 
 
