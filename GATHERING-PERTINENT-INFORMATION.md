@@ -133,30 +133,30 @@ Sl.no|Components of parts used|Mechanism/working principle used|Links|
 
 ### Robotic arm kit:
 
-1. ### Robotic Arms With 2 DOF
+### Robotic Arms With 2 DOF
 A robotic arm with two degrees of freedom allows simple tasks like grasping objects or sorting and move objects. Used by beginners or hobbyists in different projects, these simple kits can become a good start to begin building skills in electronics and programming.
 More or less programmable, the kits could be used for simple tasks like grasp small objects and lift, or even more, a robotic platform like Mr. Tidy with two degrees of freedom of the arm is able to sort and move objects.
 Stacker Robot Kit
 
-2. ### Stacker Robot Kit
+1. ### Stacker Robot Kit
 The Stacker kit is a simple robotic arm with two degrees of freedom attached to a wheeled platform. The structure of the arm allowed two more additional degrees of freedom by integrating a differential drive for the rolling base.
 This robot kit was designed for educational and hobby purposes. So the package includes electronics and remote control. The wheels are driven by two rotation servos, while one servo is used to lift the arm and another servo for open and close the gripper.
 Features:
-1.dimensions:24,7-cm H x 19,6-cm W x 26-cm D;
+1.Dimensions:24,7-cm H x 19,6-cm W x 26-cm D;
 
-2.customizable framework;
+2.Customizable framework;
 
-3.large electronics compartment;
+3.Large electronics compartment;
 
-4.omni-directional movement;
+4.Omni-directional movement;
 
-5.stainless steel castor;
+5.Stainless steel castor;
 
 6.3-inch drive wheels;
 
-7.gripper spread: 10,7-centimeters;
+7.Gripper spread: 10,7-centimeters;
 
-3. ### Khepera III
+2. ### Khepera III
 
 This small robotic arm kit is engineered with two degrees of freedom and a wide range of applications. It could be used for a maximum payload of 50 grams while the entire weight of the kit is around 500 grams. Attached to a mobile robot platform, the arm can grasp and transport small objects.
 
@@ -176,13 +176,13 @@ Features:
 
 6.In the following, I explore several robotic arm kits with four degrees of freedom special designed for educational or hobbyist robotic projects.
 
-4. ### MeArm DIY Robot Arm Kit
+3. ### MeArm DIY Robot Arm Kit
 
 
 
 MeArm is a robotic arm developed for Arduino users. The Arduino board is not included and the kit comes disassembled. The OS Motion Control software allows users to record and run arm movements, just like an industrial robot.
 
-5. ### Dobot Magician Standard Version
+4. ### Dobot Magician Standard Version
 
 Dobot Magician is a programmable robotic arm that supports programming languages like C ++, C #, Python and Java. The arm has four degrees of freedom and can communicate via WiFi, Bluetooth, or USB. The chassis is made of an aluminum alloy and the robot can lift up to 500 grams.
 The kit comes with a vacuum pump and a gripper writing and drawing kit.
@@ -198,7 +198,7 @@ Features:
 For more information reg
 
 
-6. ### AL5D
+5. ### AL5D
 
 AL5D is the most advanced robotic arm from a series of many more robotic arms from Lynxmotion. With four degrees of freedom, the Lynxmotion kit is based on Hitec servos while the arm is designed to reach high distances for its size with a horizontal length of 25 centimeters and a maximum payload of 370 grams. The values are available for AL5D, which is the most advanced robotic arm from its series.
 
@@ -208,7 +208,7 @@ Another software called RIOS is used to write programming code and to upload the
 Features:
 1.ATMEGA168-20PU microcontroller;
 
-2.payload of 370 grams;
+2.Payload of 370 grams;
 
 3.Horizontal reached distance of 25 centimeters;
 
@@ -218,7 +218,7 @@ Features:
 Mini Robot Arm
 
 
-7. ### Mini Robot Arm
+6. ### Mini Robot Arm
 
 Designed and built by Arexx, the Mini robotic arm kit is perfect for hobbyists who tries to enter into the world of mechanics, electronics, and programming.
 
