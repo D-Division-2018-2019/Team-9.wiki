@@ -133,35 +133,123 @@ Sl.no|Components of parts used|Mechanism/working principle used|Links|
 
 ### Robotic arm kit:
 
-Step 1: Assembling the Base of Robotic Arm
+1. ### Robotic Arms With 2 DOF
+A robotic arm with two degrees of freedom allows simple tasks like grasping objects or sorting and move objects. Used by beginners or hobbyists in different projects, these simple kits can become a good start to begin building skills in electronics and programming.
+More or less programmable, the kits could be used for simple tasks like grasp small objects and lift, or even more, a robotic platform like Mr. Tidy with two degrees of freedom of the arm is able to sort and move objects.
+Stacker Robot Kit
 
-Step 2: Attaching Base Servo Horn
+2. ### Stacker Robot Kit
+The Stacker kit is a simple robotic arm with two degrees of freedom attached to a wheeled platform. The structure of the arm allowed two more additional degrees of freedom by integrating a differential drive for the rolling base.
+This robot kit was designed for educational and hobby purposes. So the package includes electronics and remote control. The wheels are driven by two rotation servos, while one servo is used to lift the arm and another servo for open and close the gripper.
+Features:
+1.dimensions:24,7-cm H x 19,6-cm W x 26-cm D;
 
-Step 3: Attaching Base Servo Horn
+2.customizable framework;
 
-Step 4: Completing the Base Assembly
+3.large electronics compartment;
 
-Step 5: Attaching Servo to the Link 1
+4.omni-directional movement;
 
-Step 6: Orientation of the Link
+5.stainless steel castor;
 
-Step 7: Adding Link 1 to the Base
+6.3-inch drive wheels;
 
-Step 8: Completing the Assembly of the First Link
+7.gripper spread: 10,7-centimeters;
 
-Step 9: Getting Started With the Second Link
+3. ### Khepera III
 
-Step 10: Assembling the Gripper
+This small robotic arm kit is engineered with two degrees of freedom and a wide range of applications. It could be used for a maximum payload of 50 grams while the entire weight of the kit is around 500 grams. Attached to a mobile robot platform, the arm can grasp and transport small objects.
 
-Step 11: Attaching the Gripper Claw
+Even is not included in the Khepera III package, the gripper can be interfaced using the KoreBot II embedded PC extension. The robot kit can be programmed a list of API’s and is good to know that is compatible with VREP simulation environment.
+Features:
+1.2 degrees of freedom;
 
-Step 12: Attaching Gripper Assembly to the Link
+2.Can lift a maximum weight of 50 grams;
 
-Step 13: Attaching the Second Link to the First Link
+3.Has a total weight of 0.5 kilograms;
 
-Step 14: Circuit Diagram of the Robotic Arm
+4.Compatible with VREP simulation environment;
 
-Step 15: Controlling the Robotic Arm Using Evive Potentiometers and Slide Switches 
+5.Robotic Arms with 4 DOF
+
+5.With four degrees of freedom, these robotic arms are part of the kits designed to lift up or down objects, rotate and place the object in different areas.
+
+6.In the following, I explore several robotic arm kits with four degrees of freedom special designed for educational or hobbyist robotic projects.
+
+4. ### MeArm DIY Robot Arm Kit
+
+
+
+MeArm is a robotic arm developed for Arduino users. The Arduino board is not included and the kit comes disassembled. The OS Motion Control software allows users to record and run arm movements, just like an industrial robot.
+
+5. ### Dobot Magician Standard Version
+
+Dobot Magician is a programmable robotic arm that supports programming languages like C ++, C #, Python and Java. The arm has four degrees of freedom and can communicate via WiFi, Bluetooth, or USB. The chassis is made of an aluminum alloy and the robot can lift up to 500 grams.
+The kit comes with a vacuum pump and a gripper writing and drawing kit.
+Features:
+1.13 extension ports
+
+2.Weight: 4Kg
+
+3.Controller: Dobot Integrated Controller
+
+4.Power: 12V / 7A DC
+
+For more information reg
+
+
+6. ### AL5D
+
+AL5D is the most advanced robotic arm from a series of many more robotic arms from Lynxmotion. With four degrees of freedom, the Lynxmotion kit is based on Hitec servos while the arm is designed to reach high distances for its size with a horizontal length of 25 centimeters and a maximum payload of 370 grams. The values are available for AL5D, which is the most advanced robotic arm from its series.
+
+The AL5D has four degrees of freedom, which could be increased with another one degree of freedom by adding a rotating wrist joint. Built from aluminum, the arm has a high resistance to a significant load applied to its size.
+Based on ATMEGA168-20PU microcontroller capable of controlling at the same time up to 32 servo motors, the robotic arm could be enhanced with many more controls based on Lynx software and RS232 interface.
+Another software called RIOS is used to write programming code and to upload the program into the microcontroller.
+Features:
+1.ATMEGA168-20PU microcontroller;
+
+2.payload of 370 grams;
+
+3.Horizontal reached distance of 25 centimeters;
+
+4.Arm construction is based on aluminium;
+
+5.RIOS software is used to write and upload scripts into microcontrollers;
+Mini Robot Arm
+
+
+7. ### Mini Robot Arm
+
+Designed and built by Arexx, the Mini robotic arm kit is perfect for hobbyists who tries to enter into the world of mechanics, electronics, and programming.
+
+The kit is based on ATMEGA64 microcontroller and support C programming lines written in Open Source Tools. Using USB interface, the C program can be uploaded in the microcontroller with the Uploader software.
+With a flexible structure, the Mini Robot Arm could be enhanced with sensors for environmental reactions.
+Features:
+1.ATMEGA64 microcontroller;
+
+2.I/O inputs and outputs;
+
+3.I2C bus;
+
+4.4 mini-servos;
+
+5.2 maxi-servos;
+
+6.Metal chassis and plastic based arm;
+
+7.rm length 260 mm;
+
+8.Height 320 mm;
+
+9.Base diameter 150 mm;
+
+10.power supply 6 to 12V;
+
+12.USB interface;
+
+
+This is the information taken from the link [[14]](https://www.intorobotics.com/robotic-arm-kits-for-your-next-project/) 
+
 
 
 
@@ -196,10 +284,20 @@ Images
 3.
 ![https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg](https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg)
 
+4.
+
+
 These are the colour sensors we are going to use in Robotic arm. Refer link [[4]](https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
 ### Robotic base:
 
 The information regarding this is given in the link https://en.wikipedia.org/wiki/Robot
+
+4.
+
+![13](http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg)
+
+This image is taken from link
+[[13]](http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg)
 
 ## Applications of pick and place robot
 
@@ -325,6 +423,12 @@ This robot has combination of high performance robots of servo motors with the k
 [11]http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389
 
 [12] http://thestempedia.com/projects.
+
+[13]http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg
+
+[14]https://www.intorobotics.com/robotic-arm-kits-for-your-next-project/
+
+
 
 
 
