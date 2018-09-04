@@ -116,6 +116,7 @@ Sl.no|Components of parts used|Mechanism/working principle used|Links|
 Robotic arm kit is the heart of pick and place robot because it is used to pick boxes according to colour and it can be used automatically to be used by servo motor mechanism.
  
 [[8]](https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/)
+[(https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/)]([8])
 
    
 
@@ -140,6 +141,7 @@ We are using colour sensors according to Arduino. The RBG colour sensor used acc
 
 For more information about sensors refer the link [[10]](https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/)     And
 [[11]](https://www.vexrobotics.com/228-3012.html)
+[(https://www.vexrobotics.com/228-3012.html)]([11])
 
 Images
 
