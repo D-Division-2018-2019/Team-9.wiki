@@ -166,6 +166,7 @@ The robotic base used for support to lift the robotic arm.
 The information regarding this is given in the link [[13]](https://en.wikipedia.org/wiki/Robot)
 [(https://en.wikipedia.org/wiki/Robot)]([13])
 
+
 Image
 1.
 
