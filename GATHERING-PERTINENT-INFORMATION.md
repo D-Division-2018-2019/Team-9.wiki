@@ -159,10 +159,12 @@ Images
 
 
 These are the colour sensors we are going to use in Robotic arm. Refer link [[12]](https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
+[(https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)]([12])
 
 ### Robotic base:
 The robotic base used for support to lift the robotic arm.
 The information regarding this is given in the link [[13]](https://en.wikipedia.org/wiki/Robot)
+[(https://en.wikipedia.org/wiki/Robot)]([13])
 
 Image
 1.
