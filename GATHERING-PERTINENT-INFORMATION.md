@@ -12,26 +12,31 @@ Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are
 
 Refer the link below 
 [[1]](https://www.arduino.cc/)
+[(https://www.arduino.cc/)]([1])
 
 ### 2. Pick and Place Robotic Arm Implementation Using Arduino:
   This is the autonomous robotic arm using the problem arudino. But the colour sensors are not to there used to distinguish colours.
 [[2]](https://www.arduino.cc/)
+[(https://www.arduino.cc/)]([2])
 
 ### 3.Pick and place robot using stud mechanism:
   The stud mechanism is using DC motor autonoumsly. But the efficiency is not more. 
 
 [[3]](http://strobotix.com/)
+[(http://strobotix.com/)]([3])
 
 ### 4.Design and Implementation of Pick and Place Robotic Arm:
    This is the implementation and design of robotic arm using design and screws and pulleys.
 
 
 [[4]](http://www.paperpublications.org/)
+[(http://www.paperpublications.org/)]([4])
 
 ### 5.Wireless control of pick and place robot using Android application:
   This is not one of the best pick and place robot because it needs one manual labour to control pick and place robotic arm.
 
 [[5]]( http://en.wikipedia.org/wiki/)
+[( http://en.wikipedia.org/wiki/)]([5])
 
 _So we are going to be designed the best pick and place robot with colour sensor and working automatically with high efficiency._  
 
