@@ -147,6 +147,7 @@ This image is taken from link
 ## Applications of pick and place robot
 
 1.Defense Applications: It can be used for surveillance and also to pick up harmful objects like bombs and diffuse them safely.
+![https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all](https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all)
 
 
 
@@ -157,6 +158,8 @@ This image is taken from link
 
 
 3.Medical Applications: These robots can be used in various surgical operations like in joint replacement operations, orthopedic and internal surgery operations. It performs the operations with more precision and accuracy. 
+
+![https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221](https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221)
 
 1,2,3 are the application are of the link [[5]](https://www.elprocus.com/pick-n-place-robot/) 
 
