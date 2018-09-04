@@ -191,6 +191,7 @@ Image
 
 This is the robot which can lift the missiles and shoot itself.[[10]](https://www.robotshop.com/en/defense-security-surveillance.html)
 
+![http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg](http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg)
 5.Delta robot:
 
 This robot has combination of high performance robots of servo motors with the kinematics. It has vision of what to pick.The best robot of modern times.[[11]](http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389)
