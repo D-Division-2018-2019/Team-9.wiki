@@ -46,13 +46,13 @@ _So we are going to be designed the best pick and place robot with colour sensor
  This is one of the best DIY projects and we are doing our project by using taking this as a refrence because in this project the best thing was it is not just used to lift the boxes but the robotic arm used for making tea playing makes and can do many other applications. Therefore  the best thing was lifting boxes and making tea are automatically and it can be used manually by an labour. But the colour sensing are not been referred therefore we are using in our project.
 
 
-[[6]](https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/)
+[[6]] (https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/)
  
 
 ### 2. Pick and by place robot by Arduino:
    This is the best pick and place robot using Bluetooth software control by using manually by labour. So this is not one of the most used  pick and place robot because modern days, everything happens by automation. 
 
-[[7]](https://create.arduino.cc/projecthub/s_r-tronics/pick-and-place-app-control-robot-a8acb2)   
+[[7]] (https://create.arduino.cc/projecthub/s_r-tronics/pick-and-place-app-control-robot-a8acb2)   
 
 ### 3.Youtube videos:
     
