@@ -169,15 +169,23 @@ For more applications of pick and place robot refer the link  https://www.dbhrob
 This is the robot which can replace pick and place robot because in this there are many functions embedded in one such as  manufacturing ,packaging, and finishing of all the products.[[7]](http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html)
 
 Image
+![http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg)
 
 2.Axis handling robot:
  
 This is known as accuracy robot which is known for stiffness. This machine is well known for cutting and payloading.[[8]](http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html)
 
+![http://shellomatic.com/wp-content/uploads/2015/03/Robot-Closecut.png](http://shellomatic.com/wp-content/uploads/2015/03/Robot-Closecut.png)
+
 
 3.Pharmatectual robot:
 
 This is the robot which is used for medicine industry which functions all in one.[[9]](http://www.pharmtech.com/using-robotics-pharmaceutical-manufacturing) 
+
+Image
+
+![http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_packaging_md.jpg](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_packaging_md.jpg)
+
 
 4.Defence robot:
 
@@ -185,7 +193,9 @@ This is the robot which can lift the missiles and shoot itself.[[10]](https://ww
 
 5.Delta robot:
 
-This robot has combination of high performance robots of servo motors with the kinematics. It has vision of what to pick.The best robot of modern times.[[11]](http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389)    
+This robot has combination of high performance robots of servo motors with the kinematics. It has vision of what to pick.The best robot of modern times.[[11]](http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389)
+
+![https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277](https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277)    
 
 
 
