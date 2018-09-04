@@ -134,6 +134,7 @@ Images
 
 The pick and place robot functions finally after manufacturing and running on arudino
 Figure 1,2,3,4 are the pick and place robotic arm designs in the link [[9]](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
+[(https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)]([9])
 ### Colour sensors:
 
     
