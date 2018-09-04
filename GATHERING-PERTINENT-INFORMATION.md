@@ -38,7 +38,8 @@ _So we are going to be designed the best pick and place robot with colour sensor
    This is the best pick and place robot using Bluetooth software control by using manually by labour. So this is not one of the most used  pick and place robot because modern days, everything happens by automation.    
 
 ### 3.Youtube videos:
-    These are the youtube videos regarding the automatic robotic arm.
+    
+These are the youtube videos regarding the automatic robotic arm.
 
 a.https://www.youtube.com/watch?v=lu735ECpGXc](https://www.youtube.com/watch?v=lu735ECpGXc.
 
@@ -89,7 +90,8 @@ Sl.no|Components of parts used|Mechanism/working principle used|Links|
 ## Material description with images and their mechanism 
 
 ### Robotic arm kit:
-    Robotic arm kit is the heart of pick and place robot because it is used to pick boxes according to colour and it can be used automatically to be used by servo motor mechanism. 
+    
+Robotic arm kit is the heart of pick and place robot because it is used to pick boxes according to colour and it can be used automatically to be used by servo motor mechanism. 
    
 
 Images
@@ -108,7 +110,8 @@ The pick and place robot functions finally after manufacturing and running on ar
 Figure 1,2,3,4 are the pick and place robotic arm designs in the link [[3]](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
 ### Colour sensors:
 
-    We are using colour sensors according to Arduino. The RBG colour sensor used accordingly to differentiate three  colours i.e. Red, Blue, Greeen. 
+    
+We are using colour sensors according to Arduino. The RBG colour sensor used accordingly to differentiate three  colours i.e. Red, Blue, Greeen. 
 
 For more information about sensors refer the link https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/
      And
@@ -146,7 +149,11 @@ This image is taken from link
 1.Defense Applications: It can be used for surveillance and also to pick up harmful objects like bombs and diffuse them safely.
 
 
+
+
 2.Industrial Applications: These robots are used in manufacturing, to pick up the required parts and place it in correct position to complete the machinery fixture. It can be also used to place objects on the conveyer belt as well as pick up defective products from the conveyer belt.
+
+![https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg](https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg)
 
 
 3.Medical Applications: These robots can be used in various surgical operations like in joint replacement operations, orthopedic and internal surgery operations. It performs the operations with more precision and accuracy. 
