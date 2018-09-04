@@ -174,6 +174,7 @@ Image
 
 This image is taken from link
 [[14]](http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg)
+[(http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg)]([14])
 
 ## Applications of pick and place robot
 
@@ -181,6 +182,7 @@ This image is taken from link
 ![https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all](https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all)
 
 [[15]](https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all)
+[(https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all)]([15])
 
 
 
@@ -190,6 +192,7 @@ This image is taken from link
 ![https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg](https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg)
 
 [[16]](https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg)
+[(https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg)]([16])
 
 
 
@@ -198,6 +201,7 @@ This image is taken from link
 ![[17](https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221](https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221)
 
 [[17]](https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221)
+[(https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221)]([17])
 
 
 
@@ -210,6 +214,7 @@ For more applications of pick and place robot refer the link  https://www.dbhrob
 1.Industrial robot:
 
 This is the robot which can replace pick and place robot because in this there are many functions embedded in one such as  manufacturing ,packaging, and finishing of all the products.[[7]](http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html)
+[(http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html)]([7])
 
 Image
 ![http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg)
@@ -217,15 +222,16 @@ Image
 2.Axis handling robot:
  
 This is known as accuracy robot which is known for stiffness. This machine is well known for cutting and payloading.[[8]](http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html)
+[(http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html)]([8])
 
 ![http://shellomatic.com/wp-content/uploads/2015/03/Robot-Closecut.png](http://shellomatic.com/wp-content/uploads/2015/03/Robot-Closecut.png)
 
 
 3.Pharmatectual robot:
 
-This is the robot which is used for medicine industry which functions all in one.[[9]](http://www.pharmtech.com/using-robotics-pharmaceutical-manufacturing) 
-
+This is the robot which is used for medicine industry which functions all in one.[[9]](http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html)
 Image
+[(http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html) Image]([9])
 
 ![http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_packaging_md.jpg](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_packaging_md.jpg)
 
@@ -233,6 +239,7 @@ Image
 4.Defence robot:
 
 This is the robot which can lift the missiles and shoot itself.[[10]](https://www.robotshop.com/en/defense-security-surveillance.html)
+[(https://www.robotshop.com/en/defense-security-surveillance.html)]([10])
 
 ![http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg](http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg)
 5.Delta robot:
