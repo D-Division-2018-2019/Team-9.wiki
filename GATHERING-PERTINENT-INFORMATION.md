@@ -10,33 +10,33 @@ Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are
 ### 1.Bluetooth pick and place robot:
  The Bluetooth pick and place robot is not one of the best pick and place robot. The software Bluetooth can be used to control robotic arm.
 
-Refer the link below 
+Refer the link  
 [[1]](https://www.arduino.cc/)
-[(https://www.arduino.cc/)]([1])
 
 ### 2. Pick and Place Robotic Arm Implementation Using Arduino:
   This is the autonomous robotic arm using the problem arudino. But the colour sensors are not to there used to distinguish colours.
+
+Refer the link  
 [[2]](https://www.arduino.cc/)
-[(https://www.arduino.cc/)]([2])
 
 ### 3.Pick and place robot using stud mechanism:
   The stud mechanism is using DC motor autonoumsly. But the efficiency is not more. 
 
+Refer the link  
 [[3]](http://strobotix.com/)
-[(http://strobotix.com/)]([3])
+
 
 ### 4.Design and Implementation of Pick and Place Robotic Arm:
    This is the implementation and design of robotic arm using design and screws and pulleys.
 
-
+Refer the link  
 [[4]](http://www.paperpublications.org/)
-[(http://www.paperpublications.org/)]([4])
 
 ### 5.Wireless control of pick and place robot using Android application:
   This is not one of the best pick and place robot because it needs one manual labour to control pick and place robotic arm.
 
+Refer the link  
 [[5]]( http://en.wikipedia.org/wiki/)
-[( http://en.wikipedia.org/wiki/)]([5])
 
 _So we are going to be designed the best pick and place robot with colour sensor and working automatically with high efficiency._  
 
@@ -51,13 +51,13 @@ _So we are going to be designed the best pick and place robot with colour sensor
  This is one of the best DIY projects and we are doing our project by using taking this as a refrence because in this project the best thing was it is not just used to lift the boxes but the robotic arm used for making tea playing makes and can do many other applications. Therefore  the best thing was lifting boxes and making tea are automatically and it can be used manually by an labour. But the colour sensing are not been referred therefore we are using in our project.
 
 
-[[6]] (https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/)
+[[6]](https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/)
  
 
 ### 2. Pick and by place robot by Arduino:
    This is the best pick and place robot using Bluetooth software control by using manually by labour. So this is not one of the most used  pick and place robot because modern days, everything happens by automation. 
 
-[[7]] (https://create.arduino.cc/projecthub/s_r-tronics/pick-and-place-app-control-robot-a8acb2)   
+[[7]](https://create.arduino.cc/projecthub/s_r-tronics/pick-and-place-app-control-robot-a8acb2)   
 
 ### 3.Youtube videos:
     
@@ -116,8 +116,6 @@ Sl.no|Components of parts used|Mechanism/working principle used|Links|
 Robotic arm kit is the heart of pick and place robot because it is used to pick boxes according to colour and it can be used automatically to be used by servo motor mechanism.
  
 [[8]](https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/)
-[(https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/)]([8])
-
    
 
 Images
@@ -134,7 +132,7 @@ Images
 
 The pick and place robot functions finally after manufacturing and running on arudino
 Figure 1,2,3,4 are the pick and place robotic arm designs in the link [[9]](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
-[(https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)]([9])
+
 ### Colour sensors:
 
     
@@ -142,7 +140,6 @@ We are using colour sensors according to Arduino. The RBG colour sensor used acc
 
 For more information about sensors refer the link [[10]](https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/)     And
 [[11]](https://www.vexrobotics.com/228-3012.html)
-[(https://www.vexrobotics.com/228-3012.html)]([11])
 
 Images
 
@@ -158,14 +155,12 @@ Images
 4.
 
 
-These are the colour sensors we are going to use in Robotic arm. Refer link [[12]](https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
-[(https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)]([12])
+These are the colour sensors we are going to use in Robotic arm. Refer link
+ [[12]](https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
 
 ### Robotic base:
 The robotic base used for support to lift the robotic arm.
 The information regarding this is given in the link [[13]](https://en.wikipedia.org/wiki/Robot)
-[(https://en.wikipedia.org/wiki/Robot)]([13])
-
 
 Image
 1.
@@ -174,7 +169,6 @@ Image
 
 This image is taken from link
 [[14]](http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg)
-[(http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg)]([14])
 
 ## Applications of pick and place robot
 
@@ -182,9 +176,6 @@ This image is taken from link
 ![https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all](https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all)
 
 [[15]](https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all)
-[(https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all)]([15])
-
-
 
 
 2.Industrial Applications: These robots are used in manufacturing, to pick up the required parts and place it in correct position to complete the machinery fixture. It can be also used to place objects on the conveyer belt as well as pick up defective products from the conveyer belt.
@@ -192,61 +183,72 @@ This image is taken from link
 ![https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg](https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg)
 
 [[16]](https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg)
-[(https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg)]([16])
-
-
 
 3.Medical Applications: These robots can be used in various surgical operations like in joint replacement operations, orthopedic and internal surgery operations. It performs the operations with more precision and accuracy. 
 
 ![[17](https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221](https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221)
 
 [[17]](https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221)
-[(https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221)]([17])
-
 
 
 1,2,3 are the application are of the link [[17]](https://www.elprocus.com/pick-n-place-robot/) 
 
-For more applications of pick and place robot refer the link  https://www.dbhrobot.com/Industrial-robot/?ads=m1&gclid=EAIaIQobChMI-N77htyR3QIVBhOPCh3a7AEmEAAYASAAEgJoU_D_BwE
+For more applications of pick and place robot refer the link  [[18]](https://www.dbhrobot.com/Industrial-robot/?ads=m1&gclid=EAIaIQobChMI-N77htyR3QIVBhOPCh3a7AEmEAAYASAAEgJoU_D_BwE)
 
 ## Direct solutions
 
 1.Industrial robot:
 
-This is the robot which can replace pick and place robot because in this there are many functions embedded in one such as  manufacturing ,packaging, and finishing of all the products.[[7]](http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html)
-[(http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html)]([7])
+This is the robot which can replace pick and place robot because in this there are many functions embedded in one such as  manufacturing ,packaging, and finishing of all the products.
 
-Image
+[[19]](http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html)
+
 ![http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg)
+
+Image taken from the link 
+[[20]](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg)
 
 2.Axis handling robot:
  
-This is known as accuracy robot which is known for stiffness. This machine is well known for cutting and payloading.[[8]](http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html)
-[(http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html)]([8])
+This is known as accuracy robot which is known for stiffness. This machine is well known for cutting and payloading.
+
+[[21]](http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html)
 
 ![http://shellomatic.com/wp-content/uploads/2015/03/Robot-Closecut.png](http://shellomatic.com/wp-content/uploads/2015/03/Robot-Closecut.png)
 
 
 3.Pharmatectual robot:
 
-This is the robot which is used for medicine industry which functions all in one.[[9]](http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html)
-Image
-[(http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html) Image]([9])
+This is the robot which is used for medicine industry which functions all in one.
 
+[[22]](http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html)
+
+Image
 ![http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_packaging_md.jpg](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_packaging_md.jpg)
+
+[[23]](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_packaging_md.jpg)
+
 
 
 4.Defence robot:
 
-This is the robot which can lift the missiles and shoot itself.[[10]](https://www.robotshop.com/en/defense-security-surveillance.html)
-[(https://www.robotshop.com/en/defense-security-surveillance.html)]([10])
+This is the robot which can lift the missiles and shoot itself.
+
+[[24]](https://www.robotshop.com/en/defense-security-surveillance.html)
 
 ![http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg](http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg)
+
+[[25]](http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg)
+
 5.Delta robot:
 
-This robot has combination of high performance robots of servo motors with the kinematics. It has vision of what to pick.The best robot of modern times.[[11]](http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389)
+This robot has combination of high performance robots of servo motors with the kinematics. It has vision of what to pick.The best robot of modern times.
 
-![https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277](https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277)    
+[[26]](http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389)
+
+![https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277](https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277)
+
+[[26]](https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277)    
 
 
 
