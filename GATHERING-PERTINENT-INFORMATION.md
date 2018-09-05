@@ -264,49 +264,13 @@ This robot has combination of high performance robots of servo motors with the k
 
 ### WEB PAGES
 
-[1]http://en.wikipedia.org/wiki/Android_(operating_system. April 2015. 
+[1] https://www.arduino.cc/
 
-[2]https://play.google.com/store/apps/details?id=com.gundel.bluecontrol&hl=en .April 2015. 
+[2] https://www.arduino.cc/
 
-[3](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
-   (https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg)
-   (https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg)
-    (https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg
- 
-[4]  (https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
-      (https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg)
-      (https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg)
+[3]http://strobotix.com/
 
-[5]https://www.elprocus.com/pick-n-place-robot/
-
-[6]https://www.dbhrobot.com/Industrial-robot/?ads=m1&gclid=EAIaIQobChMI-N77htyR3QIVBhOPCh3a7AEmEAAYASAAEgJoU_D_BwE
-
-[7]http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html
-
-[8]http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html
-
-
-[9]http://www.pharmtech.com/using-robotics-pharmaceutical-manufacturing
-
-[10]https://www.robotshop.com/en/defense-security-surveillance.html
-
-[11]http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389
-
-[12] http://thestempedia.com/projects.
-
-[13]http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg
-
-[14]https://www.intorobotics.com/robotic-arm-kits-for-your-next-project/
-
-
-https://create.arduino.cc/projecthub/s_r-tronics/pick-and-place-app-control-robot-a8acb2
-
-
-
-
-
-
-
+[4]http://www.paperpublications.org/
 
 
 
