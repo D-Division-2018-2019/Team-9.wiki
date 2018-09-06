@@ -47,20 +47,20 @@ _So we are going to be designed the best pick and place robot with colour sensor
 
   Pick and Place robot is a basic level robot for beginners and leaders to learn all about the laws & concepts of Physics, Electronics & Mechanics hence it helps one to inherit this knowledge as one is implementing it. It helps you to get a feel of what robotics is all about.
 
-### 1.Pick and place robot by instructables:
+### (1) Pick and place robot by instructables:
  This is one of the best DIY projects and we are doing our project by using taking this as a refrence because in this project the best thing was it is not just used to lift the boxes but the robotic arm used for making tea playing makes and can do many other applications. Therefore  the best thing was lifting boxes and making tea are automatically and it can be used manually by an labour. But the colour sensing are not been referred therefore we are using in our project.
 
 Refer the link 
 [[6]](https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/)
  
 
-### 2. Pick and by place robot by Arduino:
+### (2)  Pick and by place robot by Arduino:
    This is the best pick and place robot using Bluetooth software control by using manually by labour. So this is not one of the most used  pick and place robot because modern days, everything happens by automation. 
 
 Refer the link 
 [[7]](https://create.arduino.cc/projecthub/s_r-tronics/pick-and-place-app-control-robot-a8acb2)   
 
-### 3.Youtube videos:
+### (3) Youtube videos:
     
 These are the youtube videos regarding the automatic robotic arm.
 
@@ -262,7 +262,7 @@ Refer the link
 Figure taken from the link
 [[27](http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg)
 
-5.Delta robot:
+(5) Delta robot:
 
 This robot has combination of high performance robots of servo motors with the kinematics. It has vision of what to pick.The best robot of modern times.
 
