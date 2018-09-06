@@ -100,7 +100,7 @@ d.https://youtu.be/1C_9PN-yDVg
 
  
 
-## 🧠Information collected by various sources 
+## 🧠 Information collected by various sources 
 
 
 Sl.no|Components of parts used|Mechanism/working principle used|Links|
