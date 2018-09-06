@@ -207,7 +207,7 @@ For more applications of pick and place robot refer the link  [[19]](https://www
 
 ## Direct solutions
 
-1.Industrial robot:
+(1) Industrial robot:
 
 This is the robot which can replace pick and place robot because in this there are many functions embedded in one such as  manufacturing ,packaging, and finishing of all the products.
 
@@ -219,7 +219,7 @@ Refer the link
 Image taken from the link 
 [[21]](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg)
 
-2.Axis handling robot:
+(2) Axis handling robot:
  
 This is known as accuracy robot which is known for stiffness. This machine is well known for cutting and payloading.
 
@@ -233,7 +233,7 @@ Figure taken from the link
 
 [[23]](http://shellomatic.com/wp-content/uploads/2015/03/Robot-Closecut.png)
 
-3.Pharmatectual robot:
+(3) Pharmatectual robot:
 
 This is the robot which is used for medicine industry which functions all in one.
 
@@ -250,7 +250,7 @@ Figure taken from the link
 
 
 
-4.Defence robot:
+(4) Defence robot:
 
 This is the robot which can lift the missiles and shoot itself.
 
