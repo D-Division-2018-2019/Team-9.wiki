@@ -2,10 +2,10 @@
 ***
 # 👍PROBLEM DEFINITION
 
-1)Designers: 1)Vinay Madgaonkar (438)
-             2)Siddhant Shetty (416)
-             3)Siddhiprasad Nagaralmath (418)
-             4)Vikas L Tirakannanavar (436)
+1)Designers:  1)Vinay Madgaonkar (438)
+              2)Siddhant Shetty (416)
+              3)Siddhiprasad Nagaralmath (418)
+              4)Vikas L Tirakannanavar (436)
 
 2)Client: Sanjeev Kavale.
 
