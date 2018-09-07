@@ -1,7 +1,6 @@
 # CONCEPTUAL DESIGN
 
-
- ## PROBLEM DEFINITION
+## PROBLEM DEFINITION
 "Design a speed pick and place robot which is safe, stable and affordable and of low cost and should be easily transported.Further it should differentiate three colours and should lift the boxes and should work with both with both external battery and electricity and the robot should be fully automated".
 
  ## INPUTS AND OUTPUTS OF BLACK BOX MODEL
@@ -12,6 +11,9 @@
 |3.|Programming by arduino|Automation|
 
  ## BLACK BOX
+![pandu](https://user-images.githubusercontent.com/42506611/45208901-4f08e400-b2a9-11e8-88e0-ed8ad21372f0.jpg)
+
+
 
  ## ACTIONS PERFORMED BY USER ASSOCIATED WITH EACH FUNCTION:
 
