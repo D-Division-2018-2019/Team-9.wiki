@@ -37,7 +37,7 @@
 
 |Serial number|User action|Machine response|
 |-------------|-----------|----------------|
-|1.||Switch on|Starts within 'x' seconds|
+|1.|Switch on|Starts within 'x' seconds|
 |2.||Moves the robotic arm within 'x'seconds|
 |3.||Starts for lifting the boxes within 'x'seconds|
 |4.||Dropping the box within 'x'seconds|
