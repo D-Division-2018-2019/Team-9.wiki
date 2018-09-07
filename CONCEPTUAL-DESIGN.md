@@ -46,6 +46,6 @@
 
 |Serial number|User action|Machine response|
 |-------------|-----------|----------------|
-|1.|
+|1.|Connecting the battery or switch|Identifying which is Alternating current or Direct currrent|
 
 
