@@ -18,7 +18,8 @@
 
  ## BLACK BOX
 
-![screenshot 12](https://user-images.githubusercontent.com/42506611/45211864-0ce3a080-b2b1-11e8-89f8-213faa7b2c3b.png)
+![screenshot 16](https://user-images.githubusercontent.com/42506611/45214174-5e8f2980-b2b7-11e8-88d1-d642d6814d73.png)
+
 
 
  ## ACTIONS PERFORMED BY USER ASSOCIATED WITH EACH FUNCTION:
