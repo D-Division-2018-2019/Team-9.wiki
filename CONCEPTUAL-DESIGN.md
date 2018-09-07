@@ -63,6 +63,10 @@
 |-------------|-----------|----------------|
 |1.|Connecting the battery or switch|Identifying which is Alternating current or Direct currrent|
 
+## GLASS BOX REPRESENTATION IN TERMS OF FUNCTIONS AND USER ACTIONS
+
+
+
 ## feasible solutions
 
 1.pick and place robot
