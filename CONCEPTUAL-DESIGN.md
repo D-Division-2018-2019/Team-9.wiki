@@ -107,7 +107,7 @@
 
 * Two arms for picking ,faster than manually robots,timing adjustemts 
 
-*consumes less space
+* consumes less space
 
 ### 4.fully automated robot
 
