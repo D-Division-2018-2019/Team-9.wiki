@@ -33,7 +33,7 @@
 ## ACTIONS PERFORMED BY USER ASSOCIATED WITH EACH FUNCTION:
 
 
-1.FULLY AUTOMATED
+### 1.FULLY AUTOMATED
 
 |Serial number|User action|Machine response|
 |-------------|-----------|----------------|
@@ -43,7 +43,7 @@
 |4.||Dropping the box within 'x'seconds|
 |5.||Again the cycle repeats|
 
-2.Differentiate three colours
+### 2.Differentiate three colours
 
 |Serial number|User action|Machine response|
 |-------------|-----------|----------------|
@@ -51,13 +51,13 @@
 |2.||Picking the correct colour box in 'x' seconds|
 |3.||Dropping the box to conveyer in 'x' seconds|
 
-3.Lifting the boxes at 2.5 metres above the ground
+### 3.Lifting the boxes at 2.5 metres above the ground
 
 |Serial number|User action|Machine response|
 |-------------|-----------|-----------------|
 |1.|Keeping the boxes|Lifting the boxes at altitude of 2.5 metres|
 
-4.Works with both external battery and electricity
+### 4.Works with both external battery and electricity
 
 |Serial number|User action|Machine response|
 |-------------|-----------|----------------|
@@ -65,11 +65,21 @@
 
 ## GLASS BOX REPRESENTATION IN TERMS OF FUNCTIONS AND USER ACTIONS
 
+![screenshot 34](https://user-images.githubusercontent.com/42506611/45230151-a0cf5f80-b2e5-11e8-9a4b-7d077fdd70dd.png)
+
+## MORPHOLOGICAL CHART FOR ACHIEVING THE FUNCTIONS
+|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
+|---------|------|------|------|------|
+|FULLY AUTOMATED|Evive Library|WI-FI|Bluetooth|Radio waves|
+|DIFFERENTIATE THREE COLOURS|RBG colour sensor|||
+|LIFTING THE BOXES TO SENSE|Infrared radiation|Passive infrared radiation|Limit switches|Reed switches|
+|ROBOTIC ARM QUALITY|Metallic arm|Card board arm|Plastic arm| Cushioning arm|
+|WORKING WITH BATTERY OR ELECTRICITY|Speed switches|LED display so that which voltage is suitable|LCD display|CRT display|
 
 
-## feasible solutions
+## Feasible solutions
 
-1. Robot
+### 1. Robot
 ![img_20180907_195134](https://user-images.githubusercontent.com/42635747/45224722-4b408600-b2d8-11e8-89df-393cad0d19de.jpg)
 
 * They are faster and can get the work done in seconds compared to their human counterparts.
@@ -77,7 +87,7 @@
 * They are accurate.
 * They increase the safety of the working environment and actually never get tired.
 
-2.Robotic arm
+### 2.Robotic arm
 ![img_20180907_195146](https://user-images.githubusercontent.com/42635747/45224776-74f9ad00-b2d8-11e8-8184-9abc2feb0a5e.jpg)
 
 * Robot arms no longer exist in the automotive plant or large industrial operations. The types of robot arms evolve with their need. The need has no limits.
