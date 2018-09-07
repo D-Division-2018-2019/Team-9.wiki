@@ -3,6 +3,9 @@
 ## PROBLEM DEFINITION
 "Design a speed pick and place robot which is safe, stable and affordable and of low cost and should be easily transported.Further it should differentiate three colours and should lift the boxes and should work with both with both external battery and electricity and the robot should be fully automated".
 
+## USER CASE INTERIFICATION
+
+
  ## INPUTS AND OUTPUTS OF BLACK BOX MODEL
 |SERIAL NUMBER|INPUTS|OUTPUTS|
 |-------------|------|-------|
