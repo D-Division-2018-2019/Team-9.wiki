@@ -12,8 +12,6 @@
 |3.|Programming by arduino|Automation|
 
  ## BLACK BOX
-[GITHUB BLACK BOX.docx](https://github.com/D-Division-2018-2019/Team-9/files/2359973/GITHUB.BLACK.BOX.docx)
-
 
  ## ACTIONS PERFORMED BY USER ASSOCIATED WITH EACH FUNCTION:
 
