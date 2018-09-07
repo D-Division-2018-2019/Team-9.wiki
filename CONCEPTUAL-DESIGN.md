@@ -110,5 +110,14 @@
 * consumes less space
 
 ### 4.Fully automated robot
+![](https://user-images.githubusercontent.com/42493001/45234329-0118ce00-b2f3-11e8-8fd5-dde6ad539a11.jpg)
+
+* fully automoted by progamming
+
+* There is no arm for picking objects 
+
+* It contains vaccum tube by which object is picked 
+
+* Modern robot, Very accurate compared to any other robot
 
 
