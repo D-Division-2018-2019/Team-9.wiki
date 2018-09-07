@@ -11,8 +11,6 @@
 |3.|Programming by arduino|Automation|
 
  ## BLACK BOX
-![pandu](https://user-images.githubusercontent.com/42506611/45208901-4f08e400-b2a9-11e8-88e0-ed8ad21372f0.jpg)
-
 
 
  ## ACTIONS PERFORMED BY USER ASSOCIATED WITH EACH FUNCTION:
