@@ -5,7 +5,7 @@
 
 ## USE CASE DIAGRAM 
 
-![screenshot 18](https://user-images.githubusercontent.com/42506611/45218257-9b155200-b2c4-11e8-97b7-257c863860e6.png)
+![screenshot 31](https://user-images.githubusercontent.com/42506611/45220944-88ebe180-b2cd-11e8-9e18-8793ddae5aad.png)
 
  ## INPUTS AND OUTPUTS OF BLACK BOX MODEL
 |SERIAL NUMBER|INPUTS|OUTPUTS|
