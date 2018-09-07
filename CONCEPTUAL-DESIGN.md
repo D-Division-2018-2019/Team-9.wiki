@@ -15,9 +15,8 @@
 |3.|Programming by arduino|Automation|
 
  ## BLACK BOX
-![screenshot 22](https://user-images.githubusercontent.com/42506611/45219682-4f18dc00-b2c9-11e8-9b6b-430dc53745dc.png)
 
-
+![screenshot 25](https://user-images.githubusercontent.com/42506611/45221097-0b74a100-b2ce-11e8-8a87-ef56a9978ca7.png)
 
  ### FUNCTIONS OF SYSTEM
 
