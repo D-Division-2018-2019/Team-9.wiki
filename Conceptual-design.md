@@ -3,7 +3,7 @@
 ## PROBLEM DEFINITION
 "Design a speed pick and place robot which is safe, stable and affordable and of low cost and should be easily transported.Further it should differentiate three colours and should lift the boxes and should work with both with both external battery and electricity and the robot should be fully automated".
 
-## USER CASE INTERIFICATION
+## USE CASE DIAGRAM 
 
 ![screenshot 18](https://user-images.githubusercontent.com/42506611/45218257-9b155200-b2c4-11e8-97b7-257c863860e6.png)
 
@@ -15,12 +15,10 @@
 |3.|Programming by arduino|Automation|
 
  ## BLACK BOX
+![screenshot 16](https://user-images.githubusercontent.com/42506611/45218466-563deb00-b2c5-11e8-9909-e86270578152.png)
 
 
 
-
-
- ## ACTIONS PERFORMED BY USER ASSOCIATED WITH EACH FUNCTION:
 
  ### FUNCTIONS OF SYSTEM
 
@@ -34,7 +32,7 @@
 
 
 
-
+## ACTIONS PERFORMED BY USER ASSOCIATED WITH EACH FUNCTION:
 
 
 1.FULLY AUTOMATED
