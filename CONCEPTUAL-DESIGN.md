@@ -109,7 +109,6 @@
 
 * consumes less space
 
-### 4.fully automated robot
-![](![img_20180907_225023](https://user-images.githubusercontent.com/42493001/45233600-e0e80f80-b2f0-11e8-934f-2a92de4d49bd.jpg))
+### 4.Fully automated robot
 
 
