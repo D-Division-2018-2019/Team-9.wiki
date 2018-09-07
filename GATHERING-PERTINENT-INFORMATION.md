@@ -289,7 +289,7 @@ Refer the link
 ![https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277](https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277)
 
 Figure taken from the link
-[[35](https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277)    
+[[35]](https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277)    
 
 
 
