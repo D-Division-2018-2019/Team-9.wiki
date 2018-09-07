@@ -182,7 +182,7 @@ The information regarding this is given in the link [[18]](https://en.wikipedia.
 Image
 1.
 
-![14](http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg)
+![19](http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg)
 
 This image is taken from link
 [[19]](http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg)
@@ -329,45 +329,51 @@ Figure taken from the link
 
 [12]https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg
 
+[13]https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/
 
+[14]https://www.vexrobotics.com/228-3012.html
 
-[10]https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/
+[15]https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg
 
-[11]https://www.vexrobotics.com/228-3012.html
+[16]https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg
 
-[13]https://en.wikipedia.org/wiki/Robot
+[17]https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg
 
-[14]http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg
+[18]https://en.wikipedia.org/wiki/Robot
 
-[15]https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all
+[19]http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg
 
-[16]https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg
+[20]https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all
 
-[17]https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221 
+[21]https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg
 
-[18]https://www.elprocus.com/pick-n-place-robot/
+[22]https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221 
 
-[19]https://www.dbhrobot.com/Industrial-robot/?ads=m1&gclid=EAIaIQobChMI-N77htyR3QIVBhOPCh3a7AEmEAAYASAAEgJoU_D_BwE
+[23]https://www.elprocus.com/pick-n-place-robot/
 
-[20]http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html
+[24]https://www.dbhrobot.com/Industrial-robot/?ads=m1&gclid=EAIaIQobChMI-N77htyR3QIVBhOPCh3a7AEmEAAYASAAEgJoU_D_BwE
 
-[21]http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg
+[25]http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html
 
-[22]http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html
+[26]http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg
 
-[23]http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html
+[27]http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html
 
-[24]http://shellomatic.com/wp-content/uploads/2015/03/Robot-Closecut.png
+[28]http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html
 
-[25]http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_packaging_md.jpg
+[29]http://shellomatic.com/wp-content/uploads/2015/03/Robot-Closecut.png
 
-[26]https://www.robotshop.com/en/defense-security-surveillance.html
+[30]http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html
 
-[27]http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg
+[31]http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_packaging_md.jpg
 
-[28]http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389
+[32]https://www.robotshop.com/en/defense-security-surveillance.html
 
-[29]https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277
+[33]http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg
+
+[34]http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389
+
+[35]https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277
 
 
 
