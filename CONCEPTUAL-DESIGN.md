@@ -63,4 +63,10 @@
 |-------------|-----------|----------------|
 |1.|Connecting the battery or switch|Identifying which is Alternating current or Direct currrent|
 
+## feasible solutions
+
+1.pick and place robot
+![img_20180907_195134](https://user-images.githubusercontent.com/42635747/45224722-4b408600-b2d8-11e8-89df-393cad0d19de.jpg)
+
+2.Robotic arm
 
