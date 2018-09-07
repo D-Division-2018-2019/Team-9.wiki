@@ -80,5 +80,13 @@
 2.Robotic arm
 ![img_20180907_195146](https://user-images.githubusercontent.com/42635747/45224776-74f9ad00-b2d8-11e8-8184-9abc2feb0a5e.jpg)
 
+Robot arms no longer exist in the automotive plant or large industrial operations. The types of robot arms evolve with their need. The need has no limits.
+
+Robot arms work in agriculture, aviation, postal services, recording studios, and a thousand other applications.
+
+Ease of use, the range of mobility, and re-programmability define the modern robot arm.
+
+Let’s break down how each of these features makes a robot arm indispensable in a pick and place operation.
+
 
 
