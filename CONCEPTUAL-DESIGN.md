@@ -72,6 +72,11 @@
 1.pick and place robot
 ![img_20180907_195134](https://user-images.githubusercontent.com/42635747/45224722-4b408600-b2d8-11e8-89df-393cad0d19de.jpg)
 
+* They are faster and can get the work done in seconds compared to their human counterparts.
+* They are flexible and have the appropriate design.
+* They are accurate.
+* They increase the safety of the working environment and actually never get tired.
+
 2.Robotic arm
 ![img_20180907_195146](https://user-images.githubusercontent.com/42635747/45224776-74f9ad00-b2d8-11e8-8184-9abc2feb0a5e.jpg)
 
