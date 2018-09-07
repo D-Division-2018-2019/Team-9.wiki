@@ -5,9 +5,7 @@
 
 ## USER CASE INTERIFICATION
 
-![screenshot 14](https://user-images.githubusercontent.com/42506611/45212430-816b0f00-b2b2-11e8-8c9d-e872e369221a.png)
-
-
+![screenshot 18](https://user-images.githubusercontent.com/42506611/45218257-9b155200-b2c4-11e8-97b7-257c863860e6.png)
 
  ## INPUTS AND OUTPUTS OF BLACK BOX MODEL
 |SERIAL NUMBER|INPUTS|OUTPUTS|
@@ -18,7 +16,7 @@
 
  ## BLACK BOX
 
-![screenshot 16](https://user-images.githubusercontent.com/42506611/45214174-5e8f2980-b2b7-11e8-88d1-d642d6814d73.png)
+
 
 
 
