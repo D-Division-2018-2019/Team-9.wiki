@@ -1,14 +1,51 @@
 # CONCEPTUAL DESIGN
 
 
-* ## PROBLEM DEFINITION
+ ## PROBLEM DEFINITION
 "Design a speed pick and place robot which is safe, stable and affordable and of low cost and should be easily transported.Further it should differentiate three colours and should lift the boxes and should work with both with both external battery and electricity and the robot should be fully automated".
 
-* ## INPUTS AND OUTPUTS OF BLACK BOX MODEL
+ ## INPUTS AND OUTPUTS OF BLACK BOX MODEL
 |SERIAL NUMBER|INPUTS|OUTPUTS|
 |-------------|------|-------|
 |1.|Power supply|Heat and actuate Robot|
 |2.|Boxes|Lifting the boxes|
 |3.|Programming by arduino|Automation|
 
-* ## BLACK BOX
+ ## BLACK BOX
+[GITHUB BLACK BOX.docx](https://github.com/D-Division-2018-2019/Team-9/files/2359973/GITHUB.BLACK.BOX.docx)
+
+
+ ## ACTIONS PERFORMED BY USER ASSOCIATED WITH EACH FUNCTION:
+
+### FUNCTION
+1.FULLY AUTOMATED
+
+|Serial number|User action|Machine response|
+|-------------|-----------|----------------|
+|1.|Switch on|Starts within 'x' seconds|
+|2.||Moves the robotic arm within 'x'seconds|
+|3.||Starts for lifting the boxes within 'x'seconds|
+|4.||Dropping the box within 'x'seconds|
+|5.||Again the cycle repeats|
+
+2.Differentiate three colours
+
+|Serial number|User action|Machine response|
+|-------------|-----------|----------------|
+|1.|Keeping the colour boxes|Sensing those boxes|
+|2.||Picking the correct colour box in 'x' seconds|
+|3.||Dropping the box to conveyer in 'x' seconds|
+
+3.Lifting the boxes at 2.5 metres above the ground
+
+|Serial number|User action|Machine response|
+|-------------|-----------|-----------------|
+|1.|Keeping the boxes|Lifting the boxes at altitude of 2.5 metres|
+
+4.Works with both external battery and electricity
+
+|Serial number|User action|Machine response|
+|-------------|-----------|----------------|
+|1.|
+
+
