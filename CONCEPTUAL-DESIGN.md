@@ -98,5 +98,18 @@
 
 * Let’s break down how each of these features makes a robot arm indispensable in a pick and place operation.
 
+### 3.pick and place robot
+![](https://user-images.githubusercontent.com/42493001/45233561-c01fba00-b2f0-11e8-9ecf-08bae4df1ad2.jpg)
+
+* Ease of use
+
+* progamme controlled
+
+* Two arms for picking ,faster than manually robots,timing adjustemts 
+
+*consumes less space
+
+### 4.fully automated robot
+
 
 
