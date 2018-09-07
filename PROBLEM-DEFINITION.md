@@ -48,7 +48,7 @@
 
 3)Affordable 
 
-4)speed 
+4)Speed 
 
 ## 1.2 Priortize the identified design objectives
 
@@ -59,7 +59,7 @@ Priority among various objectives through called Pair-wise-Comparison Chart(PCC)
 |Safety|***|1|1|1|3|
 |Stable|1|***|0|1|2|
 |Affordable|0|0|***|1|1|
-|speed|1|1|1|***|3|
+|Speed|1|1|1|***|3|
 
  Goals can be ranked in order of decreasing value of importance and hence it is safety, stable, affordable.
 
