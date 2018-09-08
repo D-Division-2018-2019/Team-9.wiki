@@ -5,7 +5,7 @@
 
 ## USE CASE DIAGRAM 
 
-![screenshot 31](https://user-images.githubusercontent.com/42506611/45220944-88ebe180-b2cd-11e8-9e18-8793ddae5aad.png)
+![screenshot 39](https://user-images.githubusercontent.com/42506611/45250398-f0e30c00-b34f-11e8-86fb-1e5461b4890a.png)
 
  ## INPUTS AND OUTPUTS OF BLACK BOX MODEL
 |SERIAL NUMBER|INPUTS|OUTPUTS|
@@ -20,20 +20,15 @@
 
  ### FUNCTIONS OF SYSTEM
 
-|SERIAL NUMBER|FUNCTIONS|
-|-------------|---------|
-|1.|AUTOMATED|
-|2.|SENSING THREE COLOURS|
-|3.|LIFTING THE BOXES AT 2.5 METRE ABOVE GROUND|
-|4.|WORKING WITH BOTH EXTERNAL BATTERY AND THREE COLOURS|
+1. Automated
+2. Sensing three colour
+3. Lifting the boxes at 2.5 metre above the ground.
+4. Works with both external battery and electricity
+
+## ACTIONS PERFORMED BY USER ASSOCIATED WITH EACH USE CASE:
 
 
-
-
-## ACTIONS PERFORMED BY USER ASSOCIATED WITH EACH FUNCTION:
-
-
-### 1.AUTOMATED
+### 1.Automated
 
 |Serial number|User action|Machine response|
 |-------------|-----------|----------------|
@@ -70,10 +65,10 @@
 ## MORPHOLOGICAL CHART FOR ACHIEVING THE FUNCTIONS
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
-|AUTOMATED|Evive Library|WI-FI|Bluetooth|Radio waves|
-|SENSING THREE COLOURS|RBG colour sensor|||
-|LIFTING THE BOXES TO SENSE|Infrared radiation|Passive infrared radiation|Limit switches|Reed switches|
-|WORKING WITH BATTERY OR ELECTRICITY|Speed switches|LED display so that which voltage is suitable|LCD display|CRT display|
+|Automated|Evive Library|WI-FI|Bluetooth|Radio waves|
+|Sensing three colours|RBG colour sensor|||
+|Lifting the boxes to sense|Infrared radiation|Passive infrared radiation|Limit switches|Reed switches|
+|Working with both electricity and external battery|Speed switches|LED display so that which voltage is suitable|LCD display|CRT display|
 
 
 ## FEASIBLE SOLUTIONS
