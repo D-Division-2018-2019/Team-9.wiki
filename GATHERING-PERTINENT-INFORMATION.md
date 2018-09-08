@@ -121,23 +121,27 @@ Refer the link
    
 
 Images
- FIGURE 1.0
+ 
 ![https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
+FIGURE[1]
 
 Image taken from the link [[9]](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
-FIGURE 1.2
+
 ![https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg](https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg)
+FIGURE[2]
 
 Image taken from the link [[10]](https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg)
-FIGURE 1.3
+
 
 ![https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg](https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg)
+FIGURE[3]
 
 Image taken from the link [[11]](https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg)
 
-FIGURE 1.4
+
 
 4)![https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg](https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg)
+FIGURE[4]
 
 Image taken from the link [[12]](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
 
@@ -155,20 +159,21 @@ For more information about sensors refer the link [[13]](https://www.instructabl
 
 Images
 
-1. FIGURE 2.0
+
 ![https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg](https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
+FIGURE[5]
 
 Image taken from the link [[15]](https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
 
 
-2. FIGURE 2.1
+
 ![https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg](https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg)
+FIGURE[6]
 
-Image taken from the link [[16]](https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg)
+Image taken from the link [[16]](https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg
 
-3. FIGURE 2.2
 ![https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg](https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg)
-
+FIGURE[7]
 Image taken from the link [[17]](https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg)
 
 
@@ -181,9 +186,10 @@ The robotic base used for support to lift the robotic arm.
 The information regarding this is given in the link [[18]](https://en.wikipedia.org/wiki/Robot)
 
 Image
-1. FIGURE 3.0
+
 
 ![19](http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg)
+FIGURE[8]
 
 This image is taken from link
 [[19]](http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg)
@@ -194,6 +200,7 @@ This image is taken from link
 
 
 ![https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all](https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all)
+FIGURE[9]
 
 Figure taken from the link
 
@@ -204,6 +211,7 @@ Figure taken from the link
 
 
 ![https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg](https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg)
+FIGURE[10]
 
 Figure taken from the link
 
@@ -213,7 +221,7 @@ Figure taken from the link
 
 
 ![[22](https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221](https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221)
-
+FIGURE[11]
 Figure taken from the link
 
 [[23]](https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221)
@@ -233,6 +241,7 @@ Refer the link
 [[26]](http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html)
 
 ![http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg)
+FIGURE[12]
 
 Image taken from the link 
 [[27]](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg)
@@ -246,6 +255,7 @@ Refer the link
 
 
 ![http://shellomatic.com/wp-content/uploads/2015/03/Robot-Closecut.png](http://shellomatic.com/wp-content/uploads/2015/03/Robot-Closecut.png)
+FIGURE[13]
 
 Figure taken from the link
 
@@ -261,7 +271,7 @@ Refer the link
 
 
 ![http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_packaging_md.jpg](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_packaging_md.jpg)
-
+FIGURE[14]
 Figure taken from the link
 
 [[31]](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_packaging_md.jpg)
@@ -276,6 +286,7 @@ Refer the link
 [[32]](https://www.robotshop.com/en/defense-security-surveillance.html)
 
 ![http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg](http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg)
+FIGURE[15]
 
 Figure taken from the link
 [[33](http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg)
@@ -288,6 +299,7 @@ Refer the link
 [[34]](http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389)
 
 ![https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277](https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277)
+FIGURE[16]
 
 Figure taken from the link
 [[35]](https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277)    
