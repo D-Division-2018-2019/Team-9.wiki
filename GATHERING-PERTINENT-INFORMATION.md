@@ -181,7 +181,7 @@ The robotic base used for support to lift the robotic arm.
 The information regarding this is given in the link [[18]](https://en.wikipedia.org/wiki/Robot)
 
 Image
-1.
+1. FIGURE 3.0
 
 ![19](http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg)
 
