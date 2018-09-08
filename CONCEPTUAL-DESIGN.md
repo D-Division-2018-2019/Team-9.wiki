@@ -65,7 +65,7 @@
 
 ## GLASS BOX REPRESENTATION IN TERMS OF FUNCTIONS AND USER ACTIONS
 
-![screenshot 34](https://user-images.githubusercontent.com/42506611/45230151-a0cf5f80-b2e5-11e8-9a4b-7d077fdd70dd.png)
+![screenshot 36](https://user-images.githubusercontent.com/42506611/45250111-6a77fb80-b34a-11e8-8e6a-4a3dafc9ad0b.png)
 
 ## MORPHOLOGICAL CHART FOR ACHIEVING THE FUNCTIONS
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
