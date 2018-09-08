@@ -101,18 +101,18 @@
 ### 3.DESIGN IDEA
 ![img_20180907_224905](https://user-images.githubusercontent.com/42493001/45249486-bc1a8900-b33e-11e8-86d0-e41c54235f94.jpg)
 
-* Ease of use
+* Easy of use
 
-* progamme controlled
+* Progamme controlled
 
 * Two arms for picking ,faster than manually robots,timing adjustemts 
 
-* consumes less space
+* Consumes less space
 
 ### 4.DESIGN IDEA 4
 ![](https://user-images.githubusercontent.com/42493001/45234329-0118ce00-b2f3-11e8-8fd5-dde6ad539a11.jpg)
 
-* fully automoted by progamming
+* Fully automoted by progamming
 
 * There is no arm for picking objects 
 
