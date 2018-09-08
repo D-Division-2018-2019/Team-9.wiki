@@ -77,9 +77,9 @@
 |WORKING WITH BATTERY OR ELECTRICITY|Speed switches|LED display so that which voltage is suitable|LCD display|CRT display|
 
 
-## Feasible solutions
+## FEASIBLE SOLUTIONS
 
-### 1. Robot
+### 1. DESIGN IDEA 1
 ![img_20180907_195134](https://user-images.githubusercontent.com/42635747/45224722-4b408600-b2d8-11e8-89df-393cad0d19de.jpg)
 
 * They are faster and can get the work done in seconds compared to their human counterparts.
@@ -87,7 +87,7 @@
 * They are accurate.
 * They increase the safety of the working environment and actually never get tired.
 
-### 2.Robotic arm
+### 2.DESIGN IDEA 2
 ![img_20180907_195146](https://user-images.githubusercontent.com/42635747/45224776-74f9ad00-b2d8-11e8-8184-9abc2feb0a5e.jpg)
 
 * Robot arms no longer exist in the automotive plant or large industrial operations. The types of robot arms evolve with their need. The need has no limits.
@@ -98,7 +98,7 @@
 
 * Let’s break down how each of these features makes a robot arm indispensable in a pick and place operation.
 
-### 3.pick and place robot
+### 3.DESIGN IDEA 3
 ![](https://user-images.githubusercontent.com/42493001/45233561-c01fba00-b2f0-11e8-9ecf-08bae4df1ad2.jpg)
 
 * Ease of use
@@ -109,7 +109,7 @@
 
 * consumes less space
 
-### 4.Fully automated robot
+### 4.DESIGN IDEA 4
 ![](https://user-images.githubusercontent.com/42493001/45234329-0118ce00-b2f3-11e8-8fd5-dde6ad539a11.jpg)
 
 * fully automoted by progamming
