@@ -39,8 +39,8 @@
 |-------------|-----------|----------------|
 |1.|Switch on|Starts within 'x' seconds|
 |2.||Moves the robotic arm within 'x'seconds|
-|3.||Starts for lifting the boxes within 'x'seconds|
-|4.||Dropping the box within 'x'seconds|
+|3.||Starts for lifting the boxes from conveyer within 'x'seconds|
+|4.||Dropping the box to bins 'x'seconds|
 |5.||Again the cycle repeats|
 
 ### 2.Differentiate three colours
@@ -48,8 +48,8 @@
 |Serial number|User action|Machine response|
 |-------------|-----------|----------------|
 |1.|Keeping the colour boxes|Sensing those boxes|
-|2.||Picking the correct colour box in 'x' seconds|
-|3.||Dropping the box to conveyer in 'x' seconds|
+|2.||Picking the correct colour box from conveyer in 'x' seconds|
+|3.||Dropping the box to respective bins in 'x' seconds|
 
 ### 3.Lifting the boxes at 2.5 metres above the ground
 
