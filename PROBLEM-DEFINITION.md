@@ -35,10 +35,10 @@
 
 |Observation and from Lit.survey|Requirements|
 |-------------------------------|------------|
-|1)Kind of sensor should be used |colour indentification sensor|
-|2)Material used to through the object|circular arm|
-|3)Material used for Robot to go near an  pickuping object |wheels|
-|4)Control of robot|progamming|
+|1)Kind of sensor should be used |Colour indentification sensor|
+|2)Material used to through the object|Circular arm|
+|3)Material used for Robot to go near an  pickuping object |Wheels|
+|4)Control of robot|Progamming|
 
 ## 1.1 Identify client's objectives
 
