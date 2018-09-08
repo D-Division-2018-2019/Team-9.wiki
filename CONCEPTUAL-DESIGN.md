@@ -22,8 +22,8 @@
 
 |SERIAL NUMBER|FUNCTIONS|
 |-------------|---------|
-|1.|FULLY AUTOMATED|
-|2.|DIFFERENTIATE THREE COLOURS|
+|1.|AUTOMATED|
+|2.|SENSING THREE COLOURS|
 |3.|LIFTING THE BOXES AT 2.5 METRE ABOVE GROUND|
 |4.|WORKING WITH BOTH EXTERNAL BATTERY AND THREE COLOURS|
 
@@ -33,7 +33,7 @@
 ## ACTIONS PERFORMED BY USER ASSOCIATED WITH EACH FUNCTION:
 
 
-### 1.FULLY AUTOMATED
+### 1.AUTOMATED
 
 |Serial number|User action|Machine response|
 |-------------|-----------|----------------|
@@ -43,7 +43,7 @@
 |4.||Dropping the box to bins 'x'seconds|
 |5.||Again the cycle repeats|
 
-### 2.Differentiate three colours
+### 2.Sensing three colours
 
 |Serial number|User action|Machine response|
 |-------------|-----------|----------------|
@@ -70,10 +70,9 @@
 ## MORPHOLOGICAL CHART FOR ACHIEVING THE FUNCTIONS
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
-|FULLY AUTOMATED|Evive Library|WI-FI|Bluetooth|Radio waves|
-|DIFFERENTIATE THREE COLOURS|RBG colour sensor|||
+|AUTOMATED|Evive Library|WI-FI|Bluetooth|Radio waves|
+|SENSING THREE COLOURS|RBG colour sensor|||
 |LIFTING THE BOXES TO SENSE|Infrared radiation|Passive infrared radiation|Limit switches|Reed switches|
-|ROBOTIC ARM QUALITY|Metallic arm|Card board arm|Plastic arm| Cushioning arm|
 |WORKING WITH BATTERY OR ELECTRICITY|Speed switches|LED display so that which voltage is suitable|LCD display|CRT display|
 
 
