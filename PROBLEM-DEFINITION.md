@@ -87,7 +87,7 @@ _Based on the information gathered through interaction with client,initial surve
 4.The robot should be fully automated.
 
 
-**Revised problem definition(1.3):"Design a speed pick and place robot which is safe, stable and affordable and of low cost and should be easily transported.Further it should differentiate three colours and should lift the boxes and should work with both with both external battery and electricity and the robot should be fully automated".**
+**Revised problem definition(1.3):"Design a speed pick and place robot which is safe, stable and affordable and of low cost and should be easily transported.Further it should differentiate three colours and should lift the boxes and should work with both external battery and electricity and the robot should be fully automated".**
 
  
 
