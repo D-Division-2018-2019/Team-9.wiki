@@ -66,7 +66,7 @@
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
 |Automated|Evive Library|WI-FI|Bluetooth|Radio waves|
-|Sensing three colours|RBG colour sensor|||
+|Sensing three colours|RBG colour sensor with IR LED|RBG colour sensor with white LED|Colour sensor using ARDUINO|
 |Sensing the object|Infrared radiation|Passive infrared radiation|Limit switches|Reed switches|
 |Working with both electricity and external battery|Speed switches|LED display so that which voltage is suitable|LCD display|CRT display|
 
