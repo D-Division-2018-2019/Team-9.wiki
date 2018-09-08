@@ -99,7 +99,7 @@
 * Let’s break down how each of these features makes a robot arm indispensable in a pick and place operation.
 
 ### 3.DESIGN IDEA 3
-![](https://user-images.githubusercontent.com/42493001/45233561-c01fba00-b2f0-11e8-9ecf-08bae4df1ad2.jpg)
+![img_20180907_224905](https://user-images.githubusercontent.com/42493001/45249457-431b3180-b33e-11e8-8461-c57dc9c38ea8.jpg)
 
 * Ease of use
 
