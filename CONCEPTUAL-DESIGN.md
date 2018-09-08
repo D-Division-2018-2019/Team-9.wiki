@@ -67,7 +67,7 @@
 |---------|------|------|------|------|
 |Automated|Evive Library|WI-FI|Bluetooth|Radio waves|
 |Sensing three colours|RBG colour sensor|||
-|Lifting the boxes to sense|Infrared radiation|Passive infrared radiation|Limit switches|Reed switches|
+|Sensing the object|Infrared radiation|Passive infrared radiation|Limit switches|Reed switches|
 |Working with both electricity and external battery|Speed switches|LED display so that which voltage is suitable|LCD display|CRT display|
 
 
