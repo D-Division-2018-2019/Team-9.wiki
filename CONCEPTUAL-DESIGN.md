@@ -60,7 +60,8 @@
 
 ## GLASS BOX REPRESENTATION IN TERMS OF FUNCTIONS AND USER ACTIONS
 
-![screenshot 20](https://user-images.githubusercontent.com/42635747/45281913-f169d700-b4f6-11e8-8107-90b421f3ded8.png)
+![screenshot 22](https://user-images.githubusercontent.com/42635747/45282133-b3b97e00-b4f7-11e8-8057-8fe511823767.png)
+
 
 
 
