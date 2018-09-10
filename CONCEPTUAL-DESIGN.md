@@ -5,8 +5,6 @@
 
 ## USE CASE DIAGRAM 
 
-![screenshot 39](https://user-images.githubusercontent.com/42506611/45250398-f0e30c00-b34f-11e8-86fb-1e5461b4890a.png)
-
  ## INPUTS AND OUTPUTS OF BLACK BOX MODEL
 |SERIAL NUMBER|INPUTS|OUTPUTS|
 |-------------|------|-------|
@@ -15,8 +13,6 @@
 |3.|Programming by arduino|Automation|
 
  ## BLACK BOX
-
-![screenshot 25](https://user-images.githubusercontent.com/42506611/45221097-0b74a100-b2ce-11e8-8a87-ef56a9978ca7.png)
 
  ### FUNCTIONS OF SYSTEM
 
@@ -60,7 +56,6 @@
 
 ## GLASS BOX REPRESENTATION IN TERMS OF FUNCTIONS AND USER ACTIONS
 
-![screenshot 22](https://user-images.githubusercontent.com/42635747/45282133-b3b97e00-b4f7-11e8-8057-8fe511823767.png)
 
 
 
