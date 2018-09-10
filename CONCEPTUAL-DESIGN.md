@@ -60,7 +60,8 @@
 
 ## GLASS BOX REPRESENTATION IN TERMS OF FUNCTIONS AND USER ACTIONS
 
-![screenshot 18](https://user-images.githubusercontent.com/42635747/45281763-71437180-b4f6-11e8-8353-49c020084eeb.png)
+![screenshot 20](https://user-images.githubusercontent.com/42635747/45281913-f169d700-b4f6-11e8-8107-90b421f3ded8.png)
+
 
 
 ## MORPHOLOGICAL CHART FOR ACHIEVING THE FUNCTIONS
