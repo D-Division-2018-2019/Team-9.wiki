@@ -69,7 +69,7 @@
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
 |Automated|Evive Library|WI-FI|Bluetooth|Radio waves|
-|Sensing three colours|RBG colour sensor with IR LED|RBG colour sensor with white LED|Colour sensor using ARDUINO|
+|Sensing three colours|RBG colour sensor with Arduini|RBG colour sensor with white LED|Colour sensor using IR LED|
 |Sensing the object|Infrared radiation|Passive infrared radiation|Limit switches|Reed switches|
 |Working with both electricity and external battery|Speed switches|LED display so that which voltage is suitable|LCD display|CRT display|
 
@@ -79,7 +79,7 @@
 ### 1. DESIGN IDEA 1
 ![img_20180907_195134](https://user-images.githubusercontent.com/42635747/45224722-4b408600-b2d8-11e8-89df-393cad0d19de.jpg)
 
-* They are faster and can get the work done in seconds compared to their human counterparts.
+* They are faster and can meet the work done in seconds compared to their human counterparts.
 * They are flexible and have the appropriate design.
 * They are accurate.
 * They increase the safety of the working environment and actually never get tired.
