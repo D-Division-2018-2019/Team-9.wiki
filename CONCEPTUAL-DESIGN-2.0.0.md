@@ -38,5 +38,6 @@ The Best Concept selected is Design Idea 1
 ||Affordable|5|It can assist other parts|
 ||Speed|8|Speed is must because evive software is used|
 ||||||
-|2.|Safety| 
+|2.|Safety|-1|Since the wifi is used so fluctuations occurs and machine gets heat up|
+||Stable
 
