@@ -19,13 +19,13 @@
 
 |Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|-------------|-------------|-------------|-------------|
-|Safety|++|Datum|+|+|+|
-|Stable|-|Datum|--|---|-|
-|Affordable|+|Datum|+|+|+|
-|Speed|+|Datum|-|-|-|
-|+ Score|31|0|14|14|
-|- Score|-7|0|-29|-15|
-|Total|24|0|-15|-1|
+|Safety|++|Datum|+|-|
+|Stable|-|Datum|--|---|
+|Affordable|+|Datum|+|+|
+|Speed|+|Datum|-|-|
+|+ Score|31|0|14|5|
+|- Score|-7|0|-29|-38|
+|Total|24|0|-15|-33|
 
 The Best Concept selected is Design Idea 1
 
@@ -45,5 +45,11 @@ The Best Concept selected is Design Idea 1
 ||||||
 |3.|Safety|9|Bluetooth software is based on waves so fluctuations does not occur|
 ||Stable|-14|It cannot be stable because four bar mechanism is used|
-||Affordable|5|It cannot assist other parts because four bar mechanis is not much comple
+||Affordable|5|It can assist other parts because four bar mechanism is not much complex|
+||Speed|-8|Since the machine is not in a 3 dimesional way so the speed is not so much|
+|||||||
+|4.|Safety|9|Radio waves does gets fluctuations and the machine gets heat up|
+||Stable|-21|It cannot be stable since the four bar mechanism and base is not articulated as such|
+||Affordable|5|It can assist other parts because four bar mechanism is not much complex|
+||Sped|-8|Since the machine is not in a 3 dimesional way so the speed is not so much|
 
