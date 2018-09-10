@@ -35,5 +35,8 @@ The Best Concept selected is Design Idea 1
 |------------------|----------|-----------|-------------|
 |1.|Safety|18|Evive software does not heat up so safety is must|
 ||Stable|-7|It cannot be stable because four bar mechanism is used|
-||Affordable|5|It can assist other parts 
+||Affordable|5|It can assist other parts|
+||Speed|8|Speed is must because evive software is used|
+||||||
+|2.|Safety| 
 
