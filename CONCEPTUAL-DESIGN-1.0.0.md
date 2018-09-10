@@ -5,6 +5,8 @@
 
 ## USE CASE DIAGRAM 
 
+![screenshot 65](https://user-images.githubusercontent.com/42506611/45297403-eb89eb00-b522-11e8-8abe-6e40c945cf9b.png)
+
  ## INPUTS AND OUTPUTS OF BLACK BOX MODEL
 |SERIAL NUMBER|INPUTS|OUTPUTS|
 |-------------|------|-------|
@@ -67,10 +69,11 @@
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
 |Automated|Evive |WI-FI|Bluetooth|Radio waves|
-|Sensing three colours|RBG colour sensor with Arduino|RBG colour sensor with white LED|Colour sensor using IR LED|
+|Sensing three colours|RBG colour sensor with Arduino|RBG colour sensor with white LED|Colour sensor using IR LED|--|
 |Sensing the object|Infrared radiation|Passive infrared radiation|Limit switches|Reed switches|
 |Working with both electricity and external battery|Speed switches|LED display so that which voltage is suitable|LCD display|CRT display|
-
+|Arm movement|Four bar linkage|
+|Picking|3 Jaw gripper|Plate holder|2 Jaw gripper|Needle gripper|
 
 ## FEASIBLE SOLUTIONS
 
