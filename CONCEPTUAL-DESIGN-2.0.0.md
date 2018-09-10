@@ -36,8 +36,14 @@ The Best Concept selected is Design Idea 1
 |1.|Safety|18|Evive software does not heat up so safety is must|
 ||Stable|-7|It cannot be stable because four bar mechanism is used|
 ||Affordable|5|It can assist other parts|
-||Speed|8|Speed is must because evive software is used|
+||Speed|8|Speed is must because evive software is used and hence there are less actions|
 ||||||
-|2.|Safety|-1|Since the wifi is used so fluctuations occurs and machine gets heat up|
-||Stable
+|2.|Safety|0|Datum|
+||Stable|0|Datum|
+||Affordable|0|Datum|
+||Speed|0|Datum|
+||||||
+|3.|Safety|9|Bluetooth software is based on waves so fluctuations does not occur|
+||Stable|-14|It cannot be stable because four bar mechanism is used|
+||Affordable|5|It cannot assist other parts because four bar mechanis is not much comple
 
