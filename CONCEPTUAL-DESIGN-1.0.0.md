@@ -16,7 +16,7 @@
 |3.|Programming by arduino|Automation|
 
  ## BLACK BOX
-![screenshot 86](https://user-images.githubusercontent.com/42506611/45297172-1d4e8200-b522-11e8-933b-91b1ce9cb97f.png)
+![screenshot 90](https://user-images.githubusercontent.com/42506611/45304665-306b4d00-b536-11e8-9e64-3a17b4087a4c.png)
 
 
  ### FUNCTIONS OF SYSTEM
@@ -69,7 +69,7 @@
 ## MORPHOLOGICAL CHART FOR ACHIEVING THE FUNCTIONS
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
-|Automated|Evive |WI-FI|Bluetooth|Radio waves|
+|Automated|Evive  |WI-FI|Bluetooth|Radio waves|
 |Sensing three colours|RBG colour sensor with Arduino|RBG colour sensor with white LED|Colour sensor using IR LED|--|
 |Sensing the object|Infrared radiation|Passive infrared radiation|Limit switches|Reed switches|
 |Working with both electricity and external battery|Speed switches|LED display so that which voltage is suitable|LCD display|CRT display|
