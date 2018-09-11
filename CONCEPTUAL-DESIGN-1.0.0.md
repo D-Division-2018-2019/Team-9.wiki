@@ -84,6 +84,13 @@
 ### Design Idea-2
 ![img_20180910_205545](https://user-images.githubusercontent.com/42506611/45341300-c5faf100-b5b7-11e8-8867-b2cdcdcee011.jpg)
 
+### Design Idea-3
+
+
+### Design Idea-4
+![img_20180910_205649](https://user-images.githubusercontent.com/42506611/45341403-330e8680-b5b8-11e8-8db7-dd9ff1035e43.jpg)
+
+
 
 
 
