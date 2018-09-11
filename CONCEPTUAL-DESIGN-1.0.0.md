@@ -79,22 +79,9 @@
 ## FEASIBLE SOLUTIONS
 
 ### Design Idea-1
-![img_20180910_205522](https://user-images.githubusercontent.com/42506611/45341199-5e44a600-b5b7-11e8-9b7d-bd518c8e6c54.jpg)
-
 ### Design Idea-2
-![img_20180910_205545](https://user-images.githubusercontent.com/42506611/45341300-c5faf100-b5b7-11e8-8867-b2cdcdcee011.jpg)
-
 ### Design Idea-3
-
-![img_20180910_205637 2](https://user-images.githubusercontent.com/42506611/45347939-e7190d00-b5ca-11e8-995e-b6ea8f78627d.jpg)
-
-
-
-
 ### Design Idea-4
-![img_20180910_205649](https://user-images.githubusercontent.com/42506611/45341403-330e8680-b5b8-11e8-8db7-dd9ff1035e43.jpg)
-
-
 
 
 
