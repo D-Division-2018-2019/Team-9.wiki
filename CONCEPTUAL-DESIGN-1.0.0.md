@@ -78,6 +78,12 @@
 
 ## FEASIBLE SOLUTIONS
 
-##### Design Idea-1
+### Design Idea-1
+![img_20180910_205522](https://user-images.githubusercontent.com/42506611/45341199-5e44a600-b5b7-11e8-9b7d-bd518c8e6c54.jpg)
+
+### Design Idea-2
+
+
+
 
 
