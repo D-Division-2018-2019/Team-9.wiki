@@ -53,3 +53,6 @@ The Best Concept selected is Design Idea 1
 ||Affordable|5|It can assist other parts because four bar mechanism is not much complex|
 ||Sped|-8|Since the machine is not in a 3 dimesional way so the speed is not so much|
 
+
+## CLUSTERING OF SUB SYSTEM
+
