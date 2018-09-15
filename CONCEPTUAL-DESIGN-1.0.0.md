@@ -82,6 +82,7 @@
 ![img_20180907_195134](https://user-images.githubusercontent.com/42635747/45581574-45413b00-b8be-11e8-9199-111293df6f94.jpg)
 
 ### Design Idea-2
+![img_20180907_224905](https://user-images.githubusercontent.com/42635747/45581587-715cbc00-be-11e8-9637-4359e94165ce.jpg)b8
 ### Design Idea-3
 ### Design Idea-4
 
