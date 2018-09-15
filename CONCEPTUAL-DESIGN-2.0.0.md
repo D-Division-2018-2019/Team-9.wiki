@@ -56,3 +56,6 @@ The Best Concept selected is Design Idea 1
 
 ## CLUSTERING OF SUB SYSTEM
 
+![screenshot 22](https://user-images.githubusercontent.com/42635747/45581771-fdbcae00-b8c1-11e8-88df-4c3b2b476fb5.png)
+
+
