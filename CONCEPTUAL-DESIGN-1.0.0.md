@@ -71,7 +71,7 @@
 |---------|------|------|------|------|
 |Automated|Evive |WI-FI![default](https://user-images.githubusercontent.com/42506611/45807477-26d5a800-bce1-11e8-98cd-05895f6d86d8.png) |Bluetooth|Radio waves|
 |Sensing three colours|RBG colour sensor with Arduino|RBG colour sensor with white LED|Colour sensor using IR LED|Colour sensor using red LED|
-|Sensing the object|Infrared radiation|Passive infrared radiation|Limit switches|Reed switches|
+|Sensing the object|Infrared radiation|Passive infrared radiation|Limit switches|Reed switches![default](https://user-images.githubusercontent.com/42506611/45807966-47eac880-bce2-11e8-8555-8929a3adc006.png)|
 |Working with both electricity and external battery|Speed switches|LED display so that which voltage is suitable|LCD display|CRT display|
 |Arm movement|Four bar linkage| Four bar linkage| Four bar linkage|Four bar linkage| 
 |Picking|3 Jaw gripper|Plate holder|2 Jaw gripper|Needle gripper|
