@@ -69,7 +69,7 @@
 ## MORPHOLOGICAL CHART FOR ACHIEVING THE FUNCTIONS
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
-|Automated|Evive |WI-FI|Bluetooth|Radio waves|
+|Automated|Evive |WI-FI![default](https://user-images.githubusercontent.com/42506611/45807477-26d5a800-bce1-11e8-98cd-05895f6d86d8.png) |Bluetooth|Radio waves|
 |Sensing three colours|RBG colour sensor with Arduino|RBG colour sensor with white LED|Colour sensor using IR LED|Colour sensor using red LED|
 |Sensing the object|Infrared radiation|Passive infrared radiation|Limit switches|Reed switches|
 |Working with both electricity and external battery|Speed switches|LED display so that which voltage is suitable|LCD display|CRT display|
