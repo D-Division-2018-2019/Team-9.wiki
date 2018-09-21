@@ -1,4 +1,4 @@
-# PRODUCT ARCHIECTURE
+# PRODUCT ARCHITECTURE
 
 
 ## CLUSTERING OF GLASS BOX
@@ -45,6 +45,9 @@
 |Power supply unit|Data|No|No|
 |Power supply unit|Energy|Yes|Yes|
 |Power supply unit|Spatial|No|No| 
+
+* Energy must be given to robot to pick and place.
+* Energy must be given to robot to colour sense.
 
  
 
