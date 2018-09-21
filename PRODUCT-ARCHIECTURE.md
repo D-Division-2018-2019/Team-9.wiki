@@ -16,3 +16,10 @@
 |Picking and placing unit|Energy|No|Yes|
 |Picking and placing unit|Spatial|Yes|No|
 
+* Picking and placing unit needs material for colour sensing.
+* The robot to pick and place the colour sensing boxes must have data/programme in it.
+* The robot must have the energy from power supply unit to work.
+* The pick and placing unit must have some degree of freedom to work.
+
+ 
+
