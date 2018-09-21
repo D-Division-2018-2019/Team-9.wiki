@@ -71,8 +71,8 @@
 |---------|------|------|------|------|
 |Automated|Evive![evive c 2](https://user-images.githubusercontent.com/42506611/45877986-2a3e6180-bdbd-11e8-9e55-d28cc006e674.png) |WI-FI ![wifi](https://user-images.githubusercontent.com/42506611/45878156-b486c580-bdbd-11e8-92fe-b12ca5911898.png)|Bluetooth![bluetooth](https://user-images.githubusercontent.com/42506611/45878339-4b538200-bdbe-11e8-94e8-85af1763c6e4.png)|Radio waves![radiowaves3](https://user-images.githubusercontent.com/42506611/45878451-b56c2700-bdbe-11e8-8285-2e329b6b51cb.png)|
 |Sensing three colours|RBG colour sensor with Arduino![arduino](https://user-images.githubusercontent.com/42506611/45878565-20b5f900-bdbf-11e8-8dea-93f211ddd64f.png)|RBG colour sensor with white LED![coloursensor](https://user-images.githubusercontent.com/42506611/45878621-64a8fe00-bdbf-11e8-9646-b9f1c140a96f.png)|Colour sensor using IR LED![rbgsensor](https://user-images.githubusercontent.com/42506611/45878704-adf94d80-bdbf-11e8-97ba-8b0011f87ce5.png)|Colour sensor using red LED![sensor](https://user-images.githubusercontent.com/42506611/45878768-e8fb8100-bdbf-11e8-83da-ce2f155a5f76.png)|
-|Sensing the object|Infrared radiation|Passive infrared radiation|Limit switches|Ultraviolet sensor|
-|Working with both electricity and external battery|LCD display|LED display so that which voltage is suitable|Speed switches|CRT display![tube](https://user-images.githubusercontent.com/42506611/45878849-2bbd5900-bdc0-11e8-8cc1-06c789d460ef.png)|
+|Sensing the object|Infrared radiation|Passive infrared radiation|Limit switches ![limit switch](https://user-images.githubusercontent.com/42506611/45879597-bbfc9d80-bdc2-11e8-8099-7a5549f169a0.png)|Ultraviolet sensor|
+|Working with both electricity and external battery|LCD display|LED display so that which voltage is suitable|Speed switches|CRT display![tube](https://user-images.githubusercontent.com/42506611/45878849-2bbd5900-bdc0-11e8-8cc1-06c789d460ef.png)|---|
 |Arm movement|Four bar linkage| Four bar linkage| Four bar linkage|Four bar linkage| 
 |Picking|3 Jaw gripper|Plate holder|2 Jaw gripper|Needle gripper|
 
