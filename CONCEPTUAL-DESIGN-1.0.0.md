@@ -73,7 +73,7 @@
 |Sensing three colours|RBG colour sensor with Arduino![arduino](https://user-images.githubusercontent.com/42506611/45878565-20b5f900-bdbf-11e8-8dea-93f211ddd64f.png)|RBG colour sensor with white LED![coloursensor](https://user-images.githubusercontent.com/42506611/45878621-64a8fe00-bdbf-11e8-9646-b9f1c140a96f.png)|Colour sensor using IR LED![rbgsensor](https://user-images.githubusercontent.com/42506611/45878704-adf94d80-bdbf-11e8-97ba-8b0011f87ce5.png)|Colour sensor using red LED![sensor](https://user-images.githubusercontent.com/42506611/45878768-e8fb8100-bdbf-11e8-83da-ce2f155a5f76.png)|
 |Sensing the object|Infrared radiation|Passive infrared radiation|Limit switches ![limitswitch2](https://user-images.githubusercontent.com/42506611/45879719-26add900-bdc3-11e8-8c6d-e7447ab6ef9c.png)|Ultraviolet sensor|
 |Working with both electricity and external battery|LCD display|LED display so that which voltage is suitable|Speed switches|CRT display![tube](https://user-images.githubusercontent.com/42506611/45878849-2bbd5900-bdc0-11e8-8cc1-06c789d460ef.png)|---|
-|Arm movement|Four bar linkage|MARV robotic arm|Cylindrical arm robot|Delta robotic arm![delta robotic arm](https://user-images.githubusercontent.com/42506611/45924460-4f96b100-bf1e-11e8-9c4d-751f6ed28fbb.png)| 
+|Arm movement|Four bar linkage![four bar mechanism](https://user-images.githubusercontent.com/42506611/45924469-7ce35f00-bf1e-11e8-914a-56f626303212.png)|MARV robotic arm|Cylindrical arm robot|Delta robotic arm![delta robotic arm](https://user-images.githubusercontent.com/42506611/45924460-4f96b100-bf1e-11e8-9c4d-751f6ed28fbb.png)| 
 |Picking|3 Jaw gripper|Plate holder|2 Jaw gripper|Needle gripper|
 
 ## FEASIBLE SOLUTIONS
