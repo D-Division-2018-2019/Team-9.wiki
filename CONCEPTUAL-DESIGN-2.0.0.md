@@ -1,5 +1,15 @@
 # CONCEPTUAL DESIGN
 
+## DESIGN IDEA 1:
+![document 3_2](https://user-images.githubusercontent.com/42506611/46155450-f1a6f800-c294-11e8-8f40-4dcbeaa33898.jpg)
+
+* Four bar robotic arm for motion of picking and placing the boxes.
+* Using Evive for fully automated.
+* RBG colour sensor for colour sensing.
+* Infrared radiation for sensing the object.
+* Working for external battery for particular functioning of power supply.
+* Three jaw gripper for picking the boxes.
+
 ## IDENTIFIED AND PRIORITISED OBJECTIVES
 1. Safety.
 2. Stable.
