@@ -79,7 +79,7 @@
 ## FEASIBLE SOLUTIONS
 
 ### Design Idea-1
-![img_20180907_195134](https://user-images.githubusercontent.com/42635747/45581574-45413b00-b8be-11e8-9199-111293df6f94.jpg)
+![document 3_2](https://user-images.githubusercontent.com/42506611/46155450-f1a6f800-c294-11e8-8f40-4dcbeaa33898.jpg)
 
 ### Design Idea-2
 ![img_20180907_224905](https://user-images.githubusercontent.com/42635747/45581687-5723dd80-b8c0-11e8-87c4-e0f09ebbc4b1.jpg)
