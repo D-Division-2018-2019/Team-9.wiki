@@ -86,13 +86,13 @@ The Best Concept selected is Design Idea 1
 ||Speed|0|Datum|
 ||||||
 |3.|Safety|9|Bluetooth software is based on waves so fluctuations does not occur|
-||Stable|-14|It cannot be stable because four bar mechanism is used|
-||Affordable|5|It can assist other parts because four bar mechanism is not much complex|
+||Stable|-14|It cannot be stable because cylindrical robot is used|
+||Affordable|5|It can assist other parts because cylindrical is not much complex|
 ||Speed|-8|Since the machine is not in a 3 dimesional way so the speed is not so much|
 |||||||
 |4.|Safety|-9|Radio waves does gets fluctuations and the machine gets heat up|
-||Stable|-21|It cannot be stable since the four bar mechanism and base is not articulated as such|
-||Affordable|5|It can assist other parts because four bar mechanism is not much complex|
+||Stable|-21|It cannot be stable since the delta robotic arm and base is not articulated as such|
+||Affordable|5|It can assist other parts because delta robotic arm is not much complex|
 ||Sped|-8|Since the machine is not in a 3 dimesional way so the speed is not so much|
 
 
