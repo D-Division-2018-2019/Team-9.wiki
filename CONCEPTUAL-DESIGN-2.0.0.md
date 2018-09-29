@@ -13,13 +13,34 @@
 ## Design Idea-2
 ![cylindrical robot_3](https://user-images.githubusercontent.com/42506611/46239787-1e552f80-c3bb-11e8-8030-3263a46bb9ec.jpg)
 
+* MARV ROBOTIC ARM is used for picking the boxes.
+* Plate holder for gripping the boxes.
+* RBG COLOUR SENSOR FOR Colour sensing.
+* LED DISPLAY to display which voltage is suitable.
+* PIR(Passive Infrared Radiation) for object sensing.
+
+
+
+ 
+
 
 ## Design Idea-3
 ![cylindrical robot_2](https://user-images.githubusercontent.com/42506611/46239785-185f4e80-c3bb-11e8-81dd-c201cbf283bc.jpg)!
 
+* CYLINDRICAL ARM ROBOT is used for picking the boxes.
+* 2 JAW GRIIPPER for gripping the boxes.
+* COLOUR USING IR(Infrared Radiation) for colour sensing.
+* SPEED SWITCHES to display voltage is suitable.
+* LIMIT SWITCHES for object sensing.
+
 ## Design Idea-4
 ![delta_2](https://user-images.githubusercontent.com/42506611/46239788-22814d00-c3bb-11e8-91ee-41e042b2ad71.jpg)
 
+* DELTA ROBOTIC ARM is used for picking the boxes.
+* NEEDLE GRIPPER for gripping the boxes.
+* COLOUR SENSOR used for colour sensing.
+* CRT DISPLAY to display which voltage is suitable.
+* ULTRAVIOLET SENSOR for object sensing.
 
 ## IDENTIFIED AND PRIORITISED OBJECTIVES
 1. Safety.
