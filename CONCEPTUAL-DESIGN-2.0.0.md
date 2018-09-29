@@ -11,7 +11,7 @@
 * Three jaw gripper for picking the boxes.
 
 ## Design Idea-2
-[cylindrical robot_3](https://user-images.githubusercontent.com/42506611/46239787-1e552f80-c3bb-11e8-8030-3263a46bb9ec.jpg)
+![cylindrical robot_3](https://user-images.githubusercontent.com/42506611/46239787-1e552f80-c3bb-11e8-8030-3263a46bb9ec.jpg)
 
 
 ## Design Idea-3
