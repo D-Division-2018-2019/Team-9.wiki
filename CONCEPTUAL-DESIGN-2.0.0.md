@@ -25,7 +25,7 @@
 
 
 ## Design Idea-3
-![cylindrical robot_2](https://user-images.githubusercontent.com/42506611/46239785-185f4e80-c3bb-11e8-81dd-c201cbf283bc.jpg)!
+![cylindrical robot_2](https://user-images.githubusercontent.com/42506611/46239785-185f4e80-c3bb-11e8-81dd-c201cbf283bc.jpg)
 
 * CYLINDRICAL ARM ROBOT is used for picking the boxes.
 * 2 JAW GRIIPPER for gripping the boxes.
