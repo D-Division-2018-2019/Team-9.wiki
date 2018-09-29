@@ -98,7 +98,11 @@
 ### Design Idea-4
 ![delta_2](https://user-images.githubusercontent.com/42506611/46239788-22814d00-c3bb-11e8-91ee-41e042b2ad71.jpg)
 
-
+* DELTA ROBOTIC ARM is used for picking the boxes.
+* NEEDLE GRIPPER for gripping the boxes.
+* COLOUR SENSOR used for colour sensing.
+* CRT DISPLAY to display which voltage is suitable.
+* ULTRAVIOLET SENSOR for object sensing.
 
 
 
