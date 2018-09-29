@@ -10,6 +10,17 @@
 * Working for external battery for particular functioning of power supply.
 * Three jaw gripper for picking the boxes.
 
+## Design Idea-2
+[cylindrical robot_3](https://user-images.githubusercontent.com/42506611/46239787-1e552f80-c3bb-11e8-8030-3263a46bb9ec.jpg)
+
+
+## Design Idea-3
+![cylindrical robot_2](https://user-images.githubusercontent.com/42506611/46239785-185f4e80-c3bb-11e8-81dd-c201cbf283bc.jpg)!
+
+## Design Idea-4
+![delta_2](https://user-images.githubusercontent.com/42506611/46239788-22814d00-c3bb-11e8-91ee-41e042b2ad71.jpg)
+
+
 ## IDENTIFIED AND PRIORITISED OBJECTIVES
 1. Safety.
 2. Stable.
