@@ -1,6 +1,6 @@
 # SPRINT 3
 
-## ALTERNATE POWER SUPPLY AND CONVEYER UNIT
+## ALTERNATE POWER SUPPLY AND CONVEYOR UNIT
 
 ### CIRCUIT DIAGRAM
 
@@ -11,3 +11,12 @@
 
 ![screenshot 170](https://user-images.githubusercontent.com/42506611/49373034-9ecd3f00-f722-11e8-9716-3c3fda4792e6.png)
 
+### BILL OF MATERIALS
+
+|SERIAL NUMBER|PART NAME|MATERIAL WITH WHICH PART IS MADE|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS|
+|-------------|---------|--------------------------------|----------------------|-----------------|-------------------|
+|1.|DC geared motor|-|12 V,10 rpm|1||-|
+|2.|Adapter power supply|-|12 V|1|-|
+|3.|Lead acid battery|-|6 V,4.5 AH|1|-|
+|4.|Conveyor kit|Acrylic sheet|Tough high strength(150 x 100 x 4)mm|3|Laser cutting|
+|5.|Conveyor belt|Bandage clothes|-|1|Stitching|
