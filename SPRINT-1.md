@@ -10,7 +10,7 @@
 
 ![screenshot 164](https://user-images.githubusercontent.com/42506611/49360677-e1c9eb00-f6ff-11e8-8713-8c61bd824828.png)
 
-### BILL OF MATERILS
+### BILL OF MATERIALS
 
 |SERIAL NUMBER|PART NAME|MATERIAL WITH WHICH PART IS MADE|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS|
 |-------------|---------|--------------------------------|----------------------|-----------------|-------------------|
