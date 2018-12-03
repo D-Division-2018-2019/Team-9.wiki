@@ -8,3 +8,6 @@
 
 ### FLOW CHART
 
+
+![screenshot 170](https://user-images.githubusercontent.com/42506611/49373034-9ecd3f00-f722-11e8-9716-3c3fda4792e6.png)
+
