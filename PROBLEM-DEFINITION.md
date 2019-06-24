@@ -17,6 +17,15 @@
 
 ![Screenshot (192)](https://user-images.githubusercontent.com/42506611/59995793-0e325e00-9676-11e9-84a6-557b940b4855.png)
 
+### 1.1 Identify client's objective 
+1. Safety 
+2. Stable
+3. Affordable
+4. Speed 
+
+### 1.2 Prioritize the identified design objectives 
+Priority among various objectives through called Pair-wise-Comparison Chart(PCC)
+
 
 
 
