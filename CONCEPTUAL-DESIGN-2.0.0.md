@@ -89,9 +89,9 @@ The Best Concept selected is Design Idea 1
 ||Affordable|5|It can assist|
 ||Speed|-8|Since the machine is not in a 3 dimesional way so the speed is not so much|
 |||||||
-|4.|Safety|-9||
-||Stable|-21|It cannot be stable since the delta robotic arm and base is not articulated as such|
-||Affordable|5|It can assist other parts because delta robotic arm is not much complex|
+|4.|Safety|-9|A pick and place mechanism to rub the polish can held the problems|
+||Stable|-21|It cannot be stable since stepper and DC motors are used|
+||Affordable|5|It can assist other parts because it is a dimensional machine|
 ||Sped|-8|Since the machine is not in a 3 dimesional way so the speed is not so much|
 
 
