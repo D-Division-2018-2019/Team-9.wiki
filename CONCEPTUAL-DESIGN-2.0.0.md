@@ -79,6 +79,7 @@ The Best Concept selected is Design Idea 1
 ||Stable|-7|It cannot be stable since L clamps are there for support|
 ||Affordable|5|It can assist other units|
 ||Speed|8|Speed is must because it brushes with small brushes|
+||||||
 |2.|Safety|0|Datum|
 ||Stable|0|Datum|
 ||Affordable|0|Datum|
