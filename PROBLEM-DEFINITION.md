@@ -25,6 +25,8 @@
 
 ### 1.2 Prioritize the identified design objectives 
 Priority among various objectives through called Pair-wise-Comparison Chart(PCC)
+![Screenshot (194)](https://user-images.githubusercontent.com/42506611/59996009-ad575580-9676-11e9-892e-3909e0a3167f.png)
+
 
 
 
