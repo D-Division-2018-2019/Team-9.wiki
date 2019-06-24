@@ -5,14 +5,15 @@
 
 ## USE CASE DIAGRAM 
 
-![screenshot 91](https://user-images.githubusercontent.com/42506611/45304488-d4082d80-b535-11e8-8005-56ee46d2ca35.png)
+![Screenshot (199)](https://user-images.githubusercontent.com/42506611/60002830-0d55f800-9687-11e9-9b54-bd1f1fbec656.png)
+
 
 
  ## INPUTS AND OUTPUTS OF BLACK BOX MODEL
 |SERIAL NUMBER|INPUTS|OUTPUTS|
 |-------------|------|-------|
-|1.|Power supply|Heat and actuate Robot|
-|2.|Boxes|Lifting the boxes|
+|1.|Power supply|Heat and actuate machine|
+|2.|Shoes|Squeezing and polishing the shoes|
 |3.|Programming by arduino|Automation|
 
  ## BLACK BOX
