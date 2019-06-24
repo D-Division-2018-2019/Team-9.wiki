@@ -27,7 +27,29 @@
 Priority among various objectives through called Pair-wise-Comparison Chart(PCC)
 ![Screenshot (194)](https://user-images.githubusercontent.com/42506611/59996009-ad575580-9676-11e9-892e-3909e0a3167f.png)
 
+### Goals can be ranked in order of decreasing value of importance and hence it is safety, stable, affordable. 
 
+### Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement formulated as follows 
+
+### "Design an automatic shoe polishing machine which is safe, stable and affordable". 
+
+### 1.3 Identify constraints 
+1. Cost of automatic shoe polishing machine should not exceed Rs.1000/- 
+2. It should be easily user interface. 
+
+### Revised problem definition(1.2): 
+
+###  "Design an automatic shoe polishing machine which is safe, stable and affordable and of low cost and should be easily user interface” 
+
+### 1.4 Establish functions 
+1. Automatic shoe polishing machine should squeeze polish when it is placed.
+2. It should brush the shoe after squeezing the polish. 
+3. It should work with both external battery and electricity. 
+4. It should be fully automated. 
+ 
+### Revised problem definition(1.3):
+
+### "Design an automatic shoe polishing machine which is safe, stable and affordable and of low cost and should be easily user interface. Further it should squeeze the polish and brush the shoe and should work with both external battery and electricity and should be fully automated” 
 
 
 
