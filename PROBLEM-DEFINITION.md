@@ -11,8 +11,6 @@
 ### Users: 
 • Customers of hotel. 
 
-![Screenshot (184)](https://user-images.githubusercontent.com/42506611/59994994-8186a080-9673-11e9-9ca6-6e0655ed8328.png)
-
  
 
 
