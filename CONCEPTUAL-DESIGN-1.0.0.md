@@ -78,18 +78,15 @@
 ### Design Idea-3
 ![cylindrical robot_2](https://user-images.githubusercontent.com/42506611/46239785-185f4e80-c3bb-11e8-81dd-c201cbf283bc.jpg)
 
-* 
+* A fluid dispenser to squeeze the polish.
+* A high rpm DC motor with two circular brush in it.
 
 
 ### Design Idea-4
 ![delta_2](https://user-images.githubusercontent.com/42506611/46239788-22814d00-c3bb-11e8-91ee-41e042b2ad71.jpg)
 
-* DELTA ROBOTIC ARM is used for picking the boxes.
-* NEEDLE GRIPPER for gripping the boxes.
-* COLOUR SENSOR used for colour sensing.
-* CRT DISPLAY to display which voltage is suitable.
-* ULTRAVIOLET SENSOR for object sensing.
-
+* An pick and place mechanism to rub the polish.
+* An DC motor and stepper motor is required to rub the brush.
 
 
 
