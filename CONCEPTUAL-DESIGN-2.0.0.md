@@ -75,17 +75,16 @@ The Best Concept selected is Design Idea 1
 
 |Design Idea Number|Objectives|Score given|Justification|
 |------------------|----------|-----------|-------------|
-|1.|Safety|18|Evive software does not heat up so safety is must|
-||Stable|-7|It cannot be stable because four bar mechanism is used|
-||Affordable|5|It can assist other parts|
-||Speed|8|Speed is must because evive software is used and hence there are less actions|
-||||||
+|1.|Safety|18|The polisher could not fall down since it will be fixed|
+||Stable|-7|It cannot be stable since L clamps are there for support|
+||Affordable|5|It can assist other units|
+||Speed|8|Speed is must because it brushes with small brushes|
 |2.|Safety|0|Datum|
 ||Stable|0|Datum|
 ||Affordable|0|Datum|
 ||Speed|0|Datum|
 ||||||
-|3.|Safety|9|Bluetooth software is based on waves so fluctuations does not occur|
+|3.|Safety|9||
 ||Stable|-14|It cannot be stable because cylindrical robot is used|
 ||Affordable|5|It can assist other parts because cylindrical is not much complex|
 ||Speed|-8|Since the machine is not in a 3 dimesional way so the speed is not so much|
