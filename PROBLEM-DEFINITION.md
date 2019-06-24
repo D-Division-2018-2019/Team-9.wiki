@@ -15,6 +15,8 @@
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements 
 
+![Screenshot (192)](https://user-images.githubusercontent.com/42506611/59995793-0e325e00-9676-11e9-84a6-557b940b4855.png)
+
 
 
 
