@@ -84,12 +84,12 @@ The Best Concept selected is Design Idea 1
 ||Affordable|0|Datum|
 ||Speed|0|Datum|
 ||||||
-|3.|Safety|9||
-||Stable|-14|It cannot be stable because cylindrical robot is used|
-||Affordable|5|It can assist other parts because cylindrical is not much complex|
+|3.|Safety|9|A High rpm DC motor can held problem.|
+||Stable|-14|It cannot be stable because fluid dispeser is used|
+||Affordable|5|It can assist|
 ||Speed|-8|Since the machine is not in a 3 dimesional way so the speed is not so much|
 |||||||
-|4.|Safety|-9|Radio waves does gets fluctuations and the machine gets heat up|
+|4.|Safety|-9||
 ||Stable|-21|It cannot be stable since the delta robotic arm and base is not articulated as such|
 ||Affordable|5|It can assist other parts because delta robotic arm is not much complex|
 ||Sped|-8|Since the machine is not in a 3 dimesional way so the speed is not so much|
