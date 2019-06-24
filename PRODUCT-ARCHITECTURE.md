@@ -3,58 +3,42 @@
 
 ## CLUSTERING OF GLASS BOX
 
-![screenshot 174](https://user-images.githubusercontent.com/42506611/49378442-9da40e00-f732-11e8-89dd-72fe7c862ce4.png)
-
+![Screenshot (203)](https://user-images.githubusercontent.com/42506611/60009521-a3901b00-9693-11e9-9e50-bb65da260b1c.png)
 
 ## IDENTIFYING THE SUB SYSTEMS
-1. Picking and placing unit.
-2. Color sensing unit.
-3. Power supply and conveyor unit.
+1. Squeezing the polish.
+2. Brushing the shoe.
+
 
 ## INTERACTION BETWEEN THE SYSTEMS
 
-### 1. PICKING AND PLACING UNIT
-|UNIT|INTERACTION|COLOR SENSING UNIT|POWER SUPPLY AND CONVEYOR UNIT|
-|----|-----------|-------------------|-----------------|
-|Picking and placing unit|Material|Yes|Yes|
-|Picking and placing unit|Data|Yes|No|
-|Picking and placing unit|Energy|No|Yes|
-|Picking and placing unit|Spatial|Yes|Yes|
+### 1.Squeezing the polish
+|UNIT|INTERACTION|BRUSHING THE SHOE|
+|----|-----------|-------------------|
+|Squeezing the polish|Material|Yes|
+|Squeezing the polish|Data|No|
+|Squeezing the polish|Energy|Yes|
+|Squeezing the polish|Spatial|Yes|
 
-* Picking and placing unit needs material for color sensing.
-* Picking and placing unit needs material which is provided from the conveyor.
-* The robot to pick and place the color sensing boxes must have data/programming in it.
-* The robot must have the energy from power supply unit to work.
-* The pick and placing unit must have some degree of freedom to work.
-* The conveyor unit must have the degree of freedom to work.
+* The material is shoe as it is used by both.
+* The data is separate as the code is different.
+* The energy is same as electricity.
+* Both should have degree of freedom to work.
 
-### 2. COLOR SENSING UNIT
-|UNIT|INTERACTION|PICKING AND PLACING UNIT|POWER SUPPLY AND CONVEYOR UNIT|
-|----|-----------|------------------------|-----------------|
-|Color sensing unit|Material|Yes|Yes|
-|Color sensing unit|Data|Yes|No|
-|Color sensing unit|Energy|No|Yes|
-|Color sensing unit|Spatial|Yes|Yes|
+### 2. BRUSHING THE SHOE
+|UNIT|INTERACTION|SQUEEZING THE POLISH|
+|----|-----------|------------------------|
+|Squeezing the polish|Material|Yes|
+|Squeezing the polish|Data|No|
+|Squeezing the polish|Energy|Yes|
+|Squeezing the polish|Spatial|Yes|
 
-* Color sensing unit needs material for pick and placing.
-* Color sensing unit needs material which is provided from the conveyor.
-* Color sensing needs data/programming for pick and placing.
-* The robot must have the energy from power supply unit to work.
-* The robot must have a spatial geometric dimension to work.
-* The robot must have a certain degree of freedom to work.
 
-## 3. POWER SUPPLY AND CONVEYOR UNIT
-|UNIT|INTERACTION|COLOR SENSING UNIT|PICK AND PLACING UNIT|
-|----|-----------|-------------------|---------------------|
-|Power supply and conveyor unit|Material|Yes|Yes|
-|Power supply and conveyor unit|Data|No|No|
-|Power supply and conveyor unit|Energy|Yes|Yes|
-|Power supply and conveyor unit|Spatial|Yes|Yes| 
+* The material is shoe as it is used by both.
+* The data is separate as the code is different.
+* The energy is same as electricity.
+* Both should have degree of freedom to work.
 
-* Energy must be given to robot to pick and place.
-* Energy must be given to robot to color sense.
-* The conveyor unit must have material to pick and place and color sense.
-* The conveyor unit must have certain degree of freedom to color sense and pick and place the boxes.
 
  
 
