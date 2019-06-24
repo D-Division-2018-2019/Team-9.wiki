@@ -1,46 +1,46 @@
 # CONCEPTUAL DESIGN
 
-## PROBLEM DEFINITION
+###  PROBLEM DEFINITION
 "Design an automatic shoe polishing machine which is safe, stable and affordable and of low cost and should be easily user interface. Further it should squeeze the polish and brush the shoe and should work with both external battery and electricity and should be fully automated”
 
-## USE CASE DIAGRAM 
+###  USE CASE DIAGRAM 
 
 ![Screenshot (199)](https://user-images.githubusercontent.com/42506611/60002830-0d55f800-9687-11e9-9b54-bd1f1fbec656.png)
 
 
 
- ## INPUTS AND OUTPUTS OF BLACK BOX MODEL
+ ###  INPUTS AND OUTPUTS OF BLACK BOX MODEL
 |SERIAL NUMBER|INPUTS|OUTPUTS|
 |-------------|------|-------|
 |1.|Power supply|Heat and actuate machine|
 |2.|Shoes|Squeezing and polishing the shoes|
 |3.|Programming by arduino|Automation|
 
- ## BLACK BOX
-![screenshot 90](https://user-images.githubusercontent.com/42506611/45304665-306b4d00-b536-11e8-9e64-3a17b4087a4c.png)
+ ### BLACK BOX
+![Screenshot (201)](https://user-images.githubusercontent.com/42506611/60005290-d46c5200-968b-11e9-8c1e-18e755d9b19b.png)
 
 
  ### FUNCTIONS OF SYSTEM
-
-1. Automated
-2. Sensing three colour
-3. Lifting the boxes at 2.5 metre above the ground.
-4. Works with both external battery and electricity
-
-## ACTIONS PERFORMED BY USER ASSOCIATED WITH EACH USE CASE:
+1.	Automatic shoe polishing machine should squeeze polish when it is placed.
+2.	It should brush the shoe after squeezing the polish.
+3.	It should work with both external battery and electricity.
+4.	It should be fully automated.
 
 
-### 1.Automated
+### ACTIONS PERFORMED BY USER ASSOCIATED WITH EACH USE CASE:
+
+
+### 1.Squeezing the polish
 
 |Serial number|User action|Machine response|
 |-------------|-----------|----------------|
 |1.|Switch on|Starts within 'x' seconds|
-|2.||Moves the robotic arm within 'x'seconds|
-|3.||Starts for lifting the boxes from conveyer within 'x'seconds|
-|4.||Dropping the box to bins 'x'seconds|
-|5.||Again the cycle repeats|
+|2.||Detects the shoe with IR sensor|
+|3.||Squeezes polish|
+|4.||After shoe removed it stops|
+|
 
-### 2.Sensing three colours
+### 2.Brushing the shoe
 
 |Serial number|User action|Machine response|
 |-------------|-----------|----------------|
