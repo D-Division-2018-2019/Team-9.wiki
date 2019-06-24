@@ -34,7 +34,7 @@
 
 |Serial number|User action|Machine response|
 |-------------|-----------|----------------|
-|1.|Switch on|Starts within 'x' seconds|
+|1.|Switch on and keep the shoe|Starts within 'x' seconds|
 |2.||Detects the shoe with IR sensor|
 |3.||Squeezes polish|
 |4.||After shoe removed it stops|
@@ -44,21 +44,10 @@
 
 |Serial number|User action|Machine response|
 |-------------|-----------|----------------|
-|1.|Keeping the colour boxes|Sensing those boxes|
-|2.||Picking the correct colour box from conveyer in 'x' seconds|
-|3.||Dropping the box to respective bins in 'x' seconds|
+|1.|Keeping the shoe|Sensing those shoe with IR sensor|
+|2.||Brushing the shoes with circular brush|
+|3.||After shoe is removed it automatically stops|
 
-### 3.Lifting the boxes at 2.5 metres above the ground
-
-|Serial number|User action|Machine response|
-|-------------|-----------|-----------------|
-|1.|Keeping the boxes|Lifting the boxes at altitude of 2.5 metres|
-
-### 4.Works with both external battery and electricity
-
-|Serial number|User action|Machine response|
-|-------------|-----------|----------------|
-|1.|Connecting the battery or switch|Identifying which is Alternating current or Direct currrent|
 
 ## GLASS BOX REPRESENTATION IN TERMS OF FUNCTIONS AND USER ACTIONS
 
