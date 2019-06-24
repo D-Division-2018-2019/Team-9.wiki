@@ -38,7 +38,7 @@
 |2.||Detects the shoe with IR sensor|
 |3.||Squeezes polish|
 |4.||After shoe removed it stops|
-|
+
 
 ### 2.Brushing the shoe
 
