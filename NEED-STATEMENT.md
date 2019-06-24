@@ -1,7 +1,5 @@
 #   Need Statement
 
+A hotel at Hubballi is interested in putting up an automatic shoe polisher as a part of their service to the customers. Unfortunately the existing solutions are quite costly and are asking you to make ready one at lower price.
 
 
-## 1.  Pick and Place Robot
-
-In a cargo warehouse facility daily thousands of various shape and sized boxes are moved. The warehouse manager is looking for automating the process of moving the boxes from conveyor to respective bins or vice versa based on certain parameters.
