@@ -51,19 +51,19 @@
 
 ## GLASS BOX REPRESENTATION IN TERMS OF FUNCTIONS AND USER ACTIONS
 
-![Screenshot (203)](https://user-images.githubusercontent.com/42506611/60009521-a3901b00-9693-11e9-9e50-bb65da260b1c.png)
+![Screenshot (206)](https://user-images.githubusercontent.com/42506611/60071081-8eb89380-9736-11e9-93d8-9818778175c8.png)
 
 
 ## MORPHOLOGICAL CHART FOR ACHIEVING THE FUNCTIONS
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
-|Squeezing the polish|Gripper with servo motor|12 Volt DC water pump|Fluid dispenser|An pick and place mechanism to rub the polish|
-|Brushing of shoe|Circular brush fixed with DC motor|Four DC motor clamped with four shoe brushes|Using High rpm DC with two circular brush on it|An DC motor and stepper motor to guide the brush everywhere|
+|Squeezing the polish|Polish powder rubbed with a brush |Gripper with servo motor|Fluid dispenser|An pick and place mechanism to rub the polish|
+|Brushing of shoe|Five or Four DC motor clamped with four shoe brushes|Circular or rectangular brush fixed with DC motor|Using High rpm DC with  circular or rectangular brush on it|An DC motor and stepper motor to guide the brush everywhere|
 
 ## FEASIBLE SOLUTIONS
 
 ### Design Idea-1
-![document 3_2](https://user-images.githubusercontent.com/42506611/46155450-f1a6f800-c294-11e8-8f40-4dcbeaa33898.jpg)
+
 
 * The gripper with servo motor helps to squeeze the polish.
 * An circular brush fixed with high rpm DC motor to brush the shoe
