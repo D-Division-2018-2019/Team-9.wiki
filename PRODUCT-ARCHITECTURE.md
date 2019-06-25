@@ -3,16 +3,17 @@
 
 ## CLUSTERING OF GLASS BOX
 
-![Screenshot (203)](https://user-images.githubusercontent.com/42506611/60009521-a3901b00-9693-11e9-9e50-bb65da260b1c.png)
+![Screenshot (206)](https://user-images.githubusercontent.com/42506611/60071081-8eb89380-9736-11e9-93d8-9818778175c8.png)
 
 ## IDENTIFYING THE SUB SYSTEMS
-1. Squeezing the polish.
+1. Squeezing or Rubbing the polish.
 2. Brushing the shoe.
 
 
 ## INTERACTION BETWEEN THE SYSTEMS
 
-### 1.Squeezing the polish
+### 1.SQUEEZING OR RUBBING THE POLISH
+
 |UNIT|INTERACTION|BRUSHING THE SHOE|
 |----|-----------|-------------------|
 |Squeezing the polish|Material|Yes|
