@@ -30,13 +30,13 @@
 ### ACTIONS PERFORMED BY USER ASSOCIATED WITH EACH USE CASE:
 
 
-### 1.Squeezing the polish
+### 1.Squeezing or Rubbing the polish
 
 |Serial number|User action|Machine response|
 |-------------|-----------|----------------|
 |1.|Switch on and keep the shoe|Starts within 'x' seconds|
 |2.||Detects the shoe with IR sensor|
-|3.||Squeezes polish|
+|3.||Squeezes or Rubs polish|
 |4.||After shoe removed it stops|
 
 
@@ -45,7 +45,7 @@
 |Serial number|User action|Machine response|
 |-------------|-----------|----------------|
 |1.|Keeping the shoe|Sensing those shoe with IR sensor|
-|2.||Brushing the shoes with circular brush|
+|2.||Brushing the shoes with rectangular brush|
 |3.||After shoe is removed it automatically stops|
 
 
