@@ -64,26 +64,29 @@
 
 ### Design Idea-1
 
+![Document 4_3 (2)](https://user-images.githubusercontent.com/42506611/60071647-84979480-9738-11e9-9754-b49b50707432.jpg)
 
-* The gripper with servo motor helps to squeeze the polish.
-* An circular brush fixed with high rpm DC motor to brush the shoe
+* A 12 volt 60 rpm DC motor to rotate four brushes and brush the shoe.
+
 
 ### Design Idea-2
-![cylindrical robot_3](https://user-images.githubusercontent.com/42506611/46239787-1e552f80-c3bb-11e8-8030-3263a46bb9ec.jpg)
 
-* A 12 volt DC motor dispenser to squeeze the polish.
-* A four DC motor clamped with circular brush to squeeze the shoe.
+![Document 4_2 (2)](https://user-images.githubusercontent.com/42506611/60071640-7f3a4a00-9738-11e9-8c80-6f93d0661d63.jpg)
 
+* A gripper with servo motor to squeeze polish.
+* A circular or rectangular DC motor clamped with a Dc motor to rotate it.
 
 ### Design Idea-3
-![cylindrical robot_2](https://user-images.githubusercontent.com/42506611/46239785-185f4e80-c3bb-11e8-81dd-c201cbf283bc.jpg)
+
+![Document 4_4 (2)](https://user-images.githubusercontent.com/42506611/60071664-911bed00-9738-11e9-9b50-cd3165367c03.jpg)
 
 * A fluid dispenser to squeeze the polish.
 * A high rpm DC motor with two circular brush in it.
 
 
 ### Design Idea-4
-![delta_2](https://user-images.githubusercontent.com/42506611/46239788-22814d00-c3bb-11e8-91ee-41e042b2ad71.jpg)
+
+![Document 4_5 (2)](https://user-images.githubusercontent.com/42506611/60071674-9bd68200-9738-11e9-8258-c6afb5ef3e07.jpg)
 
 * An pick and place mechanism to rub the polish.
 * An DC motor and stepper motor is required to rub the brush.
