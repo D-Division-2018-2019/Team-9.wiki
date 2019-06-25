@@ -1,411 +1,227 @@
 # Gathering Pertinent Information
 
-## 👍 INTRODUCTION 
-Now a day’s robots are very useful in various industrial and domestic operations using different mechanisms such as hydraulic, kinematic chain etc. I have made a functional robot that can be used in pick and place operation such as loading and unloading machines, placing components on circuit boards, moving parts off conveyor belts etc. using stud mechanism which is very simple, cheap and easy to manufacture. Use of this mechanism can replace other costly and complex mechanisms. But the necessity is using pick and place robot with colour sensors and working automatically are the best pick and place robot are the best in this modern times.
+![](https://images-na.ssl-images-amazon.com/images/I/51r3u7BdjhL.jpg)
+     fig 1.
+
+# INTRODUCTION
+ Automatic shoe polishing machine is machine which is operated by the infrared system. In this we have to insert our shoe after inserting the shoe in it, the sensors in it get activated and the soft brush present in it starts rotating automatically and removes the dust from the shoe. Then press the shoe towards the nozzle which contains the cream polish, it is dispense through the nozzles. It is present under the black and brown brush. This all process is completed in just 30 seconds and your shoes are well polished. The shoe polishing machines are available in two types: First is executive deluxe which is fully automatic with the electronic timer. And the second one is Esteem which is semi-automatic with the electronic timer. Shoe polishing machine can be operated manually, in which machine remain on as long as switch is ON. By this we can shine our shoes any time or anywhere.They are very light and easy to carry in the pocket and it contains natural cream polish. With the help of this shoe polishing machine people’s get rid of getting hands dirty or black due to polish. This shoe polishing is time consuming job which can be easily solved by using auto shoe polishing machine.
+
+ Features of Shoe Polishing Machine
+• It has dual speed to polish the shoes
+• It cleans and polishes the shoes in few minutes.
+• They are compact and completely portable
+• These machines are suitable to use in the hotels.
+
+
+# Information sources 
+
+The references used are:
+
+1. https://www.youtube.com/watch?v=-isSe2P8T-4 : from this reference we got to know the prototype of the automatic shoe 
+   polishing machine . The outlook of the machine is being shown which is being designed very compactly. It is being 
+   prepared by stainless steel, there is an arrangement to input the liquid polish.
+2. https://youtu.be/t1iw1KaOYfk : The reference helps us to understand the shape in which the machine is to be designed 
+   and the way it can be made portable(using a handle). The model shown is phantom KSM6 , which has a touch sensor for 
+   shoes detected and automatically stars the process.
+3. http://mechanical.srpec.org.in/files/Project/2015/13.pdf: we can develop a dual purpose machine. It depicts the way 
+   where and how the sole cleaner is to be paced, the shape of the bristle used. It shows how a separate arrangements are 
+   to be made for different colored(brown, black) shoes.
+4. http://www.ijettjournal.org/Special%20issue/NCAMES-2016/NCAMES-154.pdf: From this project an attempt has been made to 
+   understand design and fabrication of an automatic shoe polishing machine to make the shoe polishing process 
+   simpler.This project focuses on automation of the shoe polishing and shining process without any human involvement in 
+   the process. This machine uses lead screw mechanism, dc motors for actuation, springs for gripping the shoe, Arduino 
+   UNO ATMEGA-328 microcontroller and L298 motor driver circuit.
+5. https://www.dolphy.in/automatic-shoe-shining-machine-silver.html : explains the material to be used for polishing.This 
+   Shoe shining machine has two brushes each with 2 different types of fibers – Nylon/Horse hair and Cotton thread that 
+   helps to serve the dual purposes of cleaning and polishing.it uses neutral wax.
+6. https://youtu.be/ox0rWdE6DIc : the more improved model where it uses a rubber mat(to prevent vibrations), base tray(to 
+   clean dirt,wider brush thickness made of sponge fibre for smooth polish.
+7. https://www.ijareeie.com/upload/september/15_2012_ece_12_EEIE%20ISS%203.pdf : Aimed at challenging the drawbacks of 
+   conventional shoe polishing machine operations, a new machine system is designed for performing polishing  which 
+   operates with infrared sensors and can detect the presence of a shoe in the slot. The components that are used open CV, 
+   Raspberry pi, SIFT, portable coin box. 
+8. https://www.irjet.net/archives/V4/i7/IRJET-V4I749.pdf : This paper reports the design and development
+   of the automatic shoe polishing machine which works using the electric polish dispenser. This machine is designed on 
+   the basis of time reduction in shoe polishing and to cover the full portion of the shoe with polish. It uses two 
+   brushes, Single motor, Sensors, Polish dispenser.
+
+# EXISTING SOLUTIONS
+
+# Polifix 2 Plus shoe polishing machine
+![](http://www.heuteuk.co.uk/images/polifix2_lrg.jpg)
+               Fig 2.
+
+The Polifix 2 plus version is a heavy and solid shoe polishing machine, which is very popular as a model for hotel floors, spacious shopping centres or capacious administrations. The three brushes used in this model have an impressive diameter of 22cm x 8cm in width and are extremely durable - together with the solid steel machine a long-term usage is guaranteed. The ergonomic stainless steel handle bar provides a secure hold for the user. The honeycombed rubber mat can be removed for easy cleaning of the machines ground thus turning the Polifix 2 plus into a shoe shine butler, which is ready-for-use at any time. The machine will be an enriching design highlight no matter which surface will be chosen: be it the lacquered version which is more quiet and down-to-earth or the stylish Chrome variant, the case of which always reflects your ambience in a perfect way.
+
+Features:
+1.High operational fluency.
+2.Energy efficient.
+3.Less maintenance.
+
+# Ronda 30 Decor
+
+![](http://www.heuteuk.co.uk/images/ronda30decor_lrg.jpg)
+        fig 3.
+
+Ronda 30 Decor presents itself as a real classic among shoe shine machines. A puristic design, a powerful motor and excellent value for money are the key characteristics of this model while it still does not require too much space. It uses 2 polishing brushes 1 pre cleaning brush. Boarding houses, hotels and office and administration buildings are places where this machine is used.
+
+Dimensions:
+Width: 46cm 
+Depth: 30cm
+Height: 79cm
+
+# Euronics ESM4 Shoe Shining Machine(With Sole Cleaner)
+
+![](https://rukminim1.flixcart.com/image/312/312/j2dltow0/shoe-polishing-machine/h/n/s/spm003-g-dynamic-original-imaetpw8mmweggug.jpeg?q=70)
+                    fig 4.
+
+Euronics Innovative Equipment have extensive Contacts & Rapport in Indian & International Market. Euronics “World Leaders in Washroom Automation Products & Entrance Facilities” acknowledged for its High Quality & Innovative Designs.
+Euronics designed an ESM4 shoe shining machine with sole cleaner that can be used at Malls, Airport, 5 Star Hotel, Restaurants. Euronics Offers unrivalled Standards of Service based on a total commitment to customer satisfaction. The machine has two different  brushes each with 2 different types of fibers – Nylon/Horse hair and Cotton thread that 
+helps to serve the dual purposes of cleaning and polishing.
+
+Dimensions
+1.Width : 42.5 cm
+2.Height: 56.5 cm
+3.Depth : 60 cm
+4.Weight: 13 kg
+
+        Table 1.1 
+|Reqrirements   | Specifications                    |
+|---------------|------------------                 |
+|Material       |	Stainless Steel/Satin Finish|
+|Operation      |	Fully Automatic             |
+|Voltage        |	220V / 50Hz                 |
+|Rated Power    |	40 W                        |
+|RPM            |	1400                        |
+|Time Protection|	15 sec                      |
+|Polish capacity|	200 ML                      |
+|Dimensions     |	510 x 320 x 495 mm          |
+
+# Phantom, KSM6 Shoe Shining Machine
+
+![](https://4.imimg.com/data4/AT/PH/MY-25667894/phantom-ksm6-shoe-shining-machine-250x250.jpg)
+                             fig 5.
 
-## 👍 Existing solutions to the problem: 
-It's night-time and you're on your desk, burning the midnight oil to finish off with your project which is due the next day. There are tons of things left to do and it seems to be taking forever to finish! Only if you had more than two more hands! . What if you were told that it is now possible for you to have more than two hands? What if you were told that there exists 'something' that could grab stuff for you and hand it over to you while you carry on with your work?
-Behold the Pick-and-Place Robotic Arm! The existing solutions to the problem are Bluetooth pick and place robot, Pick and Place Robotic Arm Implementation Using Arduino, Design and Implementation of Pick and Place Robotic Arm, Pick and place robot with stud mechanism, Design and Implementation of Pick and Place Robotic, Wireless Control of Pick and Place Robotic Arm Using an Android Application. The automatically sensed pick and place robot with colour sensors are RGB LED are the best pick and place robot in the existing world.
-
-### 1.Bluetooth pick and place robot:
- The Bluetooth pick and place robot is not one of the best pick and place robot. The software Bluetooth can be used to control robotic arm.
-
-Refer the link  
-[[1]](https://www.arduino.cc/)
-
-### 2. Pick and Place Robotic Arm Implementation Using Arduino:
-  This is the autonomous robotic arm using the problem arudino. But the colour sensors are not to there used to distinguish colours.
-
-Refer the link  
-[[2]](https://www.arduino.cc/)
-
-### 3.Pick and place robot using stud mechanism:
-  The stud mechanism is using DC motor autonoumsly. But the efficiency is not more. 
-
-Refer the link  
-[[3]](http://strobotix.com/)
-
-
-### 4.Design and Implementation of Pick and Place Robotic Arm:
-   This is the implementation and design of robotic arm using design and screws and pulleys.
-
-Refer the link  
-[[4]](http://www.paperpublications.org/)
-
-### 5.Wireless control of pick and place robot using Android application:
-  This is not one of the best pick and place robot because it needs one manual labour to control pick and place robotic arm.
-
-Refer the link  
-[[5]]( http://en.wikipedia.org/wiki/)
-
-_So we are going to be designed the best pick and place robot with colour sensor and working automatically with high efficiency._  
-
-
-
-## 👁 DIY Projects
-   The best DIY projects of pick and place robot are by instructables.com, forum.arduino.cc
-
-  Pick and Place robot is a basic level robot for beginners and leaders to learn all about the laws & concepts of Physics, Electronics & Mechanics hence it helps one to inherit this knowledge as one is implementing it. It helps you to get a feel of what robotics is all about.
-
-### (1) Pick and place robot by instructables:
- This is one of the best DIY projects and we are doing our project by using taking this as a refrence because in this project the best thing was it is not just used to lift the boxes but the robotic arm used for making tea playing makes and can do many other applications. Therefore  the best thing was lifting boxes and making tea are automatically and it can be used manually by an labour. But the colour sensing are not been referred therefore we are using in our project.
-
-Refer the link 
-[[6]](https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/)
- 
-
-### (2)  Pick and by place robot by Arduino:
-   This is the best pick and place robot using Bluetooth software control by using manually by labour. So this is not one of the most used  pick and place robot because modern days, everything happens by automation. 
-
-Refer the link 
-[[7]](https://create.arduino.cc/projecthub/s_r-tronics/pick-and-place-app-control-robot-a8acb2)   
-
-### (3) Youtube videos:
-    
-These are the youtube videos regarding the automatic robotic arm.
-
-a.https://www.youtube.com/watch?v=lu735ECpGXc](https://www.youtube.com/watch?v=lu735ECpGXc.
-
-
-b.[Automated pick and place](https://www.youtube.com/watch?v=ykByBydPCe4)
-
-
-
-c.Exclusive Digi-key Tools
-Embedded computers Hardware Integrated Circuits Connectors Transducers Circuit Protection
-https://youtu.be/B0oQB6HWP18
-
-
-d.https://youtu.be/1C_9PN-yDVg
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-## 🧠 Information collected by various sources 
-
-
-Sl.no|Components of parts used|Mechanism/working principle used|Links|
------|-----------------------|--------------------------------|-----|
-(1)|Evive|Programming by arduino|https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/|
-(2)|Robotic arm kit with sub components| Servo motor|https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/ |
-|(3)|Pick and place robot basement| Using nut and bolt mechanism |https://en.wikipedia.org/wiki/Robot|
-(4)|Colour sensors| Sparkfun and Adafruit|https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/|
-
-## Material description with images and their mechanism 
-
-### Robotic arm kit:
-    
-Robotic arm kit is the heart of pick and place robot because it is used to pick boxes according to colour and it can be used automatically to be used by servo motor mechanism.
-
-Refer the link  
-[[8]](https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/)
-   
-
-Images
- 
-![https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
-
-FIGURE 1 
-
-Image taken from the link [[9]](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
-
-![https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg](https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg)
-
-FIGURE 2
-
-Image taken from the link [[10]](https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg)
-
-
-![https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg](https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg)
-
-FIGURE 3
-
-Image taken from the link [[11]](https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg)
-
-
-
-4)![https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg](https://cdn.instructables.com/F1Y/3ELW/JKWUT0XZ/F1Y3ELWJKWUT0XZ.LARGE.jpg)
-FIGURE 4
-
-Image taken from the link [[12]](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg)
-
-The pick and place robot functions finally after manufacturing and running on arudino
-
-
-### Colour sensors:
-
-    
-We are using colour sensors according to Arduino. The RBG colour sensor used accordingly to differentiate three  colours i.e. Red, Blue, Greeen.
- 
-Refer the link 
-For more information about sensors refer the link [[13]](https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/)     And
-[[14]](https://www.vexrobotics.com/228-3012.html)
-
-Images
-
-
-![https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg](https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
-
-FIGURE 5 Arduino colour sensor
-
-Image taken from the link [[15]](https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg)
-
-
-
-![https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg](https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg)
-
-FIGURE 6 RBG colour sensor
-
-Image taken from the link [[16]](https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg)
-
-![https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg](https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg)
-
-FIGURE 7 RBG colour sensor final product 
-
-Image taken from the link [[17]](https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg)
-
-
-
-
-These are the colour sensors we are going to use in Robotic arm. 
- 
-### Robotic base:
-The robotic base used for support to lift the robotic arm.
-The information regarding this is given in the link [[18]](https://en.wikipedia.org/wiki/Robot)
-
-Image
-
-
-![19](http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg)
-
-
-FIGURE 8 Robotic base
-
-This image is taken from link
-[[19]](http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg)
-
-## Applications of pick and place robot
-
-1.Defense Applications: It can be used for surveillance and also to pick up harmful objects like bombs and diffuse them safely.
-
-
-![https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all](https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all)
-
-FIGURE 9 Defense pick and place robot.
-
-Figure taken from the link
-
-[[20]](https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all)
-
-
-2.Industrial Applications: These robots are used in manufacturing, to pick up the required parts and place it in correct position to complete the machinery fixture. It can be also used to place objects on the conveyer belt as well as pick up defective products from the conveyer belt.
-
-
-![https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg](https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg)
-
-FIGURE 10 Industial pick and place robot.
-
-Figure taken from the link
-
-[[21]](https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg)
-
-3.Medical Applications: These robots can be used in various surgical operations like in joint replacement operations, orthopedic and internal surgery operations. It performs the operations with more precision and accuracy. 
-
-
-![[22](https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221](https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221)
-
-FIGURE 11 Medical pick and place robot
-
-Figure taken from the link
-
-[[23]](https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221)
-
-
-1,2,3 are the application are of the link [[24]](https://www.elprocus.com/pick-n-place-robot/) 
-
-For more applications of pick and place robot refer the link  [[25]](https://www.dbhrobot.com/Industrial-robot/?ads=m1&gclid=EAIaIQobChMI-N77htyR3QIVBhOPCh3a7AEmEAAYASAAEgJoU_D_BwE)
-
-## Direct solutions
-
-(1) Industrial robot:
-
-This is the robot which can replace pick and place robot because in this there are many functions embedded in one such as  manufacturing ,packaging, and finishing of all the products.
-
-Refer the link 
-[[26]](http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html)
-
-![http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg)
-
-FIGURE 12 Pick and place industrial robot
-
-Image taken from the link 
-[[27]](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg)
-
-(2) Axis handling robot:
- 
-This is known as accuracy robot which is known for stiffness. This machine is well known for cutting and payloading.
-
-Refer the link 
-[[28]](http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html)
-
-
-![http://shellomatic.com/wp-content/uploads/2015/03/Robot-Closecut.png](http://shellomatic.com/wp-content/uploads/2015/03/Robot-Closecut.png)
-
-FIGURE 13 axis handling robot
-
-Figure taken from the link
-
-[[29]](http://shellomatic.com/wp-content/uploads/2015/03/Robot-Closecut.png)
-
-(3) Pharmatectual robot:
-
-This is the robot which is used for medicine industry which functions all in one.
-
-Refer the link 
-[[30]](http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html)
-
-
-
-![http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_packaging_md.jpg](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_packaging_md.jpg)
-
-FIGURE 14 Pick and place pharmatectual robot
-
-Figure taken from the link
-
-[[31]](http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_packaging_md.jpg)
-
-
-
-(4) Defence robot:
-
-This is the robot which can lift the missiles and shoot itself.
-
-Refer the link
-[[32]](https://www.robotshop.com/en/defense-security-surveillance.html)
-
-![http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg](http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg)
-
-FIGURE 15 Pick and place defence robot
-
-Figure taken from the link
-[[33](http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg)
-
-(5) Delta robot:
-
-This robot has combination of high performance robots of servo motors with the kinematics. It has vision of what to pick.The best robot of modern times.
-
-Refer the link
-[[34]](http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389)
-
-![https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277](https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277)
-
-FIGURE 16 Pick and place delta robot
-
-Figure taken from the link
-[[35]](https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277)    
-
-
-
- ##  Cost estimation 
- |Sl.no| Parts| Online price| Retail price|
- |-----|------|-------------|-------------|
- |1|Robotic arm kit with sub components| Rs.3698/-|Rs.4000/-|
- |2|Robotic base| Rs.500/-| Rs 790/-|
- |3|Colour sensors| Rs.400/-|Rs.600/-|
- |4|Evive|Rs.500/-|Rs.400/-|
- ||Total price|Rs.5098/-|Rs.5430/-| 
-## References: 
-
-### WEB PAGES
-
-[1]https://www.arduino.cc/
-
-[2]https://www.arduino.cc/
-
-[3]http://strobotix.com/
-
-[4]http://www.paperpublications.org/
-
-[5]http://en.wikipedia.org/wiki/
-
-[6]https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/
-
-[7]https://create.arduino.cc/projecthub/s_r-tronics/pick-and-place-app-control-robot-a8acb2
-
-[8]https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/
-
-[9]https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg
-
-[10]https://cdn.instructables.com/FA3/94JZ/JKWUT0XM/FA394JZJKWUT0XM.LARGE.jpg
-
-[11]https://cdn.instructables.com/FAJ/3BYR/JKWUSZMQ/FAJ3BYRJKWUSZMQ.LARGE.jpg
-
-[12]https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg
-
-[13]https://www.instructables.com/id/Everything-you-need-to-know-about-colour-sensors/
-
-[14]https://www.vexrobotics.com/228-3012.html
-
-[15]https://cdn.instructables.com/F55/55UE/I11YTTEV/F5555UEI11YTTEV.LARGE.jpg
-
-[16]https://cdn.instructables.com/FGF/0SHM/I11YTSET/FGF0SHMI11YTSET.LARGE.jpg
-
-[17]https://cdn.instructables.com/FIZ/MKL5/I12KGZCT/FIZMKL5I12KGZCT.LARGE.jpg
-
-[18]https://en.wikipedia.org/wiki/Robot
-
-[19]http://fab.cba.mit.edu/classes/863.12/people/dsawada/images/final-base-1.jpg
-
-[20]https://venturebeat.com/wp-content/uploads/2013/05/qinetiq_maars.jpg?resize=655%2C491&strip=all?strip=all
-
-[21]https://robotpalletizing.co.uk/wp-content/uploads/2012/08/pace-pick-and-place-1.jpg
-
-[22]https://vignette.wikia.nocookie.net/robotics/images/2/21/Medical_robot.jpg/revision/latest?cb=20140602041221 
-
-[23]https://www.elprocus.com/pick-n-place-robot/
-
-[24]https://www.dbhrobot.com/Industrial-robot/?ads=m1&gclid=EAIaIQobChMI-N77htyR3QIVBhOPCh3a7AEmEAAYASAAEgJoU_D_BwE
-
-[25]http://www.ia.omron.com/products/category/robotics/industrial-robots/articulated-robots/index.html
-
-[26]http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_material_Hnd_md.jpg
-
-[27]http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html
-
-[28]http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html
-
-[29]http://shellomatic.com/wp-content/uploads/2015/03/Robot-Closecut.png
-
-[30]http://www.directindustry.com/prod/abb-robotics/product-30265-1579388.html
-
-[31]http://www.plasticsdist.com/equipment/robotic/robotic_inages/fanuc420a_packaging_md.jpg
-
-[32]https://www.robotshop.com/en/defense-security-surveillance.html
-
-[33]http://2.bp.blogspot.com/-0RXTxR1VW8s/VHsRzVonTSI/AAAAAAAACSM/b0NUaxB1-dM/s1600/Iran_unveils_new_range_of_military_rescue_and_minesweeping_robots_640_001.jpg
-
-[34]http://www.omron-ap.co.in/data_pdf/cat/I001-E4-01_Pick%20%26%20Place%20Brochure.pdf?id=3389
-
-[35]https://cdn3.volusion.com/pgqfm.mgqub/v/vspfiles/photos/Hornet-565-2.jpg?1533117277
+           Table 1.2
+|Reqrirements   | Specifications           |
+|---------------|--------------------------|       
+|Material       |	Stainless Steel    |
+|Operation      |	Fully Automatic    |
+|Voltage        |	220V / 50Hz        |
+|Rated Power    |	40 W               |
+|RPM            |	1400               |
+|Time Protection|	15 sec             |
+|Polish capacity|	200 ML             |
+|Dimension      |	370 x 370 x 1200 mm|
+
+Features:
+1.Fully automatic machine
+2.Uses sensor technology
+3.Easy to use and clean your shes in seconds
+
+
+# Coin detecting shoe polishing machine
+
+![](https://sc01.alicdn.com/kf/HTB1RVZRIpXXXXXNaXXX760XFXXXj/200474491/HTB1RVZRIpXXXXXNaXXX760XFXXXj.png)
+                        fig 6.
+
+Product Description
+Product functions: it can spray shoe oil on shoes automatically. also can polish shoes automatically from different directions. 
+Product features: 
+1- Shoe oil can be sprayed automatically. It can spray shoe oil on shoes automatically when customers put their shoes  close to the hole of spraying shoe oil, it doesn’t need to coat  shoe oil for your shoes by hands. 
+2- It can polish shoes automatically. It will work automatically when we put our shoes into the foot plate. It has a group of brushes to polish surface and both sides of  your shoes. brush can be rotated and moved, one side of the brush rotating, another side of the brush moving forward and backward in order to polish shoes more cleanly and more bright. 
+3- With advertisement lamp box. It’s  equipped with lamp box for owner to place poster whatever they like. customers can read the content of the poster and polish their shoes in the same time. 
+4-  Coin inserting system. It’s equipped with this coin-inserting system, if needs this function, customer only need to insert one coin, then it can polish one shoe. you can select to insert one coin to polish one or two pieces of your shoes. 
+
+# Single brush shoe shine machine
+
+![](https://5.imimg.com/data5/KG/PP/MY-6812489/us-03-shoe-shine-machine-500x500.jpg)
+                      fig 7.
+
+Incepted in the year 2006 at Vadodara (Gujarat, India),  “Zankar Manufacturer & Exporter”  Manufacturer, Wholesaler and Retailer of a commendable and premium quality array of Shoe Horn, Shoe Shiner, Shoe Sole Clening Machine, Shoe Polishing Machine. They are a Sole Proprietorship company and manufacture the high-quality range of products in varied specifications to fulfill the diverse needs of  clients. They designed a shoe polishing machine that was compact and had a single brush that serves the purpose of single shoe colour. It produces less vibrations while operating.
+
+           Table 1.3
+|Requirements    | Specifications|
+|----------------|---------------|
+|Voltage	 |220V|
+|Weight          |	8.5 kg|
+|Speed	         |900 rpm|
+|Model Number    |	US 03|
+|Brush Type      |	Animal hair|
+|Automation Grade|Automatic|
+|Polish Dispenser|	300 ml ms dispenser
+|Noise Level	 |No|
+|Color           |	Black|
+|Size            |	1.5 feet|
+|Application     |	Hotel, School, Malls, Restaurants, Household|
+|IR Sensor       |	Yes|
+
+# WORKING PRINCIPLES
+
+* DC Motor : It is electric DC motor of 12V. DC motors are the part of electric motors using DC power as energy source. These devices transform electrical energy into mechanical energy. The basic principle of dc motor is same as electric motor in general, the magnetic interactions between the rotor and the stator that will generate the spin. DC motors are widely used in speed and direction control because control of these motors are easier than other motors. The motion of a C motors is controlled using a DC drive. DC drive changes the speed and direction of the motion of the motor. It is used to drive gearbox. There are 2 motors used.
+
+![](https://images-eu.ssl-images-amazon.com/images/I/419viMKXWyL._SR600%2C315_PIWhiteStrip%2CBottomLeft%2C0%2C35_SCLZZZZZZZ_.jpg)
+fig(1)
+
+* Arduino UNO : The Arduino UNO is an open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits.The board has 14 Digital pins, 6 Analog pins, and programmable with the Arduino IDE (Integrated Development Environment) via a type B USB cable.It can be powered by a USB cable or by an external 9 volt battery, though it accepts voltages between 7 and 20 volts. It is also similar to the Arduino Nano and Leonardo
+
+![](https://user-images.githubusercontent.com/42738868/49497053-73b32e80-f88d-11e8-999a-2a747183dd44.jpg)
+fig(2)
+
+* L298N Motor driver: The L298N is an integrated monolithic circuit in a 15- lead Multiwatt and PowerSO20 packages. It is a high voltage , high current dual full-bridge driver de-signed to accept standard TTL logic level sand drive inductive loads such as relays, solenoids, DC and stepping motors. Two enable inputs are provided to enable or disable the device independently of the in-put signals .The emitters of the lower transistors of each bridge are connected together rand the corresponding external terminal can be used for the connection of an external sensing resistor. An additional Supply input is provided so that the logic works at a lower voltage.
+
+![](https://user-images.githubusercontent.com/42738868/49497799-4c5d6100-f88f-11e8-9b85-b11cfd115e54.jpg)
+fig(3)
+
+* Servo motor: A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
+
+![](https://user-images.githubusercontent.com/42738868/49498313-a6125b00-f890-11e8-8250-836c6dfeb0dc.jpg)
+fig(4)
+
+*Bearing : It is a part of machine that allows one part rotate over another or move in contact with another part it has little friction as possible. Ball bearings are used.
+
+![](https://user-images.githubusercontent.com/42738868/49501119-2b4d3e00-f898-11e8-9a60-46281d49f61d.jpg)
+fig(5)
+
+* Jumper wires: A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
+
+![](https://user-images.githubusercontent.com/42738868/49504990-cd712400-f8a0-11e8-886f-da68a5b8907b.jpg)
+fig(6)
+
+* Stepper motors are inexpensive and rugged because they have fewer mechanical parts. They are brushless, easy to position, and are commonly used in automation systems, although they are small low power devices as compared to other motors...
+They move in steps based on pulses sent to the stator windings, thus they do not have a horsepower rating because they do not actually rotate continuously. The speed of the motor is controlled by the frequency of the pulses. The stepper motor is used for precise positioning with a motor, such as hard disk drives, robotics, antennas, telescopes, and some toys. Stepper motors cannot run at high speeds, but have a high holding torque. A stepper motor can be thought of as a "digital" version of electric motor, because it converts digital pulses into fixed steps such that a computer system can easily "step" the rotation of the motor for precise control. A stepper motor is low cost, has simple drive electronics, is accurate, has a decent holding torque, and operates at moderate speeds. High acceleration and heavy loads that still require accuracy need a servo motor, the predecessor of the stepper motor.
+
+![](https://cdn.sparkfun.com//assets/parts/5/3/9/7/10846-04.jpg)
+fig(7)
+
+|Sl. No.|Components/Parts used|Mechanisms/Working principal identified|Links|
+|-------|---------------------|---------------------------------------|-----|
+|1|Arduino(Electronic)|Arduino:-The Arduino board is a microcontroller Wi-Fi - Adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires.|https://learn.sparkfun.com/tutorials/what-is-an-arduino/all|
+| |Motors, Chassis(Mechanical)|Motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy Chassis: The outer structural framework of a piece of audio, radio, or computer equipment| |
+|2|IR-sensor(ELectronic)|An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings|https://www.electronicshub.org/ir-sensor/|
+| |Servomotor(Mechanical)|A servo motor is an electrical device which can push or rotate an object with great precision| |
+|3|Circuit Board(Electronic)|The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer.|https://learn.sparkfun.com/tutorials/pcb-basics/all|
+| |stepper motor|Stepper motor is controlled by PWM (Pulse with Modulation) which is provided by the control wires.| |
+
+# cost estimation
+
+|   |description              |price   |
+|---|-------------------------|--------|
+|1. |arduino mega+cable       | Rs.930 |
+|2. |IR sensor                | Rs.60  |
+|3. |gear DC motor            | Rs.170 |
+|4. |2CH Relay module         | Rs.140 |
+|5. |POT 10K                  | Rs.8   |
+|6. |bread board              | Rs.75  |
+|7. |wire stripper            | Rs.55  |
+|8. |wire packet              | Rs.35  |
+|9. |LED                      | Rs.20  |
+|10.|SG-90 servo              | Rs.170 |
+|11.|jumper wire              | Rs.60  |
+|12.|12V 2A adopter           | Rs.200 |
+|13.|7805 Ic                  | Rs.15  |
+|14.|All in one resistor box  | Rs.35  |
+|   |total                    |Rs.1973 |
 
 
 
