@@ -20,3 +20,5 @@
 
 |SERIAL NUMBER|PART NAME|MATERIAL WITH WHICH PART IS MADE|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS|
 |-------------|---------|--------------------------------|----------------------|-----------------|-------------------|
+|1.|Jumper wires pack|-|M/M and M/F|40|-|
+|2.|L-clamps|Metal|1/2"|4|-|
