@@ -2,14 +2,18 @@
 
 ## SQUEEZING OR RUBBING THE POLISH
 
+## 3-Dimensional diagram
+![Screenshot (214)](https://user-images.githubusercontent.com/42506611/60239457-6c0bb380-98cb-11e9-99f1-0393d6ff9c89.png) 
+
 ### CIRCUIT DIAGRAM
 
+![Screenshot (216)](https://user-images.githubusercontent.com/42506611/60239468-775edf00-98cb-11e9-8de6-8a2df1f54eb5.png)
 
 
 
 ### FLOW CHART
 
-![screenshot 182](https://user-images.githubusercontent.com/42506611/49445406-df4abc80-f7f7-11e8-9271-2a57fe7cb8dd.png)
+![Screenshot (214)](https://user-images.githubusercontent.com/42506611/60239457-6c0bb380-98cb-11e9-99f1-0393d6ff9c89.png)
 
 ### BILL OF MATERIALS
 
