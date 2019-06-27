@@ -24,3 +24,6 @@
 |2.|L-clamps|Metal|1/2"|4|-|
 |3.|DC geared motor|-|12 V,60 rpm|1|-|
 |4.|Shoe polish|-|-|4|-|
+|5.|Polish supporter kit|Acrylic sheet|Tough,High strength(20 x 75 x 3)mm|4|Laser cutting|
+|6.|2 Channel relay module|12 V|Power supply and controlling of motor|1|-|
+
