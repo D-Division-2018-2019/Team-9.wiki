@@ -1,4 +1,5 @@
-We Designed a automatic shoe polishing machine of compact size.
+"We designed an automatic shoe polishing machine which is safe, stable and affordable and of low cost and should be easily user interface. Further it should rub or squeeze the polish and brush the shoe and should work with both external battery and electricity and should be fully automated” 
+
 
 The machine should be cost efficient and enable hand free operation . It must take less than 5 minutes to polish a pair of shoes,weight of the machine should be less than 4 kg and height of the machine should be less than 2 feet .The shoe must be cleaned before polishing and it has got black color of wax.
 
