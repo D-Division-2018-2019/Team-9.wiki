@@ -42,8 +42,8 @@ Priority among various objectives through called Pair-wise-Comparison Chart(PCC)
 ###  "Design an automatic shoe polishing machine which is safe, stable and affordable and of low cost and should be easily user interface” 
 
 ### 1.4 Establish functions 
-1. Automatic shoe polishing machine should squeeze polish when it is placed.
-2. It should brush the shoe after squeezing the polish. 
+1. Automatic shoe polishing machine should squeeze or rub the polish when shoe is placed.
+2. It should brush the shoe after squeezing or rubbing the polish. 
 3. It should work with both external battery and electricity. 
 4. It should be fully automated. 
  
