@@ -26,4 +26,5 @@
 |4.|Shoe polish|-|-|4|-|
 |5.|Polish supporter kit|Acrylic sheet|Tough,High strength(20 x 75 x 3)mm|4|Laser cutting|
 |6.|2 Channel relay module|12 V|Power supply and controlling of motor|1|-|
+|7.|Adapter power supply|-|12 V|1|-|
 
