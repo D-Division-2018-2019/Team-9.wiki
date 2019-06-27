@@ -143,7 +143,7 @@ Incepted in the year 2006 at Vadodara (Gujarat, India),  “Zankar Manufacturer 
            Table 1.3
 |Requirements    | Specifications|
 |----------------|---------------|
-|Voltage	 |220V|
+|Voltage	 |220 V|
 |Weight          |	8.5 kg|
 |Speed	         |900 rpm|
 |Model Number    |	US 03|
@@ -203,25 +203,21 @@ fig(7)
 |3|Circuit Board(Electronic)|The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer.|https://learn.sparkfun.com/tutorials/pcb-basics/all|
 | |stepper motor|Stepper motor is controlled by PWM (Pulse with Modulation) which is provided by the control wires.| |
 
-# cost estimation
+# Cost estimation of our shoe polishing machine
 
-|   |description              |price   |
+|   |Description              |Price   |
 |---|-------------------------|--------|
-|1. |arduino mega+cable       | Rs.930 |
+|1. |Arduino mega+cable       | Rs.930 |
 |2. |IR sensor                | Rs.60  |
-|3. |gear DC motor            | Rs.170 |
-|4. |2CH Relay module         | Rs.140 |
-|5. |POT 10K                  | Rs.8   |
-|6. |bread board              | Rs.75  |
-|7. |wire stripper            | Rs.55  |
-|8. |wire packet              | Rs.35  |
-|9. |LED                      | Rs.20  |
-|10.|SG-90 servo              | Rs.170 |
-|11.|jumper wire              | Rs.60  |
-|12.|12V 2A adopter           | Rs.200 |
-|13.|7805 Ic                  | Rs.15  |
-|14.|All in one resistor box  | Rs.35  |
-|   |total                    |Rs.1973 |
+|3. |60 rpm 12 volt DC motor -3 pieces  | Rs.510 |
+|4. |2 channel Relay module   | Rs.140 |
+|6. |Bread board              | Rs.75  |
+|7.|Jumper wire              | Rs.60  |
+|8.|12V 2A adapter-3 pieces           | Rs.600 |
+|9.|1 channel relay module| Rs.170|
+|10.|Shoe brushes|Rs.150|
+|11.|Polish powder|Rs.100|
+|   |Total                    |Rs.2795 |
 
 
 
