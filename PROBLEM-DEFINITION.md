@@ -49,7 +49,7 @@ Priority among various objectives through called Pair-wise-Comparison Chart(PCC)
  
 ### Revised problem definition(1.3):
 
-### "Design an automatic shoe polishing machine which is safe, stable and affordable and of low cost and should be easily user interface. Further it should squeeze the polish and brush the shoe and should work with both external battery and electricity and should be fully automated” 
+### "Design an automatic shoe polishing machine which is safe, stable and affordable and of low cost and should be easily user interface. Further it should rub or squeeze the polish and brush the shoe and should work with both external battery and electricity and should be fully automated” 
 
 
 
