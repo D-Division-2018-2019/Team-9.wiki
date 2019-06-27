@@ -3,7 +3,7 @@
 
 ## CLUSTERING OF GLASS BOX
 
-![Screenshot (206)](https://user-images.githubusercontent.com/42506611/60071081-8eb89380-9736-11e9-93d8-9818778175c8.png)
+![Screenshot (218)](https://user-images.githubusercontent.com/42506611/60239323-dec85f00-98ca-11e9-8fae-134c4d271ada.png)
 
 ## IDENTIFYING THE SUB SYSTEMS
 1. Squeezing or Rubbing the polish.
