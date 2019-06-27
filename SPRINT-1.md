@@ -13,7 +13,8 @@
 
 ### FLOW CHART
 
-![Screenshot (221)](https://user-images.githubusercontent.com/42506611/60247925-3cff3d00-98df-11e9-81f5-495ebb7588f7.png)
+![Screenshot (222)](https://user-images.githubusercontent.com/42506611/60248429-4046f880-98e0-11e9-8f46-d09fd99480f4.png)
+
 
 ### BILL OF MATERIALS
 
@@ -24,9 +25,10 @@
 |3.|Adapter power supply|-|12 V|2|-|
 |4.|Bread board|-|Half size|1|-|
 |5.|Jumper wires pack|-|M/M and M/F|40|-|
-|6.|L-clamps|Metal|1/2"|4|-|
+|6.|L-clamps|Metal|2"|6|-|
 |7.|DC geared motor|-|12 V,60 rpm|2|-|
 |8.|Base kit|Plywood or foam sheet|Tough,High strength|3|cutting|
-|9.|Brush supporter kit|Acrylic sheet|Tough,High strength(150 x 100 x 3)mm|6|Laser cutting|
-|10.|L-clamps|Metal|2"|6|-|
-|11|L298 N motor driver|12 V|1|-|
+|9.|Brush supporter kit|Acrylic sheet|Tough,High strength(150 x 100 x 3)mm|2|Laser cutting|
+|10.|L298 N motor driver|12 V|1|-|
+|11.|Aluminium rod hollow circular ring|300 mm|2|Cutting and drilling|
+|12.|Shoe brush|-|4|-|
