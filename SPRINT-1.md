@@ -2,7 +2,7 @@
 
 ## SQUEEZING OR RUBBING THE POLISH
 
-## 3-Dimensional diagram
+## 3-DIMENSIONAL DIAGRAM
 ![Screenshot (214)](https://user-images.githubusercontent.com/42506611/60239457-6c0bb380-98cb-11e9-99f1-0393d6ff9c89.png) 
 
 ### CIRCUIT DIAGRAM
@@ -29,6 +29,6 @@
 |7.|DC geared motor|-|12 V,60 rpm|2|-|
 |8.|Base kit|Plywood or foam sheet|Tough,High strength|3|cutting|
 |9.|Brush supporter kit|Acrylic sheet|Tough,High strength(150 x 100 x 3)mm|2|Laser cutting|
-|10.|L298 N motor driver|12 V|1|-|
-|11.|Aluminium rod hollow circular ring|300 mm|2|Cutting and drilling|
-|12.|Shoe brush|-|4|-|
+|10.|L298 N motor driver|12 V|Power supply and controlling of motor|1|-|
+|11.|Aluminium rod hollow circular ring|300 mm|Tough,High strength|2|Cutting and drilling|
+|12.|Shoe brush|-|-|4|-|
