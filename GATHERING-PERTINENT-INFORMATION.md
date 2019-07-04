@@ -209,7 +209,7 @@ fig(7)
 |---|-------------------------|--------|
 |1. |Arduino mega+cable       | Rs.930 |
 |2. |IR sensor                | Rs.60  |
-|3. |60 rpm 12 volt DC motor -3 pieces  | Rs.510 |
+|3. |30 rpm 12 volt DC motor -3 pieces  | Rs.510 |
 |4. |2 channel Relay module   | Rs.140 |
 |6. |Bread board              | Rs.75  |
 |7.|Jumper wire              | Rs.60  |
