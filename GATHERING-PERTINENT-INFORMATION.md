@@ -197,11 +197,11 @@ fig(7)
 |Sl. No.|Components/Parts used|Mechanisms/Working principal identified|Links|
 |-------|---------------------|---------------------------------------|-----|
 |1|Arduino(Electronic)|Arduino:-The Arduino board is a microcontroller Wi-Fi - Adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires.|https://learn.sparkfun.com/tutorials/what-is-an-arduino/all|
-| |Motors, Chassis(Mechanical)|Motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy Chassis: The outer structural framework of a piece of audio, radio, or computer equipment| |
-|2|IR-sensor(ELectronic)|An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings|https://www.electronicshub.org/ir-sensor/|
-| |Servomotor(Mechanical)|A servo motor is an electrical device which can push or rotate an object with great precision| |
-|3|Circuit Board(Electronic)|The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer.|https://learn.sparkfun.com/tutorials/pcb-basics/all|
-| |stepper motor|Stepper motor is controlled by PWM (Pulse with Modulation) which is provided by the control wires.| |
+|2|Motors, Chassis(Mechanical)|Motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy Chassis: The outer structural framework of a piece of audio, radio, or computer equipment| |
+|3|IR-sensor(ELectronic)|An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings|https://www.electronicshub.org/ir-sensor/|
+|4|Servomotor(Mechanical)|A servo motor is an electrical device which can push or rotate an object with great precision| |
+|5|Circuit Board(Electronic)|The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer.|https://learn.sparkfun.com/tutorials/pcb-basics/all|
+|6|Stepper motor|Stepper motor is controlled by PWM (Pulse with Modulation) which is provided by the control wires.| |
 
 # Cost estimation of our shoe polishing machine
 
@@ -217,7 +217,8 @@ fig(7)
 |9.|1 channel relay module| Rs.170|
 |10.|Shoe brushes|Rs.150|
 |11.|Polish powder|Rs.100|
-|   |Total                    |Rs.2795 |
+|12.|Shoe Shiner|Rs.50|
+|   |Total                    |Rs.2845 |
 
 
 
