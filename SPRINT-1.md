@@ -7,7 +7,7 @@
 
 ### CIRCUIT DIAGRAM
 
-![Screenshot (216)](https://user-images.githubusercontent.com/42506611/60239468-775edf00-98cb-11e9-8de6-8a2df1f54eb5.png)
+![Screenshot (227)](https://user-images.githubusercontent.com/42506611/60673384-3485a400-9e95-11e9-8eb5-4fa62226a915.png)
 
 
 
