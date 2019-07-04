@@ -26,7 +26,7 @@
 |4.|Bread board|-|Half size|1|-|
 |5.|Jumper wires pack|-|M/M and M/F|40|-|
 |6.|L-clamps|Metal|2"|6|-|
-|7.|DC geared motor|-|12 V,60 rpm|2|-|
+|7.|DC geared motor|-|12 V,30 rpm|2|-|
 |8.|Base kit|Plywood or foam sheet|Tough,High strength|1|cutting|
 |9.|Brush supporter kit|Acrylic sheet|Tough,High strength(150 x 250 x 3)mm|2|Laser cutting|
 |10.|L298 N motor driver|12 V|Power supply and controlling of motor|1|-|
