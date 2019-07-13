@@ -49,6 +49,7 @@
 ### 1.2 Prioritize the identified design objectives
  
 Priority among various objectives through called Pair-wise-Comparison Chart(PCC)
+
 |Goals|	Safety|	Stable|	Affordable|Speed|Score|
 |-----|-------|-------|-----------|-----|-----|
 |Safety|***|1|1|1|3|
