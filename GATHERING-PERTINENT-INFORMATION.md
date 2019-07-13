@@ -1,9 +1,10 @@
 # Gathering Pertinent Information
 
 ![](https://images-na.ssl-images-amazon.com/images/I/51r3u7BdjhL.jpg)
-   fig 1.
 
-# INTRODUCTION
+   Fig 1.
+
+## INTRODUCTION
  Automatic shoe polishing machine is machine which is operated by the infrared system. In this we have to insert our shoe after inserting the shoe in it, the sensors in it get activated and the soft brush present in it starts rotating automatically and removes the dust from the shoe. Then press the shoe towards the nozzle which contains the cream polish, it is dispense through the nozzles. It is present under the black and brown brush. This all process is completed in just 30 seconds and your shoes are well polished. The shoe polishing machines are available in two types: First is executive deluxe which is fully automatic with the electronic timer. And the second one is Esteem which is semi-automatic with the electronic timer. Shoe polishing machine can be operated manually, in which machine remain on as long as switch is ON. By this we can shine our shoes any time or anywhere.They are very light and easy to carry in the pocket and it contains natural cream polish. With the help of this shoe polishing machine people’s get rid of getting hands dirty or black due to polish. This shoe polishing is time consuming job which can be easily solved by using auto shoe polishing machine.
 
  Features of Shoe Polishing Machine
@@ -13,7 +14,7 @@
 • These machines are suitable to use in the hotels.
 
 
-# Information sources 
+## Information sources 
 
 The references used are:
 
@@ -45,49 +46,55 @@ The references used are:
    the basis of time reduction in shoe polishing and to cover the full portion of the shoe with polish. It uses two 
    brushes, Single motor, Sensors, Polish dispenser.
 
-# EXISTING SOLUTIONS
+## EXISTING SOLUTIONS
 
-# Polifix 2 Plus shoe polishing machine
+### 1.  Polifix 2 Plus shoe polishing machine
+
 ![](http://www.heuteuk.co.uk/images/polifix2_lrg.jpg)
-               Fig 2.
+               
+Fig 2.
 
 The Polifix 2 plus version is a heavy and solid shoe polishing machine, which is very popular as a model for hotel floors, spacious shopping centres or capacious administrations. The three brushes used in this model have an impressive diameter of 22cm x 8cm in width and are extremely durable - together with the solid steel machine a long-term usage is guaranteed. The ergonomic stainless steel handle bar provides a secure hold for the user. The honeycombed rubber mat can be removed for easy cleaning of the machines ground thus turning the Polifix 2 plus into a shoe shine butler, which is ready-for-use at any time. The machine will be an enriching design highlight no matter which surface will be chosen: be it the lacquered version which is more quiet and down-to-earth or the stylish Chrome variant, the case of which always reflects your ambience in a perfect way.
 
 Features:
-1.High operational fluency.
-2.Energy efficient.
-3.Less maintenance.
 
-# Ronda 30 Decor
+1. High operational fluency.
+2. Energy efficient.
+3. Less maintenance.
+
+### 2. Ronda 30 Decor
 
 ![](http://www.heuteuk.co.uk/images/ronda30decor_lrg.jpg)
-        fig 3.
+
+ Fig 3.
 
 Ronda 30 Decor presents itself as a real classic among shoe shine machines. A puristic design, a powerful motor and excellent value for money are the key characteristics of this model while it still does not require too much space. It uses 2 polishing brushes 1 pre cleaning brush. Boarding houses, hotels and office and administration buildings are places where this machine is used.
 
 Dimensions:
-Width: 46cm 
-Depth: 30cm
-Height: 79cm
+1. Width: 46cm 
+2. Depth: 30cm
+3. Height: 79cm
 
-# Euronics ESM4 Shoe Shining Machine(With Sole Cleaner)
+### 3. Euronics ESM4 Shoe Shining Machine(With Sole Cleaner)
 
 ![](https://rukminim1.flixcart.com/image/312/312/j2dltow0/shoe-polishing-machine/h/n/s/spm003-g-dynamic-original-imaetpw8mmweggug.jpeg?q=70)
-                    fig 4.
+                    
+Fig 4.
 
 Euronics Innovative Equipment have extensive Contacts & Rapport in Indian & International Market. Euronics “World Leaders in Washroom Automation Products & Entrance Facilities” acknowledged for its High Quality & Innovative Designs.
 Euronics designed an ESM4 shoe shining machine with sole cleaner that can be used at Malls, Airport, 5 Star Hotel, Restaurants. Euronics Offers unrivalled Standards of Service based on a total commitment to customer satisfaction. The machine has two different  brushes each with 2 different types of fibers – Nylon/Horse hair and Cotton thread that 
 helps to serve the dual purposes of cleaning and polishing.
 
 Dimensions
-1.Width : 42.5 cm
-2.Height: 56.5 cm
-3.Depth : 60 cm
-4.Weight: 13 kg
+1. Width : 42.5 cm
+2. Height: 56.5 cm
+3. Depth : 60 cm
+4. Weight: 13 kg
 
-        Table 1.1 
-|Reqrirements   | Specifications                    |
-|---------------|------------------                 |
+ Table 1.1 
+
+|Requirement|Specifications|
+|-----------|--------------|                
 |Material       |	Stainless Steel/Satin Finish|
 |Operation      |	Fully Automatic             |
 |Voltage        |	220V / 50Hz                 |
