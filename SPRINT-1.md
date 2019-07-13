@@ -107,3 +107,6 @@ delay(200);              // wait for a 2 milli second
 |10.|2 channel relay|12 V|Power supply and controlling of motor|2|-|
 |11.|Aluminium rod hollow circular ring|300 mm|Tough,High strength|2|Cutting and drilling|
 |12.|Shoe brush|-|-|4|-|
+
+### Sub-system photo
+
