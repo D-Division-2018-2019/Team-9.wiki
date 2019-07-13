@@ -21,10 +21,9 @@
 
 
  ### FUNCTIONS OF SYSTEM
-1.	Automatic shoe polishing machine should squeeze polish when it is placed.
-2.	It should brush the shoe after squeezing the polish.
-3.	It should work with both external battery and electricity.
-4.	It should be fully automated.
+1.	Automatic shoe polishing machine should squeeze or rub polish when it is placed.
+2.	It should brush the shoe after squeezing or rubbing the poliSh.
+3.	It should be fully automated.
 
 
 ### ACTIONS PERFORMED BY USER ASSOCIATED WITH EACH USE CASE:
