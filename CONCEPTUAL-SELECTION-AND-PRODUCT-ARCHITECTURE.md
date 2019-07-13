@@ -82,6 +82,8 @@ The Best Concept selected is Design Idea 1
 ||Affordable|5|It can assist other parts because it is a dimensional machine|
 ||Sped|-8|Since the machine is not in a 3 dimensional way so the speed is not so much|
 
+# PRODUCT ARCHITECTURE
+
 ## CLUSTERING OF GLASS BOX
 
 ![Screenshot (218)](https://user-images.githubusercontent.com/42506611/60239323-dec85f00-98ca-11e9-8fae-134c4d271ada.png)
