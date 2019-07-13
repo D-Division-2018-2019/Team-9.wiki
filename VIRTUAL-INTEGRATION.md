@@ -6,3 +6,9 @@
 
 ### FLOW CHART
 
+![Screenshot (236)](https://user-images.githubusercontent.com/42506611/61168163-708cc900-a567-11e9-9fee-2009648ffc52.png)
+
+### CIRCUIT DIAGRAM
+
+
+
