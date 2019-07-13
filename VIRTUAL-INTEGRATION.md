@@ -100,6 +100,9 @@ delay(200);
 |19.|Adapter power supply|-|12 V|1|-|
 |20.|Shiner|-|-|1|-|
 
+### WORKING VIDEO
+
+
 
 
 
