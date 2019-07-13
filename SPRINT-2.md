@@ -63,4 +63,7 @@ delay(0);
 
 ### SUB-SYSTEM PHOTO
 
+![Screenshot (234)](https://user-images.githubusercontent.com/42506611/61168041-13901380-a565-11e9-8eea-639d7a354b1d.png)
+
+
 
