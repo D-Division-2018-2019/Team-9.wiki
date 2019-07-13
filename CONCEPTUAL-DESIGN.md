@@ -17,7 +17,9 @@
 |3.|Programming by arduino|Automation|
 
  ### BLACK BOX
-![Screenshot (201)](https://user-images.githubusercontent.com/42506611/60005290-d46c5200-968b-11e9-8c1e-18e755d9b19b.png)
+
+![Screenshot (232)](https://user-images.githubusercontent.com/42506611/61167748-a11d3480-a560-11e9-8ba6-8b68145d691a.png)
+
 
 
  ### FUNCTIONS OF SYSTEM
@@ -50,7 +52,7 @@
 
 ## GLASS BOX REPRESENTATION IN TERMS OF FUNCTIONS AND USER ACTIONS
 
-![Screenshot (218)](https://user-images.githubusercontent.com/42506611/60239323-dec85f00-98ca-11e9-8fae-134c4d271ada.png)
+![Screenshot (231)](https://user-images.githubusercontent.com/42506611/61167745-9c588080-a560-11e9-99d5-0a587e261d6e.png)
 
 
 ## MORPHOLOGICAL CHART FOR ACHIEVING THE FUNCTIONS
