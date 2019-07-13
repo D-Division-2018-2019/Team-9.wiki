@@ -28,7 +28,8 @@
 
 * An pick and place mechanism to rub the polish.
 * An DC motor and stepper motor is required to rub the brush.
-### IDENTIFIED AND PRIORITISED OBJECTIVES
+
+### IDENTIFIED AND PRIORTISED OBJECTIVES
 1. Safety.
 2. Stable.
 3. Affordable.
