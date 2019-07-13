@@ -1,4 +1,4 @@
-# CONCEPTUAL SELECTION
+# CONCEPT SELECTION
 
 ### Design Idea-1
 
@@ -56,8 +56,6 @@
 |- Score|-7|0|-22|-38|
 |Total|24|0|-8|-33|
 
-The Best Concept selected is Design Idea 1
-
 ### JUSTIFICATIONS
 
 |Design Idea Number|Objectives|Score given|Justification|
@@ -81,6 +79,10 @@ The Best Concept selected is Design Idea 1
 ||Stable|-21|It cannot be stable since stepper and DC motors are used|
 ||Affordable|5|It can assist other parts because it is a dimensional machine|
 ||Sped|-8|Since the machine is not in a 3 dimensional way so the speed is not so much|
+
+
+## **The Best Concept selected is Design Idea 1**
+
 
 # PRODUCT ARCHITECTURE
 
