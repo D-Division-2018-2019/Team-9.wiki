@@ -11,11 +11,34 @@
 ### Users: 
 • Customers of hotel. 
 
-![Screenshot (188)](https://user-images.githubusercontent.com/42506611/59995594-48e7c680-9675-11e9-8991-aa16c0c5b2ba.png)
+| Sl.no | Questions such as | This Question helps designer to |
+|-------|-------------------|---------------------------------|
+|1.|How should be movement of shoe polishing machine?|Establish Client's objectives|
+|2.|What type of shoe it should polish?||
+|3.|What should be the cost of automatic shoe polishing machine?||
+|4.|What should be the size of automatic shoe polishing machine?||
+|5.|Whether it should polish all types of shoes?||
+|6.|What should be speed of polisher brush?|Identify constraints|
+|7.|How much liquid it should squeeze to polish?||
+|8.|Whether the automatic shoe polishing machine should be movable?||
+|9.|Whether the automatic shoe polishing machine should be fully automated?||
+|10.|How many polishes of colour should be used?|Establish functions|
+|11.|Whether the automatic shoe polishing machine should be fully automated or controlled by labour?||
+|12.|Whether the automatic shoe polishing machine should work with electricity or battery?||
+|13.|At what height should the polish brush be placed?||
+|14.|What are safety measures taken while operating automatic shoe polishing machine?||
+|15.|How much years should the automatic shoe polishing machine should withstand?||
 
 ## Obtain the information through basic survey and customer interaction and arrive at requirements 
 
-![Screenshot (192)](https://user-images.githubusercontent.com/42506611/59995793-0e325e00-9676-11e9-84a6-557b940b4855.png)
+| Observation and from Literature Survey | Requirements | 
+|----------------------------------------|--------------|
+|1.	Kind of sensor to be used to detect shoe|IR Sensor
+|2.	Brush to be used|Circular or rectangular brush|
+|3.	The material used to squeeze or rub polish|Gripper or DC motor|
+|4.	Control of robot|Programming|
+
+
 
 ### 1.1 Identify client's objective 
 1. Safety 
@@ -23,9 +46,17 @@
 3. Affordable
 4. Speed 
 
-### 1.2 Prioritize the identified design objectives 
+### 1.2 Prioritize the identified design objectives
+ 
 Priority among various objectives through called Pair-wise-Comparison Chart(PCC)
-![Screenshot (194)](https://user-images.githubusercontent.com/42506611/59996009-ad575580-9676-11e9-892e-3909e0a3167f.png)
+|Goals|	Safety|	Stable|	Affordable|Speed|Score|
+|-----|-------|-------|-----------|-----|-----|
+|Safety|***|1|1|1|3|
+|Stable|1|***|0|1|2|
+|Affordable|0|0|***|1|1|
+|Speed|0|0|0|***|0|
+
+
 
 ### Goals can be ranked in order of decreasing value of importance and hence it is safety, stable, affordable. 
 
