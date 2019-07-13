@@ -31,19 +31,14 @@ const int IR_Sensor=10;
 void setup() 
 {
 
-// initialize the digital pin as an output.
-
-// Pin 13 has an LED  on  Arduino boards:
 
 pinMode(13, OUTPUT);
 
-//Pin 2 is connected to the output of IR_Sensor
+
 
 pinMode(IR_Sensor,INPUT);
 pinMode(4,OUTPUT);
 pinMode(5,OUTPUT);
-pinMode(7,OUTPUT);
-pinMode(8,OUTPUT);
 pinMode(22,OUTPUT);
 pinMode(24,OUTPUT);
 Serial.begin(9600);
@@ -52,16 +47,12 @@ Serial.begin(9600);
 
 void loop() {
 
-if(digitalRead(IR_Sensor)==HIGH)      //Check the sensor output
-
+if(digitalRead(IR_Sensor)==HIGH)      
 {
 
-digitalWrite(13, HIGH);// set the LED on
+digitalWrite(13, HIGH);
 digitalWrite(4,HIGH);
 digitalWrite(5,LOW);
-delay(0);
-digitalWrite(7,HIGH);
-digitalWrite(8,LOW);
 delay(0);
 digitalWrite(22,LOW);
 digitalWrite(24,HIGH);
@@ -73,12 +64,9 @@ else
 
 {
 
-digitalWrite(13, LOW);  // set the LED off
+digitalWrite(13, LOW);  
 digitalWrite(4,LOW);
 digitalWrite(5,LOW);
-delay(0);
-digitalWrite(7,LOW);
-digitalWrite(8,LOW);
 delay(0);
 digitalWrite(22,LOW);
 digitalWrite(24,LOW);
@@ -86,7 +74,9 @@ delay(0);
 
 }
 
-delay(200);              // wait for a 2 milli second
+delay(200);  
+
+}       
 
 
 
