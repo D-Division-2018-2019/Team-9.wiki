@@ -17,6 +17,37 @@
 
 ![Screenshot (221)](https://user-images.githubusercontent.com/42506611/60249280-29a1a100-98e2-11e9-827b-88f8516024ba.png)
 
+### PROGRAM
+
+
+
+void setup() 
+{
+pinMode(4,OUTPUT);
+pinMode(5,OUTPUT);
+pinMode(7,OUTPUT);
+pinMode(8,OUTPUT);
+pinMode(22,OUTPUT);
+pinMode(24,OUTPUT);
+Serial.begin(9600);
+
+}
+
+void loop() 
+{
+digitalWrite(13, HIGH);
+digitalWrite(4,HIGH);
+digitalWrite(5,LOW);
+delay(0);
+digitalWrite(7,HIGH);
+digitalWrite(8,LOW);
+delay(0);
+digitalWrite(22,LOW);
+digitalWrite(24,HIGH);
+delay(0);
+}
+
+
 ### BILL OF MATERIALS
 
 |SERIAL NUMBER|PART NAME|MATERIAL WITH WHICH PART IS MADE|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS|
@@ -29,4 +60,7 @@
 |6.|2 Channel relay module|12 V|Power supply and controlling of motor|1|-|
 |7.|Adapter power supply|-|12 V|1|-|
 |8.|Shiner|-|-|1|-|
+
+### SUB-SYSTEM PHOTO
+
 
