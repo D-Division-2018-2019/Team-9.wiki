@@ -2,6 +2,13 @@
 
 ## BRUSHING AND POLISHING THE SHOE
 
+### Designers: 
+1. Vinay Vijay Madgaonkar -438. 
+2. Siddhiprasad Nagarlmath-418. 
+3. Siddhanth Shetty-416. 
+4. Vikas L Tirakannanavar-436. 
+
+
 ### 3-DIMENSIONAL DIAGRAM
 
 
