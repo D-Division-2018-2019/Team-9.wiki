@@ -91,6 +91,15 @@ delay(200);
 |10.|2 channel relay|12 V|Power supply and controlling of motor|2|-|
 |11.|Aluminium rod hollow circular ring|300 mm|Tough,High strength|2|Cutting and drilling|
 |12.|Shoe brush|-|-|4|-|
+|13.|Jumper wires pack|-|M/M and M/F|40|-|
+|14.|L-clamps|Metal|1/2"|4|-|
+|15.|DC geared motor|-|12 V,60 rpm|1|-|
+|16.|Shoe polish|-|-|4|-|
+|17.|Polish supporter kit|Acrylic sheet|Tough,High strength(20 x 75 x 3)mm|4|Laser cutting|
+|18.|2 Channel relay module|12 V|Power supply and controlling of motor|1|-|
+|19.|Adapter power supply|-|12 V|1|-|
+|20.|Shiner|-|-|1|-|
+
 
 
 
