@@ -112,7 +112,7 @@
 * Both should have degree of freedom to work.
 
 ### 2. BRUSHING THE SHOE
-|UNIT|INTERACTION|SQUEEZING THE POLISH|
+|UNIT|INTERACTION|SQUEEZING OR RUBBING THE POLISH|
 |----|-----------|------------------------|
 |Squeezing the polish|Material|Yes|
 |Squeezing the polish|Data|No|
