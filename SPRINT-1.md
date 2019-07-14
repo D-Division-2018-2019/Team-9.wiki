@@ -10,7 +10,8 @@
 
 
 ### 3-DIMENSIONAL DIAGRAM
-![Screenshot (214)](https://user-images.githubusercontent.com/42506611/60239457-6c0bb380-98cb-11e9-99f1-0393d6ff9c89.png) 
+
+![Screenshot (244)](https://user-images.githubusercontent.com/42506611/61182792-f25b2000-a655-11e9-8e44-fb7e4bade3e1.png) 
 
 ### CIRCUIT DIAGRAM
 
