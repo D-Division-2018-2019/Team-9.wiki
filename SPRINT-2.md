@@ -11,7 +11,6 @@
 
 ### 3-DIMENSIONAL DIAGRAM
 
-![Screenshot (240)](https://user-images.githubusercontent.com/42506611/61182782-e40d0400-a655-11e9-9229-4e42456dc239.png)
 
 ### CIRCUIT DIAGRAM
 
@@ -68,9 +67,5 @@ delay(0);
 
 ### SUB-SYSTEM PHOTO
 
-![Screenshot (243)](https://user-images.githubusercontent.com/42506611/61182786-ebcca880-a655-11e9-95c0-4be22b5961cf.png)
-
-
-
-
+![Screenshot (240)](https://user-images.githubusercontent.com/42506611/61182782-e40d0400-a655-11e9-9229-4e42456dc239.png)
 
