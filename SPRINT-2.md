@@ -11,7 +11,7 @@
 
 ### 3-DIMENSIONAL DIAGRAM
 
-![Screenshot (244)](https://user-images.githubusercontent.com/42506611/61182792-f25b2000-a655-11e9-8e44-fb7e4bade3e1.png)
+![Screenshot (248)](https://user-images.githubusercontent.com/42506611/61182944-2a636280-a658-11e9-9491-03ce88bea176.png)
 
 
 ### CIRCUIT DIAGRAM
